@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T03:12:51.576Z",
+ "updatedAt": "2026-11-29T12:20:18.339Z",
  "today": "2026-11-29",
  "count": 365,
  "newToday": 0,
@@ -8,49 +8,49 @@
    "name": "사람인",
    "ok": true,
    "count": 400,
-   "ms": 33953
+   "ms": 33123
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 202,
-   "ms": 18737
+   "count": 201,
+   "ms": 18424
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 11824
+   "ms": 10868
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 7005
+   "ms": 6352
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5292
+   "ms": 5002
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 10390
+   "ms": 10565
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 45,
-   "ms": 23410
+   "ms": 23054
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 2975
+   "ms": 5329
   }
  },
  "categories": [
@@ -13096,10 +13096,10 @@
    ]
   },
   {
-   "id": "saramin:55643476",
+   "id": "saramin:55699701",
    "source": "saramin",
    "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643476",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699701",
    "title": "[중국어or영어]공장 발주/수입 담담자 정규직 채용(남양주)",
    "company": "(주)에이유테크",
    "region": "경기 남양주시",
@@ -13108,9 +13108,9 @@
    "employmentType": "정규직",
    "salary": "",
    "sector": "바이어발굴/관리, 거래처관리, 해외영업, 무역경리, 무역사무원",
-   "postedAt": "2026-11-23",
-   "startAt": "2026-11-23",
-   "deadline": "2026-12-23",
+   "postedAt": "2026-11-29",
+   "startAt": "2026-11-29",
+   "deadline": "2026-12-29",
    "deadlineText": "",
    "summary": "경기 남양주시 · 정규직 · 경력 1~2년 · 초대졸↑",
    "qualifications": "경력: 경력 1~2년\n학력: 초대졸↑",
@@ -13118,7 +13118,7 @@
    "official": false,
    "foundBy": "발굴",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-11-23",
+   "lastSeen": "2026-11-29",
    "score": 5,
    "tier": "low",
    "tags": [
@@ -13134,6 +13134,11 @@
      "source": "saramin",
      "sourceName": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55598832"
+    },
+    {
+     "source": "saramin",
+     "sourceName": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55643476"
     }
    ]
   },
