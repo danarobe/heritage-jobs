@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-04T04:41:44.268Z",
+ "updatedAt": "2026-12-04T11:14:36.069Z",
  "today": "2026-12-04",
- "count": 387,
- "newToday": 5,
+ "count": 396,
+ "newToday": 14,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 409,
-   "ms": 34728
+   "count": 410,
+   "ms": 38023
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
    "count": 210,
-   "ms": 21661
+   "ms": 21196
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 12101
+   "ms": 11711
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 7788
+   "ms": 7068
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5408
+   "ms": 5084
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 11855
+   "ms": 11238
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
-   "count": 47,
-   "ms": 19668
+   "count": 49,
+   "ms": 22219
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 3063
+   "ms": 5717
   }
  },
  "categories": [
@@ -1772,6 +1772,46 @@
    ]
   },
   {
+   "id": "saramin:55756492",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55756492",
+   "title": "[(재)구정문화재단 온양민속박물관] 학예사 채용공고",
+   "company": "(재)구정문화재단",
+   "region": "충남 아산시",
+   "experience": "경력",
+   "education": "학력무관",
+   "employmentType": "기간제·계약직",
+   "salary": "270 만원",
+   "sector": "박물관, 박물관·미술관",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2026-12-16",
+   "deadlineText": "",
+   "summary": "충남 아산시 · 기간제·계약직 · 경력 · 학력무관 · 270 만원",
+   "qualifications": "경력: 경력\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "score": 40,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution",
+    "research"
+   ],
+   "matched": [
+    "학예",
+    "학예사",
+    "박물관",
+    "미술관",
+    "문화재단",
+    "민속"
+   ]
+  },
+  {
    "id": "saramin:55203617",
    "source": "saramin",
    "sourceName": "사람인",
@@ -2387,6 +2427,52 @@
     "준조사원",
     "문화유산연구원",
     "문화유산"
+   ]
+  },
+  {
+   "id": "gojobs:401321",
+   "source": "gojobs",
+   "sourceName": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401321",
+   "title": "2026년 국립중앙박물관 전문경력관 나군(전시 디자인) 공무원 경력경쟁채용 공고",
+   "company": "문화체육관광부 국립중앙박물관",
+   "region": "서울특별시 용산구",
+   "experience": "",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-10",
+   "deadline": "2026-12-14",
+   "deadlineText": "",
+   "summary": "채용직급: 전문경력관 나군 1명\n근무지역: 서울특별시 용산구\n<국립중앙박물관 공무원 전문경력관 나군(전시 디자인) 채용 공고> 국립중앙박물관에서는 공무원임용시험령 제3조 및 제47조에 따라 우수 인재의 공직 유치를 위한 국가공무원 경력채용시험(전시 디자인 전문경력관 나군)을 다음과 같이 공고하여 시행하오니 많은 응시 바랍니다. ㅇ 임용예정인원 : 전문경력관 나군(전시 디자인) 1명 ㅇ 접수일시 : 2026. 12. 10.(목) 09:00 ~ 12. 14.(월) 18:00 ㅇ 원서접수 및…",
+   "qualifications": "",
+   "kind": "job",
+   "official": true,
+   "foundBy": "박물관",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "attachments": [
+    {
+     "name": "★2026년 국립중앙박물관 전문경력관 나군(전시 디자인) 경력경쟁채용 공고.pdf",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401321"
+    },
+    {
+     "name": "★2026년 국립중앙박물관 전문경력관 나군(전시 디자인) 경력경쟁채용 공고.hwpx",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401321"
+    }
+   ],
+   "detailAt": "2026-12-04",
+   "detailOk": true,
+   "score": 34,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시",
+    "박물관"
    ]
   },
   {
@@ -4118,6 +4204,43 @@
     "학예",
     "학예연구",
     "박물관"
+   ]
+  },
+  {
+   "id": "jobkorea:5775399",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5775399/Ext?siteCode=WN",
+   "title": "(사)남도문화유산연구원 2027년 국가유산돌봄사업...",
+   "company": "사단법인 남도문화유산연구원",
+   "region": "전남광주 목포시",
+   "experience": "신입 학력",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "월급 228 만원",
+   "sector": "월급 220만원~",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2026-12-13",
+   "deadlineText": "",
+   "summary": "고용형태: 계약직\n급여: 월급 228 만원\n근무지: 전남광주 목포시",
+   "qualifications": "경력: 신입 학력\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "국가유산",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "detailAt": "2026-12-04",
+   "detailOk": true,
+   "score": 27,
+   "tier": "high",
+   "tags": [
+    "excavation"
+   ],
+   "matched": [
+    "문화유산연구원",
+    "문화유산",
+    "국가유산"
    ]
   },
   {
@@ -6655,6 +6778,39 @@
    ]
   },
   {
+   "id": "gojobs:401348",
+   "source": "gojobs",
+   "sourceName": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401348",
+   "title": "2026년 국립전주박물관 공무직(시설물관리원) 채용 서류전형 합격자 및 면접시험 공고",
+   "company": "문화체육관광부 국립중앙박물관 전주박물관",
+   "region": "",
+   "experience": "",
+   "education": "",
+   "employmentType": "공무직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2026-12-09",
+   "deadlineText": "",
+   "summary": "",
+   "qualifications": "",
+   "kind": "result",
+   "official": true,
+   "foundBy": "박물관",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "score": 19,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "박물관"
+   ]
+  },
+  {
    "id": "momo365:29115",
    "source": "momo365",
    "sourceName": "모모365",
@@ -8722,31 +8878,29 @@
    ]
   },
   {
-   "id": "jobkorea:50447220",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50447220",
-   "title": "학예팀 채용(신입-2년 미만 경력)",
-   "company": "오픈갤러리",
+   "id": "saramin:55757767",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757767",
+   "title": "학예팀 채용(신입~2년 미만 경력)",
+   "company": "(주)오픈갤러리",
    "region": "서울 성동구",
-   "experience": "오늘 마감! 놓치지 마세요!",
-   "education": "초대졸이상",
+   "experience": "신입·경력",
+   "education": "초대졸↑",
    "employmentType": "정규직",
    "salary": "회사 내규에 따름 (면접 후 결정)",
-   "sector": "문화·공연·예술, 공간디자이너, 큐레이터",
-   "postedAt": "2026-11-27",
-   "startAt": "2026-11-27",
-   "deadline": "2026-12-04",
+   "sector": "큐레이터, 도슨트, 공간디자인, 학예사, 전자상거래",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2026-12-07",
    "deadlineText": "",
-   "summary": "서울 성동구 · 오늘 마감! 놓치지 마세요! · 문화·공연·예술, 공간디자이너, 큐레이터",
-   "qualifications": "경력: 오늘 마감! 놓치지 마세요!",
+   "summary": "서울 성동구 · 정규직 · 신입·경력 · 초대졸↑",
+   "qualifications": "경력: 신입·경력\n학력: 초대졸↑",
    "kind": "job",
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-10-19",
    "lastSeen": "2026-12-04",
-   "detailAt": "2026-12-03",
-   "detailOk": true,
    "score": 15,
    "tier": "high",
    "tags": [
@@ -8754,13 +8908,25 @@
    ],
    "matched": [
     "학예",
-    "큐레이터"
+    "학예사",
+    "큐레이터",
+    "도슨트"
    ],
    "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488728"
+    },
     {
      "source": "saramin",
      "sourceName": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55693829"
+    },
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50447220"
     }
    ]
   },
@@ -8848,6 +9014,51 @@
      "sourceName": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55393645"
     }
+   ]
+  },
+  {
+   "id": "gojobs:401357",
+   "source": "gojobs",
+   "sourceName": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401357",
+   "title": "(재)인천광역시부평구문화재단 2026년 제6회 직원 제한경쟁(보훈) 채용 공고",
+   "company": "(재)인천광역시부평구문화재단",
+   "region": "인천광역시 부평구",
+   "experience": "",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2026-12-15",
+   "deadlineText": "",
+   "summary": "채용직급: 기간제근로자 1명\n근무지역: 인천광역시 부평구\n○ 채용분야 : 경비(부평생활문화센터 시설 경비) ○ 채용직급 : 기간제근로자 ○ 채용인원 : 1명 ○ 고용형태 : 기간제(계약기간: 2027. 1. 1. ~ 2027. 12. 31.) ○ 자격요건 : 「국가유공자 등 예우 및 지원에 관한 법률」 제29조 및 국가보훈 관계 법령에 따른 취업지원 대상자로서 시설 경비 업무 경력이 있거나 가능한 사람 ○ 접수기간 : 2026. 12. 4.(금) ~ 12. 15.(화) 18:00까지…",
+   "qualifications": "○ 자격요건 : 「국가유공자 등 예우 및 지원에 관한 법률」 제29조 및 국가보훈 관계 법령에 따른 취업지원 대상자로서 시설 경비 업무 경력이 있거나 가능한 사람\n○ 접수기간 : 2026. 12. 4.(금) ~ 12. 15.(화) 18:00까지\n○ 응시방법 : 재단 누리집(홈페이지) 채용공고 내 온라인 접수 또는 방문 접수(우편접수 불가)",
+   "kind": "job",
+   "official": true,
+   "foundBy": "문화재",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "attachments": [
+    {
+     "name": "(재)인천광역시부평구문화재단 2026년 제6회 직원 제한경쟁(보훈) 채용 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401357"
+    },
+    {
+     "name": "응시원서 서식 및 개인정보수집이용동의서.hwp",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401357"
+    }
+   ],
+   "detailAt": "2026-12-04",
+   "detailOk": true,
+   "score": 14,
+   "tier": "mid",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "문화재단"
    ]
   },
   {
@@ -11504,6 +11715,41 @@
    ]
   },
   {
+   "id": "saramin:55759402",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759402",
+   "title": "[강남/사원식당有/2식제공]대기업 무역사무직 채용",
+   "company": "(주)키스템프그룹",
+   "region": "서울 강남구",
+   "experience": "경력3년↑",
+   "education": "학력무관",
+   "employmentType": "파견직",
+   "salary": "",
+   "sector": "바이어발굴/관리, 해외영업, 관세사, 무역경리, 무역사무원",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2026-12-08",
+   "deadlineText": "",
+   "summary": "서울 강남구 · 파견직 · 경력3년↑ · 학력무관",
+   "qualifications": "경력: 경력3년↑\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "score": 11,
+   "tier": "mid",
+   "tags": [
+    "excavation",
+    "research"
+   ],
+   "matched": [
+    "발굴",
+    "역사"
+   ]
+  },
+  {
    "id": "saramin:55652829",
    "source": "saramin",
    "sourceName": "사람인",
@@ -11643,6 +11889,80 @@
    "matched": [
     "문화유산연구원",
     "문화유산"
+   ]
+  },
+  {
+   "id": "saramin:55758633",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758633",
+   "title": "B2B 법인영업 경력사원 채용(제안영업 · 신규 고객사 발굴)",
+   "company": "(주)삼신",
+   "region": "경기 오산시",
+   "experience": "경력2년↑",
+   "education": "초대졸↑",
+   "employmentType": "정규직·계약직",
+   "salary": "",
+   "sector": "B2B, 제지",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2027-02-02",
+   "deadlineText": "",
+   "summary": "경기 오산시 · 정규직·계약직 · 경력2년↑ · 초대졸↑",
+   "qualifications": "경력: 경력2년↑\n학력: 초대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "excavation"
+   ],
+   "matched": [
+    "발굴"
+   ]
+  },
+  {
+   "id": "momo365:29134",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29134",
+   "title": "[회원등록공고] (재)섬비엔날레조직위원회 큐레이터 채용(재공고) new",
+   "company": "(재)섬비엔날레조직위원회",
+   "region": "충남",
+   "experience": "",
+   "education": "",
+   "employmentType": "임기∙계약직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2026-12-17",
+   "deadlineText": "",
+   "summary": "(재)섬비엔날레조직위원회 · 충남 · 임기∙계약직",
+   "qualifications": "",
+   "kind": "job",
+   "official": false,
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "applyUrl": "https://www.islandbiennale.or.kr/kor/article/ATCLf9e4f4488/355?mno=&pageIndex=1&searchCategory=&searchCondition=&searchKeyword=&_csrf=4625ad94-8c50-4da7-aaae-e39b8865c103",
+   "attachments": [
+    {
+     "name": "섬비엔날레임기제직원(전시분야)채용공고.hwp",
+     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29134"
+    }
+   ],
+   "detailAt": "2026-12-04",
+   "detailOk": true,
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "큐레이터"
    ]
   },
   {
@@ -12596,8 +12916,8 @@
    "employmentType": "정규직",
    "salary": "",
    "sector": "문화재, 미술관, 박물관, 큐레이터, 도슨트",
-   "postedAt": "2026-12-01",
-   "startAt": "2026-12-01",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
    "deadline": "2026-12-31",
    "deadlineText": "",
    "summary": "서울전체 · 정규직 · 신입·경력 · 학력무관",
@@ -13893,6 +14213,41 @@
    ],
    "matched": [
     "문화기획"
+   ]
+  },
+  {
+   "id": "saramin:55758911",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758911",
+   "title": "무역 해외사업부 모집",
+   "company": "(주)보보코퍼레이션",
+   "region": "서울 서초구",
+   "experience": "경력무관",
+   "education": "초대졸↑",
+   "employmentType": "파트·아르바이트",
+   "salary": "",
+   "sector": "바이어발굴/관리, 영업직, 해외영업, 무역사무원, 해상무역",
+   "postedAt": "2026-12-04",
+   "startAt": "2026-12-04",
+   "deadline": "2027-01-03",
+   "deadlineText": "",
+   "summary": "서울 서초구 · 파트·아르바이트 · 경력무관 · 초대졸↑",
+   "qualifications": "경력: 경력무관\n학력: 초대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-04",
+   "lastSeen": "2026-12-04",
+   "score": 5,
+   "tier": "low",
+   "tags": [
+    "excavation",
+    "research"
+   ],
+   "matched": [
+    "발굴",
+    "역사"
    ]
   },
   {
