@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-05T03:47:23.037Z",
+ "updatedAt": "2026-12-05T12:22:57.554Z",
  "today": "2026-12-05",
- "count": 384,
- "newToday": 0,
+ "count": 386,
+ "newToday": 2,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 407,
-   "ms": 31599
+   "count": 408,
+   "ms": 32048
   },
   "jobkorea": {
    "name": "잡코리아",
-   "ok": true,
-   "count": 208,
-   "ms": 20086
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 35978
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 9409
+   "ms": 9677
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 5624
+   "ms": 6095
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 3878
+   "ms": 4211
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 10598
+   "ms": 9644
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 49,
-   "ms": 21066
+   "ms": 21538
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 4790
+   "ms": 2851
   }
  },
  "categories": [
@@ -2134,50 +2134,6 @@
    ]
   },
   {
-   "id": "saramin:55274447",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55274447",
-   "title": "(재)금강문화유산연구원 채용공고",
-   "company": "(재)금강문화유산연구원",
-   "region": "대전 유성구",
-   "experience": "경력무관",
-   "education": "대졸↑",
-   "employmentType": "정규직",
-   "salary": "회사 내규에 따름 (면접 후 결정)",
-   "sector": "학술연구, 연구소",
-   "postedAt": "2026-10-13",
-   "startAt": "2026-10-13",
-   "deadline": null,
-   "deadlineText": "채용시",
-   "summary": "대전 유성구 · 정규직 · 경력무관 · 대졸↑",
-   "qualifications": "경력: 경력무관\n학력: 대졸↑",
-   "kind": "job",
-   "official": false,
-   "foundBy": "문화재",
-   "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-05",
-   "score": 37,
-   "tier": "high",
-   "tags": [
-    "excavation",
-    "research"
-   ],
-   "matched": [
-    "문화유산연구원",
-    "학술연구",
-    "학술",
-    "문화유산"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50159257"
-    }
-   ]
-  },
-  {
    "id": "jobkorea:5749478",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -3107,6 +3063,43 @@
    ]
   },
   {
+   "id": "saramin:55274447",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55274447",
+   "title": "(재)금강문화유산연구원 채용공고",
+   "company": "(재)금강문화유산연구원",
+   "region": "대전 유성구",
+   "experience": "경력무관",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "학술연구, 연구소",
+   "postedAt": "2026-10-13",
+   "startAt": "2026-10-13",
+   "deadline": null,
+   "deadlineText": "채용시",
+   "summary": "대전 유성구 · 정규직 · 경력무관 · 대졸↑",
+   "qualifications": "경력: 경력무관\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "문화재",
+   "firstSeen": "2026-10-17",
+   "lastSeen": "2026-12-05",
+   "score": 31,
+   "tier": "high",
+   "tags": [
+    "excavation",
+    "research"
+   ],
+   "matched": [
+    "문화유산연구원",
+    "학술연구",
+    "학술",
+    "문화유산"
+   ]
+  },
+  {
    "id": "saramin:55391494",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3144,30 +3137,31 @@
    ]
   },
   {
-   "id": "jobkorea:50471883",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471883",
+   "id": "momo365:29118",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118",
    "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
    "company": "태진문화재단",
-   "region": "서울 강남구",
+   "region": "서울",
    "experience": "경력3년↑",
    "education": "",
    "employmentType": "임기∙계약직",
    "salary": "",
-   "sector": "문화·공연·예술, 큐레이터",
-   "postedAt": "2026-12-02",
-   "startAt": "2026-12-02",
-   "deadline": "2027-01-02",
+   "sector": "",
+   "postedAt": "2026-12-03",
+   "startAt": "2026-12-03",
+   "deadline": "2026-12-31",
    "deadlineText": "",
-   "summary": "서울 강남구 · 경력3년↑ · 문화·공연·예술, 큐레이터",
-   "qualifications": "경력: 경력3년↑",
+   "summary": "플랫폼엘 컨템포러리 아트센터(Platform-L Contemporary Art Center)는 동시대 예술가들의 창의적인 시도를 통해 관객들에게 다양한 예술적 경험을 제공하고, 상상과 영감이 있는 풍요로운 사회에 기여하고자 설립된 아트센터입니다. 2016년 봄 개관한 플랫폼엘은 갤러리와 라이브홀, 열린 중정 공간, 렉처룸 등을 갖추고 있으며, 전시와 퍼포먼스, 영상 등 다양한 장르와 매체를 아우르는 예술 활동을 선보이고 있습니다. 플랫폼엘은 예술을 창작하는 사람과 향유하는 사람 모두에게 열린 학습과 탐구의 공간이자, 국내외 예술가 및 문화예술 기관을 위한 교류와 협력…",
+   "qualifications": "1. 채용 분야 및 자격 요건\n가. 채용분야 : 학예팀 큐레이터\n나. 계약기간 : 채용일로부터 1년, 근무 평가에 따라 정규직 전환 여부 결정\n다. 채용인원 : 1명\n라. 자격요건 :\n• 관련 전공 학사학위 이상 소지자\n• 필수자격: 준학예사 이상 자격증 소지자\n• 원활한 대내외 커뮤니케이션 역량을 보유한 자\n• 성별 및 연령 제한 없음",
    "kind": "job",
    "official": false,
-   "foundBy": "학예",
    "firstSeen": "2026-12-02",
    "lastSeen": "2026-12-05",
-   "detailAt": "2026-12-02",
+   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95928",
+   "attachments": [],
+   "detailAt": "2026-12-05",
    "detailOk": true,
    "score": 30,
    "tier": "high",
@@ -3180,13 +3174,15 @@
     "학예",
     "학예사",
     "큐레이터",
-    "문화재단"
+    "전시",
+    "문화재단",
+    "사학"
    ],
    "alsoOn": [
     {
-     "source": "momo365",
-     "sourceName": "모모365",
-     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118"
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471883"
     }
    ]
   },
@@ -3419,6 +3415,42 @@
    "matched": [
     "국가유산진흥원",
     "국가유산"
+   ]
+  },
+  {
+   "id": "saramin:55764579",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55764579",
+   "title": "(사)남도문화유산연구원 2027년 국가유산돌봄사업 경미수리팀 직원 채용",
+   "company": "사단법인 남도문화유산연구원",
+   "region": "전남광주 목포시",
+   "experience": "신입",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "2,736 만원",
+   "sector": "문화재, 연구소",
+   "postedAt": "2026-12-05",
+   "startAt": "2026-12-05",
+   "deadline": "2026-12-13",
+   "deadlineText": "",
+   "summary": "전남광주 목포시 · 계약직 · 신입 · 학력무관 · 2,736 만원",
+   "qualifications": "경력: 신입\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "국가유산",
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "score": 29,
+   "tier": "high",
+   "tags": [
+    "excavation"
+   ],
+   "matched": [
+    "문화유산연구원",
+    "문화유산",
+    "국가유산",
+    "문화재"
    ]
   },
   {
@@ -4275,13 +4307,6 @@
    "matched": [
     "국가유산수리",
     "국가유산"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50474899"
-    }
    ]
   },
   {
@@ -5734,13 +5759,6 @@
     "돌봄센터",
     "문화유산",
     "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5767724/Ext?siteCode=WN"
-    }
    ]
   },
   {
@@ -7133,42 +7151,6 @@
    ]
   },
   {
-   "id": "jobkorea:50435757",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50435757",
-   "title": "2027 유네스코한국위원회 한시계약직(문화유산 개발협력 분야) 채용",
-   "company": "유네스코한국위원회",
-   "region": "서울 중구",
-   "experience": "경력무관",
-   "education": "대졸이상",
-   "employmentType": "계약직",
-   "salary": "회사 내규에 따름",
-   "sector": "공기업·공공기관, 경영·비즈니스기획, 경영지원",
-   "postedAt": "2026-11-26",
-   "startAt": "2026-11-26",
-   "deadline": "2026-12-11",
-   "deadlineText": "",
-   "summary": "서울 중구 · 경력무관 · 공기업·공공기관, 경영·비즈니스기획, 경영지원",
-   "qualifications": "경력: 경력무관",
-   "kind": "job",
-   "official": false,
-   "foundBy": "국가유산",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-05",
-   "detailAt": "2026-12-02",
-   "detailOk": true,
-   "score": 18,
-   "tier": "high",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "유네스코",
-    "문화유산"
-   ]
-  },
-  {
    "id": "khs:34679",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -7239,6 +7221,42 @@
    ]
   },
   {
+   "id": "jobkorea:50435757",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50435757",
+   "title": "2027 유네스코한국위원회 한시계약직(문화유산 개발협력 분야) 채용",
+   "company": "유네스코한국위원회",
+   "region": "서울 중구",
+   "experience": "경력무관",
+   "education": "대졸이상",
+   "employmentType": "계약직",
+   "salary": "회사 내규에 따름",
+   "sector": "공기업·공공기관, 경영·비즈니스기획, 경영지원",
+   "postedAt": "2026-11-26",
+   "startAt": "2026-11-26",
+   "deadline": "2026-12-11",
+   "deadlineText": "",
+   "summary": "서울 중구 · 경력무관 · 공기업·공공기관, 경영·비즈니스기획, 경영지원",
+   "qualifications": "경력: 경력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "국가유산",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-05",
+   "detailAt": "2026-12-02",
+   "detailOk": true,
+   "score": 18,
+   "tier": "high",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "유네스코",
+    "문화유산"
+   ]
+  },
+  {
    "id": "khs:34674",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -7261,6 +7279,41 @@
    "official": true,
    "author": "박승주",
    "firstSeen": "2026-11-25",
+   "lastSeen": "2026-12-05",
+   "score": 18,
+   "tier": "high",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "궁능유적본부",
+    "국가유산청",
+    "국가유산"
+   ]
+  },
+  {
+   "id": "khs:34672",
+   "source": "khs",
+   "sourceName": "국가유산청",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10074&no=34672&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "title": "2026년 궁능유적본부(종묘관리소) 공무직 등 근로자 채용(4차) 서류전형 합격자 및 면접시험 일정 공고",
+   "company": "국가유산청",
+   "region": "",
+   "experience": "",
+   "education": "",
+   "employmentType": "공무직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-11-24",
+   "startAt": "2026-11-24",
+   "deadline": null,
+   "deadlineText": "",
+   "summary": "",
+   "qualifications": "",
+   "kind": "result",
+   "official": true,
+   "author": "주세연",
+   "firstSeen": "2026-11-24",
    "lastSeen": "2026-12-05",
    "score": 18,
    "tier": "high",
@@ -7343,41 +7396,6 @@
    "matched": [
     "학예",
     "학예사"
-   ]
-  },
-  {
-   "id": "khs:34672",
-   "source": "khs",
-   "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10074&no=34672&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
-   "title": "2026년 궁능유적본부(종묘관리소) 공무직 등 근로자 채용(4차) 서류전형 합격자 및 면접시험 일정 공고",
-   "company": "국가유산청",
-   "region": "",
-   "experience": "",
-   "education": "",
-   "employmentType": "공무직",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-11-24",
-   "startAt": "2026-11-24",
-   "deadline": null,
-   "deadlineText": "",
-   "summary": "",
-   "qualifications": "",
-   "kind": "result",
-   "official": true,
-   "author": "주세연",
-   "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-05",
-   "score": 18,
-   "tier": "high",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "궁능유적본부",
-    "국가유산청",
-    "국가유산"
    ]
   },
   {
@@ -8033,13 +8051,6 @@
     "박물관",
     "학술연구",
     "학술"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50355157"
-    }
    ]
   },
   {
@@ -8732,13 +8743,6 @@
     "학예사",
     "큐레이터",
     "도슨트"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50488728"
-    }
    ]
   },
   {
@@ -11593,6 +11597,39 @@
    ]
   },
   {
+   "id": "saramin:55763701",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763701",
+   "title": "Convention Planner(국제회의, 전시) 채용 공고",
+   "company": "(주)비케이미디어",
+   "region": "부산전체",
+   "experience": "신입·경력",
+   "education": "대졸↑",
+   "employmentType": "정규직·계약직",
+   "salary": "",
+   "sector": "행사기획, 이벤트프로모션, MICE, 행사기획, 광고대행사",
+   "postedAt": "2026-12-05",
+   "startAt": "2026-12-05",
+   "deadline": "2026-12-10",
+   "deadlineText": "",
+   "summary": "부산전체 · 정규직·계약직 · 신입·경력 · 대졸↑",
+   "qualifications": "경력: 신입·경력\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-05",
+   "lastSeen": "2026-12-05",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시"
+   ]
+  },
+  {
    "id": "momo365:29134",
    "source": "momo365",
    "sourceName": "모모365",
@@ -12327,7 +12364,7 @@
    "experience": "경력무관",
    "education": "고졸↑",
    "employmentType": "정규직·계약직",
-   "salary": "연봉 3,200만원 이상 (면접 후 결정)",
+   "salary": "",
    "sector": "경관디자인, 공공디자인, 광고디자인, 시각디자인, 옥외광고",
    "postedAt": "2026-11-27",
    "startAt": "2026-11-27",
@@ -12345,13 +12382,6 @@
    "tags": [],
    "matched": [
     "국가유산"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50442713"
-    }
    ]
   },
   {
@@ -13030,13 +13060,6 @@
    ],
    "matched": [
     "학예"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5758211/Ext?siteCode=WN"
-    }
    ]
   },
   {
@@ -13464,13 +13487,6 @@
    "matched": [
     "전시기획",
     "전시"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50342283"
-    }
    ]
   },
   {
@@ -13668,13 +13684,6 @@
    "matched": [
     "전시기획",
     "전시"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50149318"
-    }
    ]
   },
   {
@@ -13745,39 +13754,6 @@
    ]
   },
   {
-   "id": "jobkorea:50443457",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443457",
-   "title": "기록물 DB구축 프로젝트 관리(대리급) 채용",
-   "company": "근남정보기술㈜",
-   "region": "대전 서구",
-   "experience": "신입 지원 가능",
-   "education": "",
-   "employmentType": "",
-   "salary": "",
-   "sector": "솔루션·SI·CRM·ERP, PL·PM·PO",
-   "postedAt": null,
-   "startAt": null,
-   "deadline": null,
-   "deadlineText": "",
-   "summary": "대전 서구 · 신입 지원 가능 · 솔루션·SI·CRM·ERP, PL·PM·PO",
-   "qualifications": "경력: 신입 지원 가능",
-   "kind": "job",
-   "official": false,
-   "foundBy": "국가유산",
-   "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-05",
-   "score": 6,
-   "tier": "low",
-   "tags": [
-    "research"
-   ],
-   "matched": [
-    "기록물"
-   ]
-  },
-  {
    "id": "khs:34647",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -13844,6 +13820,39 @@
      "sourceName": "국립문화유산연구원",
      "url": "https://www.nrich.go.kr/kor/boardView.do?menuIdx=285&bbscd=40&bbs_idx=48450"
     }
+   ]
+  },
+  {
+   "id": "jobkorea:50443457",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443457",
+   "title": "기록물 DB구축 프로젝트 관리(대리급) 채용",
+   "company": "근남정보기술㈜",
+   "region": "대전 서구",
+   "experience": "신입 지원 가능",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "솔루션·SI·CRM·ERP, PL·PM·PO",
+   "postedAt": null,
+   "startAt": null,
+   "deadline": null,
+   "deadlineText": "",
+   "summary": "대전 서구 · 신입 지원 가능 · 솔루션·SI·CRM·ERP, PL·PM·PO",
+   "qualifications": "경력: 신입 지원 가능",
+   "kind": "job",
+   "official": false,
+   "foundBy": "국가유산",
+   "firstSeen": "2026-10-17",
+   "lastSeen": "2026-12-05",
+   "score": 6,
+   "tier": "low",
+   "tags": [
+    "research"
+   ],
+   "matched": [
+    "기록물"
    ]
   },
   {
