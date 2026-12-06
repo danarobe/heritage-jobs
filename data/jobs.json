@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:18:16.511Z",
+ "updatedAt": "2026-12-06T03:26:49.482Z",
  "today": "2026-12-06",
  "count": 379,
  "newToday": 1,
@@ -7,50 +7,50 @@
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 399,
-   "ms": 32628
+   "count": 400,
+   "ms": 32493
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
    "count": 202,
-   "ms": 20984
+   "ms": 20811
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 10137
+   "ms": 10750
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 6833
+   "ms": 7106
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4644
+   "ms": 5081
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 9203
+   "ms": 10485
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 49,
-   "ms": 20948
+   "ms": 18632
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 4673
+   "ms": 2810
   }
  },
  "categories": [
@@ -2937,53 +2937,6 @@
    ]
   },
   {
-   "id": "jobkorea:50471883",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471883",
-   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
-   "company": "태진문화재단",
-   "region": "서울 강남구",
-   "experience": "경력3년↑",
-   "education": "",
-   "employmentType": "임기∙계약직",
-   "salary": "",
-   "sector": "문화·공연·예술, 큐레이터",
-   "postedAt": "2026-12-02",
-   "startAt": "2026-12-02",
-   "deadline": "2027-01-02",
-   "deadlineText": "",
-   "summary": "서울 강남구 · 경력3년↑ · 문화·공연·예술, 큐레이터",
-   "qualifications": "경력: 경력3년↑",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-06",
-   "detailAt": "2026-12-06",
-   "detailOk": true,
-   "score": 32,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "institution",
-    "research"
-   ],
-   "matched": [
-    "학예",
-    "학예사",
-    "큐레이터",
-    "문화재단"
-   ],
-   "alsoOn": [
-    {
-     "source": "momo365",
-     "sourceName": "모모365",
-     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118"
-    }
-   ]
-  },
-  {
    "id": "saramin:55507751",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3030,17 +2983,17 @@
    "title": "신생 박물관에서 학예직원을 모집합니다.",
    "company": "에로스박물관",
    "region": "전남광주 신안군",
-   "experience": "경력무관 학력",
+   "experience": "경력무관",
    "education": "대졸이상",
    "employmentType": "계약직",
-   "salary": "월급 250 ~250 만원",
+   "salary": "월급 ~250만원",
    "sector": "월급 ~250만원",
    "postedAt": "2026-11-12",
    "startAt": "2026-11-12",
    "deadline": "2027-01-10",
    "deadlineText": "",
-   "summary": "고용형태: 계약직\n급여: 월급 250 ~250 만원\n근무지: 전남광주 신안군",
-   "qualifications": "경력: 경력무관 학력\n학력: 대졸이상",
+   "summary": "전남광주 신안군 · 경력무관 · 월급 ~250만원 · 월급 ~250만원",
+   "qualifications": "경력: 경력무관",
    "kind": "job",
    "official": false,
    "foundBy": "박물관 학예",
@@ -3139,6 +3092,53 @@
     "학술연구",
     "학술",
     "문화유산"
+   ]
+  },
+  {
+   "id": "jobkorea:50471883",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471883",
+   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
+   "company": "태진문화재단",
+   "region": "서울 강남구",
+   "experience": "경력3년↑",
+   "education": "",
+   "employmentType": "임기∙계약직",
+   "salary": "",
+   "sector": "문화·공연·예술, 큐레이터",
+   "postedAt": "2026-12-02",
+   "startAt": "2026-12-02",
+   "deadline": "2027-01-02",
+   "deadlineText": "",
+   "summary": "서울 강남구 · 경력3년↑ · 문화·공연·예술, 큐레이터",
+   "qualifications": "경력: 경력3년↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-06",
+   "detailAt": "2026-12-06",
+   "detailOk": true,
+   "score": 30,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution",
+    "research"
+   ],
+   "matched": [
+    "학예",
+    "학예사",
+    "큐레이터",
+    "문화재단"
+   ],
+   "alsoOn": [
+    {
+     "source": "momo365",
+     "sourceName": "모모365",
+     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118"
+    }
    ]
   },
   {
@@ -3783,7 +3783,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-11-24",
-   "startAt": "2026-11-26",
+   "startAt": "2026-11-24",
    "deadline": "2026-12-01",
    "deadlineText": "",
    "summary": "국립해양유산연구소 전시교육과에서 기간제근로자(전시큐레이터/전시·교육분야)를 다음과 같이 채용하고자 하오니, 많은 지원 바랍니다. 2026년 11월 24일 국립해양유산연구소장 1. 채용분야 : 기간제근로자(전시큐레이터/전시분야, 교육분야) 2. 채용인원 : 전시큐레이터(전시분야 1명, 교육분야 1명) 3. 전형일정 ㅇ 모집공고 : 2026. 11. 24(화) ~ 12. 1.(화) ㅇ 원서접수 : 2026. 11. 26(목) ~ 12. 1.(화) ㅇ 서류전형합격자 발표 : 2026. 12. 8.(화) ㅇ 면접시험 : 2026. 12. 14.(월) (세부사항은 추후 공고)…",
@@ -5651,7 +5651,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-11-30",
-   "startAt": "2026-12-09",
+   "startAt": "2026-11-30",
    "deadline": "2026-12-14",
    "deadlineText": "",
    "summary": "채용직급: 교육강사(주강사) 6명 교육강사(보조강사) 9명\n근무지역: 서울\n국립한글박물관 연구교육과에서는 2027년 국립한글박물관의 교육강사로 활동할 성실하고 역량 있는 인재를 모집하오니 뜻 있는 분들의 많은 관심과 지원 바랍니다. □ 모집 개요 ○ 모집 대상: 국립한글박물관 교육 프로그램 강사 ○ 모집 인원: 총 15명(주강사 6명, 보조강사 9명) ○ 모집 분야: ① 외국인 교육(한글 서체) ② 외국인 교육(한글문화) 총2개 분야 * * 2개 분야 중 1개 분야 신청 가능, 중복 신청 불가 ○ 선…",
@@ -7175,17 +7175,17 @@
    "title": "2026년도 문화유산돌봄사업 기간제근로자(모니터링...",
    "company": "사단법인 이음문화유산",
    "region": "인천 강화군",
-   "experience": "경력무관 학력",
+   "experience": "경력무관",
    "education": "학력무관",
    "employmentType": "계약직",
-   "salary": "월급 223 ~338 만원",
+   "salary": "월급 220~330만원",
    "sector": "월급 220~330만원",
    "postedAt": "2026-11-24",
    "startAt": "2026-11-24",
    "deadline": "2026-12-11",
    "deadlineText": "",
-   "summary": "고용형태: 계약직\n급여: 월급 223 ~338 만원\n근무지: 인천 강화군",
-   "qualifications": "경력: 경력무관 학력\n학력: 학력무관",
+   "summary": "인천 강화군 · 경력무관 · 월급 220~330만원 · 월급 220~330만원",
+   "qualifications": "경력: 경력무관",
    "kind": "job",
    "official": false,
    "foundBy": "문화유산",
@@ -8347,7 +8347,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-11-12",
-   "startAt": "2026-11-19",
+   "startAt": "2026-11-12",
    "deadline": "2026-11-27",
    "deadlineText": "",
    "summary": "채용직급: 본부장(임기제 가급) 1명\n근무지역: 대전광역시 중구\n(재)대전문화재단 공고 제2026-129호 (재)대전문화재단 본부장(임기제 가급) 채용 공고 (재)대전문화재단은 본부장(임기제 가급)모집을 다음과 같이 공고하오니 역량있는 분들의 많은 관심과 지원 바랍니다. 2026년 11월 12일 (재)대전문화재단 대표이사",
@@ -8485,7 +8485,7 @@
    "startAt": null,
    "deadline": null,
    "deadlineText": "",
-   "summary": "고용형태: · 정규직",
+   "summary": "서울 성북구 · 오늘 마감! 놓치지 마세요! · 문화·공연·예술, 경영지원",
    "qualifications": "경력: 오늘 마감! 놓치지 마세요!",
    "kind": "job",
    "official": false,
@@ -8906,7 +8906,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-11-12",
-   "startAt": "2026-11-25",
+   "startAt": "2026-11-12",
    "deadline": "2026-12-03",
    "deadlineText": "",
    "summary": "채용직급: 정규직_일반직8급(일반행정) 1명 정규직_일반직8급(문화행정) 1명 정규직_사서직8급(사서) 2명 기간제근로자_코디네이터 1명 기간제근로자_사서 14명\n근무지역: 서울특별시 동대문구\n세부내용 채용공고 참고",
@@ -10227,7 +10227,7 @@
    "startAt": "2026-11-18",
    "deadline": "2026-12-02",
    "deadlineText": "",
-   "summary": "채용구분: 신입+경력\n고용형태: 비정규직\n채용인원: 1명\n근무지: 경북\n근무분야: 전문직\n학력: 석사,박사",
+   "summary": "한국도로공사 · 경북 · 비정규직 · 마감",
    "qualifications": "우대: 취업지원대상자 등",
    "kind": "job",
    "official": true,
@@ -10241,6 +10241,47 @@
    "tags": [],
    "matched": [
     "문화유산"
+   ]
+  },
+  {
+   "id": "momo365:28966",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966",
+   "title": "2026년 제4차 용산문화재단 직원 공개경쟁채용 공고",
+   "company": "용산문화재단",
+   "region": "서울",
+   "experience": "",
+   "education": "",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-11-18",
+   "startAt": "2026-11-18",
+   "deadline": "2026-11-26",
+   "deadlineText": "",
+   "summary": "용산문화재단 · 서울 · 정규직",
+   "qualifications": "",
+   "kind": "job",
+   "official": false,
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-06",
+   "applyUrl": "https://yongsanculture.or.kr/site/main/archive/post/2026%EB%85%84-%EC%A0%9C4%EC%B0%A8-%EC%9A%A9%EC%82%B0%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0?cp=1&sortDirection=DESC&listType=list&catId=2",
+   "attachments": [
+    {
+     "name": "2026년 제4차 용산문화재단 직원 채용 공고문.pdf",
+     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966"
+    }
+   ],
+   "detailAt": "2026-12-06",
+   "detailOk": true,
+   "score": 12,
+   "tier": "mid",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "문화재단"
    ]
   },
   {
@@ -11251,47 +11292,6 @@
    ],
    "matched": [
     "유네스코"
-   ]
-  },
-  {
-   "id": "momo365:28966",
-   "source": "momo365",
-   "sourceName": "모모365",
-   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966",
-   "title": "2026년 제4차 용산문화재단 직원 공개경쟁채용 공고",
-   "company": "용산문화재단",
-   "region": "서울",
-   "experience": "",
-   "education": "",
-   "employmentType": "정규직",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-11-18",
-   "startAt": "2026-11-18",
-   "deadline": "2026-11-26",
-   "deadlineText": "",
-   "summary": "원서접수 바로가기 https://yongsanculture.incruit.com/",
-   "qualifications": "",
-   "kind": "job",
-   "official": false,
-   "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-06",
-   "applyUrl": "https://yongsanculture.or.kr/site/main/archive/post/2026%EB%85%84-%EC%A0%9C4%EC%B0%A8-%EC%9A%A9%EC%82%B0%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0?cp=1&sortDirection=DESC&listType=list&catId=2",
-   "attachments": [
-    {
-     "name": "2026년 제4차 용산문화재단 직원 채용 공고문.pdf",
-     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966"
-    }
-   ],
-   "detailAt": "2026-12-06",
-   "detailOk": true,
-   "score": 10,
-   "tier": "mid",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "문화재단"
    ]
   },
   {
@@ -12385,7 +12385,7 @@
    "education": "학력무관",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 박물관, 공연예술, 연구원",
+   "sector": "문화재, 미술관, 박물관, 공연예술, 사무행정",
    "postedAt": "2026-12-04",
    "startAt": "2026-12-04",
    "deadline": "2026-12-31",
@@ -12749,7 +12749,7 @@
    "education": "학력무관",
    "employmentType": "계약직",
    "salary": "",
-   "sector": "기획, 콘텐츠기획, 사무직, 사무행정, 홍보물",
+   "sector": "콘텐츠기획, 기획, 사무직, 사무행정, 홍보물",
    "postedAt": "2026-11-26",
    "startAt": "2026-11-26",
    "deadline": "2026-12-14",
@@ -14870,7 +14870,7 @@
    "url": "https://job.alio.go.kr/recruitview.do?idx=307375",
    "title": "[덕유산] 덕유산국립공원사무소 2027년 국립공원지킴이 모집 공고",
    "company": "국립공원공단",
-   "region": "경남,전북",
+   "region": "경남 외 1",
    "experience": "",
    "education": "학력무관",
    "employmentType": "비정규직",
@@ -14880,7 +14880,7 @@
    "startAt": "2026-11-24",
    "deadline": "2026-12-04",
    "deadlineText": "",
-   "summary": "채용구분: 신입+경력\n고용형태: 비정규직\n채용인원: 8명\n근무지: 경남,전북\n근무분야: 계약직\n학력: 학력무관",
+   "summary": "국립공원공단 · 경남 외 1 · 비정규직 · 마감",
    "qualifications": "우대: 국립공원 지역주민, 관련분야 경력자, 취업지원대상자, 봉사활동 실적(최근3년) 보유자, 취업취약계층",
    "kind": "job",
    "official": true,
