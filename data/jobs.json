@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-08T07:52:55.794Z",
+ "updatedAt": "2026-12-08T14:47:00.184Z",
  "today": "2026-12-08",
- "count": 400,
- "newToday": 13,
+ "count": 401,
+ "newToday": 14,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 398,
-   "ms": 36380
+   "count": 404,
+   "ms": 36296
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
    "count": 207,
-   "ms": 20311
+   "ms": 21802
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 9591
+   "ms": 12173
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 5292
+   "ms": 7621
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4353
+   "ms": 5150
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 9757
+   "ms": 10708
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 50,
-   "ms": 22082
+   "ms": 21814
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 4893
+   "ms": 3258
   }
  },
  "categories": [
@@ -9266,7 +9266,7 @@
    "source": "gojobs",
    "sourceName": "나라일터",
    "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401357",
-   "title": "(재)인천광역시부평구문화재단 2026년 제6회 직원 제한경쟁(보훈) 채용 공고",
+   "title": "[변경](재)인천광역시부평구문화재단 2026년 제6회 직원 제한경쟁(보훈) 채용 변경 공고",
    "company": "(재)인천광역시부평구문화재단",
    "region": "인천광역시 부평구",
    "experience": "",
@@ -12785,6 +12785,39 @@
    ],
    "matched": [
     "전시"
+   ]
+  },
+  {
+   "id": "jobkorea:50507212",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50507212",
+   "title": "미술품/문화재 포장,운송,설치",
+   "company": "아트스카이",
+   "region": "서울 구로구",
+   "experience": "신입 지원 가능",
+   "education": "",
+   "employmentType": "",
+   "salary": "연봉 3,000~3,300만원",
+   "sector": "물류·운송·배송, 납품·배송기사",
+   "postedAt": "2026-12-08",
+   "startAt": "2026-12-08",
+   "deadline": null,
+   "deadlineText": "상시채용",
+   "summary": "서울 구로구 · 신입 지원 가능 · 물류·운송·배송, 납품·배송기사 · 연봉 3,000~3,300만원",
+   "qualifications": "경력: 신입 지원 가능",
+   "kind": "job",
+   "official": false,
+   "foundBy": "문화재",
+   "firstSeen": "2026-12-08",
+   "lastSeen": "2026-12-08",
+   "detailAt": "2026-12-08",
+   "detailOk": true,
+   "score": 8,
+   "tier": "mid",
+   "tags": [],
+   "matched": [
+    "문화재"
    ]
   },
   {
