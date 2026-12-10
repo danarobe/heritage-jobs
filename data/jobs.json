@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:10:35.695Z",
+ "updatedAt": "2026-12-10T00:17:09.108Z",
  "today": "2026-12-10",
  "count": 401,
  "newToday": 5,
@@ -7,50 +7,50 @@
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 427,
-   "ms": 36840
+   "count": 410,
+   "ms": 38673
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 202,
-   "ms": 22721
+   "count": 203,
+   "ms": 22206
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 12118
+   "ms": 11302
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 7714
+   "ms": 6854
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5586
+   "ms": 5475
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 11262
+   "ms": 11106
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 50,
-   "ms": 24125
+   "ms": 19620
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 3130
+   "ms": 3096
   }
  },
  "categories": [
@@ -2073,7 +2073,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-11-10",
-   "startAt": "2026-11-11",
+   "startAt": "2026-11-10",
    "deadline": "2026-11-24",
    "deadlineText": "",
    "summary": "국가유산진흥원 인천국제공항 전통문화사업 홍보 강화를 위해 온라인 콘텐츠 기획·제작 및 운영·관리 홍보 전문가를 다음과 같이 공모하오니 관심 있는 분들의 많은 참여를 바랍니다. 가. 공고명 : 2027년 국가유산진흥원 인천국제공항 전통문화사업 홍보 전문인력 공개모집 나. 모집분야 : 인천국제공항 전통문화사업 홍보 다. 채용형태 : 위촉(전문)직 라. 위촉내용 1) 위촉기간 : 2027. 1. 1 ~ 12. 31. 2) 위촉료 : 월 2,000,000원(세전) 3) 주요업무 ① 온라인 콘텐츠 기획, 제작, 운영(인스타그램 k.heritage.airport 등) ② 특별 …",
@@ -2656,7 +2656,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-04",
-   "startAt": "2026-12-10",
+   "startAt": "2026-12-04",
    "deadline": "2026-12-14",
    "deadlineText": "",
    "summary": "채용직급: 전문경력관 나군 1명\n근무지역: 서울특별시 용산구\n<국립중앙박물관 공무원 전문경력관 나군(전시 디자인) 채용 공고> 국립중앙박물관에서는 공무원임용시험령 제3조 및 제47조에 따라 우수 인재의 공직 유치를 위한 국가공무원 경력채용시험(전시 디자인 전문경력관 나군)을 다음과 같이 공고하여 시행하오니 많은 응시 바랍니다. ㅇ 임용예정인원 : 전문경력관 나군(전시 디자인) 1명 ㅇ 접수일시 : 2026. 12. 10.(목) 09:00 ~ 12. 14.(월) 18:00 ㅇ 원서접수 및…",
@@ -3543,43 +3543,6 @@
    ],
    "matched": [
     "세계유산"
-   ]
-  },
-  {
-   "id": "jobkorea:50298097",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50298097",
-   "title": "당림미술관 2027년 `예비학예인력` 모집 공고",
-   "company": "당림미술관",
-   "region": "충남 아산시",
-   "experience": "신입·경력 학력",
-   "education": "초대졸이상",
-   "employmentType": "계약직",
-   "salary": "월급 223만원",
-   "sector": "문화·공연·예술, 학교·특수학교교사",
-   "postedAt": "2026-11-03",
-   "startAt": "2026-11-03",
-   "deadline": "2026-12-16",
-   "deadlineText": "",
-   "summary": "모집분야: 예비학예사\n고용형태: 계약직\n급여: 월급 223만원\n근무지: 충남 아산시 송악면 외암로1182번길 34-19 (외암리, 당림미술관) 당림미술관\n근무시간: 주5일 (화, 수, 목, 토, 일)",
-   "qualifications": "경력: 신입·경력 학력\n학력: 초대졸이상",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-10",
-   "detailAt": "2026-12-10",
-   "detailOk": true,
-   "score": 30,
-   "tier": "high",
-   "tags": [
-    "curation"
-   ],
-   "matched": [
-    "학예",
-    "미술관",
-    "학예사"
    ]
   },
   {
@@ -4481,17 +4444,17 @@
    "title": "(사)남도문화유산연구원 2027년 국가유산돌봄사업...",
    "company": "사단법인 남도문화유산연구원",
    "region": "전남광주 목포시",
-   "experience": "신입 학력",
+   "experience": "신입 지원 가능",
    "education": "학력무관",
    "employmentType": "계약직",
-   "salary": "월급 228 만원",
+   "salary": "월급 220만원~",
    "sector": "월급 220만원~",
    "postedAt": "2026-12-04",
    "startAt": "2026-12-04",
    "deadline": "2026-12-13",
    "deadlineText": "",
-   "summary": "고용형태: 계약직\n급여: 월급 228 만원\n근무지: 전남광주 목포시",
-   "qualifications": "경력: 신입 학력\n학력: 학력무관",
+   "summary": "전남광주 목포시 · 신입 지원 가능 · 월급 220만원~ · 월급 220만원~",
+   "qualifications": "경력: 신입 지원 가능",
    "kind": "job",
    "official": false,
    "foundBy": "국가유산",
@@ -5827,6 +5790,42 @@
    ]
   },
   {
+   "id": "jobkorea:50298097",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50298097",
+   "title": "당림미술관 2027년 `예비학예인력` 모집 공고",
+   "company": "당림미술관",
+   "region": "충남 아산시",
+   "experience": "신입 지원 가능",
+   "education": "초대졸이상",
+   "employmentType": "계약직",
+   "salary": "월급 ~220만원",
+   "sector": "문화·공연·예술, 학교·특수학교교사",
+   "postedAt": "2026-11-03",
+   "startAt": "2026-11-03",
+   "deadline": "2026-12-16",
+   "deadlineText": "",
+   "summary": "충남 아산시 · 신입 지원 가능 · 문화·공연·예술, 학교·특수학교교사 · 월급 ~220만원",
+   "qualifications": "경력: 신입 지원 가능",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-11-04",
+   "lastSeen": "2026-12-10",
+   "detailAt": "2026-12-10",
+   "detailOk": true,
+   "score": 24,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "학예",
+    "미술관"
+   ]
+  },
+  {
    "id": "jobkorea:50301491",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -6758,17 +6757,17 @@
    "title": "문화유산 활용사업 담당자 채용",
    "company": "재단법인 나라문화연구원",
    "region": "전남광주 여수시",
-   "experience": "경력무관 학력",
+   "experience": "경력무관",
    "education": "학력무관",
    "employmentType": "정규직",
-   "salary": "월급 225 ~225 만원",
+   "salary": "월급 ~220만원",
    "sector": "월급 ~220만원",
    "postedAt": "2026-11-03",
    "startAt": "2026-11-03",
    "deadline": "2026-12-31",
    "deadlineText": "",
-   "summary": "고용형태: 정규직\n급여: 월급 225 ~225 만원\n근무지: 전남광주 여수시",
-   "qualifications": "경력: 경력무관 학력\n학력: 학력무관",
+   "summary": "전남광주 여수시 · 경력무관 · 월급 ~220만원 · 월급 ~220만원",
+   "qualifications": "경력: 경력무관",
    "kind": "job",
    "official": false,
    "foundBy": "문화유산",
@@ -9189,11 +9188,6 @@
      "source": "jobkorea",
      "sourceName": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513611"
-    },
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50499956"
     }
    ]
   },
