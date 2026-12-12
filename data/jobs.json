@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-12T02:42:13.197Z",
+ "updatedAt": "2026-12-12T11:58:49.520Z",
  "today": "2026-12-12",
- "count": 399,
- "newToday": 1,
+ "count": 401,
+ "newToday": 3,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
    "count": 415,
-   "ms": 35656
+   "ms": 36289
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
    "count": 194,
-   "ms": 19443
+   "ms": 19320
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 10882
+   "ms": 10463
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 7517
+   "ms": 6520
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5096
+   "ms": 4950
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 10172
+   "ms": 10196
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 48,
-   "ms": 21987
+   "ms": 22165
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 2596
+   "ms": 5008
   }
  },
  "categories": [
@@ -12255,6 +12255,72 @@
    "matched": [
     "문화유산연구원",
     "문화유산"
+   ]
+  },
+  {
+   "id": "saramin:55824656",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824656",
+   "title": "[IT중견기업] 금융권 고객 발굴 및 영업 담당자",
+   "company": "(주)에이스파트너스서치펌",
+   "region": "서울 서초구",
+   "experience": "경력15년↑",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "기술영업, SI·시스템통합",
+   "postedAt": "2026-12-12",
+   "startAt": "2026-12-12",
+   "deadline": "2026-12-27",
+   "deadlineText": "",
+   "summary": "서울 서초구 · 정규직 · 경력15년↑ · 대졸↑",
+   "qualifications": "경력: 경력15년↑\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "excavation"
+   ],
+   "matched": [
+    "발굴"
+   ]
+  },
+  {
+   "id": "saramin:55824561",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55824561",
+   "title": "영상기획PD(대리/과장: 마케팅 에이전시 벤처)",
+   "company": "(주)엔엠에스컨설팅",
+   "region": "서울 강남구",
+   "experience": "경력 5~12년",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "기획, 영상디자이너, PD/AD/FD, 영상제작, 영상편집",
+   "postedAt": "2026-12-12",
+   "startAt": "2026-12-12",
+   "deadline": "2026-12-27",
+   "deadlineText": "",
+   "summary": "서울 강남구 · 정규직 · 경력 5~12년 · 대졸↑",
+   "qualifications": "경력: 경력 5~12년\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-12",
+   "lastSeen": "2026-12-12",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시"
    ]
   },
   {
