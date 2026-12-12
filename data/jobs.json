@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T19:57:55.955Z",
+ "updatedAt": "2026-12-12T02:42:13.197Z",
  "today": "2026-12-12",
  "count": 399,
  "newToday": 1,
@@ -7,50 +7,50 @@
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 414,
-   "ms": 34925
+   "count": 415,
+   "ms": 35656
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
    "count": 194,
-   "ms": 19625
+   "ms": 19443
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 10706
+   "ms": 10882
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 6395
+   "ms": 7517
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5197
+   "ms": 5096
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 9667
+   "ms": 10172
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 48,
-   "ms": 18491
+   "ms": 21987
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 2848
+   "ms": 2596
   }
  },
  "categories": [
@@ -1567,7 +1567,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-11",
-   "startAt": "2026-12-17",
+   "startAt": "2026-12-11",
    "deadline": "2026-12-21",
    "deadlineText": "",
    "summary": "채용직급: 기록연구사 1명 학예연구사 1명\n근무지역: 부산광역시 동구 , 경기도 평택시\nㅇ 모집분야 : 기록연구사(1명, 평택), 학예연구사(1명, 부산) ㅇ 선발직급 : 연구사(6급 상당) ㅇ 고용형태 : 정규직 ㅇ 자격요건 : 기록연구사(자격증, 학위 중 택 1), 학예연구사(경력 1, 경력 2, 학위 중 택 1) ㅇ 접수기간 : 2026년 12월 17일(목) ~ 2026년 12월 21일(월) ㅇ 응시방법 : 등기우편 접수(다른 방법으로는 접수하지 않음) ㅇ 문의처 : 기록연구사(031-680-7212), 학…",
@@ -3366,17 +3366,17 @@
    "title": "신생 박물관에서 학예직원을 모집합니다.",
    "company": "에로스박물관",
    "region": "전남광주 신안군",
-   "experience": "경력무관 학력",
+   "experience": "경력무관",
    "education": "대졸이상",
    "employmentType": "계약직",
-   "salary": "월급 250 ~250 만원",
+   "salary": "월급 ~250만원",
    "sector": "월급 ~250만원",
    "postedAt": "2026-11-12",
    "startAt": "2026-11-12",
    "deadline": "2027-01-10",
    "deadlineText": "",
-   "summary": "고용형태: 계약직\n급여: 월급 250 ~250 만원\n근무지: 전남광주 신안군",
-   "qualifications": "경력: 경력무관 학력\n학력: 대졸이상",
+   "summary": "전남광주 신안군 · 경력무관 · 월급 ~250만원 · 월급 ~250만원",
+   "qualifications": "경력: 경력무관",
    "kind": "job",
    "official": false,
    "foundBy": "박물관 학예",
@@ -11056,7 +11056,7 @@
    "startAt": "2026-11-18",
    "deadline": "2026-12-02",
    "deadlineText": "",
-   "summary": "채용구분: 신입+경력\n고용형태: 비정규직\n채용인원: 1명\n근무지: 경북\n근무분야: 전문직\n학력: 석사,박사",
+   "summary": "한국도로공사 · 경북 · 비정규직 · 마감",
    "qualifications": "우대: 취업지원대상자 등",
    "kind": "job",
    "official": true,
@@ -11070,6 +11070,47 @@
    "tags": [],
    "matched": [
     "문화유산"
+   ]
+  },
+  {
+   "id": "momo365:28966",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966",
+   "title": "2026년 제4차 용산문화재단 직원 공개경쟁채용 공고",
+   "company": "용산문화재단",
+   "region": "서울",
+   "experience": "",
+   "education": "",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-11-18",
+   "startAt": "2026-11-18",
+   "deadline": "2026-11-26",
+   "deadlineText": "",
+   "summary": "용산문화재단 · 서울 · 정규직",
+   "qualifications": "",
+   "kind": "job",
+   "official": false,
+   "firstSeen": "2026-11-18",
+   "lastSeen": "2026-12-12",
+   "applyUrl": "https://yongsanculture.or.kr/site/main/archive/post/2026%EB%85%84-%EC%A0%9C4%EC%B0%A8-%EC%9A%A9%EC%82%B0%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0?cp=1&sortDirection=DESC&listType=list&catId=2",
+   "attachments": [
+    {
+     "name": "2026년 제4차 용산문화재단 직원 채용 공고문.pdf",
+     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966"
+    }
+   ],
+   "detailAt": "2026-12-12",
+   "detailOk": true,
+   "score": 12,
+   "tier": "mid",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "문화재단"
    ]
   },
   {
@@ -12181,47 +12222,6 @@
    ]
   },
   {
-   "id": "momo365:28966",
-   "source": "momo365",
-   "sourceName": "모모365",
-   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966",
-   "title": "2026년 제4차 용산문화재단 직원 공개경쟁채용 공고",
-   "company": "용산문화재단",
-   "region": "서울",
-   "experience": "",
-   "education": "",
-   "employmentType": "정규직",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-11-18",
-   "startAt": "2026-11-18",
-   "deadline": "2026-11-26",
-   "deadlineText": "",
-   "summary": "원서접수 바로가기 https://yongsanculture.incruit.com/",
-   "qualifications": "",
-   "kind": "job",
-   "official": false,
-   "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-12",
-   "applyUrl": "https://yongsanculture.or.kr/site/main/archive/post/2026%EB%85%84-%EC%A0%9C4%EC%B0%A8-%EC%9A%A9%EC%82%B0%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0?cp=1&sortDirection=DESC&listType=list&catId=2",
-   "attachments": [
-    {
-     "name": "2026년 제4차 용산문화재단 직원 채용 공고문.pdf",
-     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28966"
-    }
-   ],
-   "detailAt": "2026-12-12",
-   "detailOk": true,
-   "score": 10,
-   "tier": "mid",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "문화재단"
-   ]
-  },
-  {
    "id": "jobkorea:5640575",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -12255,6 +12255,41 @@
    "matched": [
     "문화유산연구원",
     "문화유산"
+   ]
+  },
+  {
+   "id": "jobkorea:50520259",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520259",
+   "title": "미디어아트 실감콘텐츠 전시/영상 콘텐츠 기획자 모집",
+   "company": "㈜제이디디지털스튜디오",
+   "region": "서울 구로구",
+   "experience": "신입 지원 가능",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "디자인·CAD, 영상디자이너, 아트디렉터, AI기획자",
+   "postedAt": "2026-12-10",
+   "startAt": "2026-12-10",
+   "deadline": "2027-02-07",
+   "deadlineText": "",
+   "summary": "서울 구로구 · 신입 지원 가능 · 디자인·CAD, 영상디자이너, 아트디렉터, AI기획자",
+   "qualifications": "경력: 신입 지원 가능",
+   "kind": "job",
+   "official": false,
+   "foundBy": "국가유산",
+   "firstSeen": "2026-12-11",
+   "lastSeen": "2026-12-12",
+   "detailAt": "2026-12-11",
+   "detailOk": true,
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시"
    ]
   },
   {
@@ -12316,41 +12351,6 @@
    "foundBy": "발굴",
    "firstSeen": "2026-12-11",
    "lastSeen": "2026-12-12",
-   "score": 9,
-   "tier": "mid",
-   "tags": [
-    "curation"
-   ],
-   "matched": [
-    "전시"
-   ]
-  },
-  {
-   "id": "jobkorea:50520259",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50520259",
-   "title": "미디어아트 실감콘텐츠 전시/영상 콘텐츠 기획자 모집",
-   "company": "㈜제이디디지털스튜디오",
-   "region": "서울 구로구",
-   "experience": "신입 지원 가능",
-   "education": "",
-   "employmentType": "",
-   "salary": "",
-   "sector": "디자인·CAD, 영상디자이너, 아트디렉터, AI기획자",
-   "postedAt": "2026-12-10",
-   "startAt": "2026-12-10",
-   "deadline": "2027-02-07",
-   "deadlineText": "",
-   "summary": "서울 구로구 · 신입 지원 가능 · 디자인·CAD, 영상디자이너, 아트디렉터, AI기획자",
-   "qualifications": "경력: 신입 지원 가능",
-   "kind": "job",
-   "official": false,
-   "foundBy": "국가유산",
-   "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-12",
-   "detailAt": "2026-12-11",
-   "detailOk": true,
    "score": 9,
    "tier": "mid",
    "tags": [
@@ -13132,7 +13132,7 @@
    "education": "초대졸↑",
    "employmentType": "정규직·해외취업",
    "salary": "",
-   "sector": "문화재, 미술관, 박물관, 고객안내, 고객응대",
+   "sector": "문화재, 미술관, 박물관, 공연기획, 공연예술",
    "postedAt": "2026-12-03",
    "startAt": "2026-12-03",
    "deadline": "2026-12-21",
@@ -13191,41 +13191,6 @@
      "sourceName": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50442713"
     }
-   ]
-  },
-  {
-   "id": "saramin:55680443",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55680443",
-   "title": "[경기문화재단] 2026년 제11차 기간제 근로자 채용(휴직대체)",
-   "company": "(주)커리어넷",
-   "region": "경기 수원시 팔달구",
-   "experience": "경력무관",
-   "education": "학력무관",
-   "employmentType": "계약직",
-   "salary": "",
-   "sector": "사무직, 사무행정, 콘텐츠기획, 홍보물, 문화기획",
-   "postedAt": "2026-11-26",
-   "startAt": "2026-11-26",
-   "deadline": "2026-12-14",
-   "deadlineText": "",
-   "summary": "경기 수원시 팔달구 · 계약직 · 경력무관 · 학력무관",
-   "qualifications": "경력: 경력무관\n학력: 학력무관",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-12",
-   "score": 8,
-   "tier": "mid",
-   "tags": [
-    "education",
-    "institution"
-   ],
-   "matched": [
-    "문화기획",
-    "문화재단"
    ]
   },
   {
@@ -13454,7 +13419,7 @@
    "education": "학력무관",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 박물관, 연구원, 고객안내",
+   "sector": "문화재, 미술관, 박물관, 사무행정, 공연기획",
    "postedAt": "2026-12-10",
    "startAt": "2026-12-10",
    "deadline": "2026-12-31",
@@ -13966,6 +13931,39 @@
    ],
    "matched": [
     "문화기획"
+   ]
+  },
+  {
+   "id": "saramin:55680443",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55680443",
+   "title": "[경기문화재단] 2026년 제11차 기간제 근로자 채용(휴직대체)",
+   "company": "(주)커리어넷",
+   "region": "경기 수원시 팔달구",
+   "experience": "경력무관",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "",
+   "sector": "기획, 홍보, 사무직, 사무행정, 콘텐츠기획",
+   "postedAt": "2026-11-26",
+   "startAt": "2026-11-26",
+   "deadline": "2026-12-14",
+   "deadlineText": "",
+   "summary": "경기 수원시 팔달구 · 계약직 · 경력무관 · 학력무관",
+   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-11-26",
+   "lastSeen": "2026-12-12",
+   "score": 6,
+   "tier": "low",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "문화재단"
    ]
   },
   {
@@ -15780,7 +15778,7 @@
    "url": "https://job.alio.go.kr/recruitview.do?idx=307375",
    "title": "[덕유산] 덕유산국립공원사무소 2027년 국립공원지킴이 모집 공고",
    "company": "국립공원공단",
-   "region": "경남,전북",
+   "region": "경남 외 1",
    "experience": "",
    "education": "학력무관",
    "employmentType": "비정규직",
@@ -15790,7 +15788,7 @@
    "startAt": "2026-11-24",
    "deadline": "2026-12-04",
    "deadlineText": "",
-   "summary": "채용구분: 신입+경력\n고용형태: 비정규직\n채용인원: 8명\n근무지: 경남,전북\n근무분야: 계약직\n학력: 학력무관",
+   "summary": "국립공원공단 · 경남 외 1 · 비정규직 · 마감",
    "qualifications": "우대: 국립공원 지역주민, 관련분야 경력자, 취업지원대상자, 봉사활동 실적(최근3년) 보유자, 취업취약계층",
    "kind": "job",
    "official": true,
