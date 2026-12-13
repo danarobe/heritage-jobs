@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-13T09:47:32.086Z",
- "today": "2026-12-13",
- "count": 396,
- "newToday": 1,
+ "updatedAt": "2026-12-13T18:11:28.805Z",
+ "today": "2026-12-14",
+ "count": 391,
+ "newToday": 2,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 410,
-   "ms": 37173
+   "count": 425,
+   "ms": 35198
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 189,
-   "ms": 18000
+   "count": 188,
+   "ms": 17903
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 12533
+   "ms": 11676
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 6941
+   "ms": 7833
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 10249
+   "ms": 5123
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 10951
+   "ms": 11004
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 48,
-   "ms": 23763
+   "ms": 17970
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 5622
+   "ms": 3052
   }
  },
  "categories": [
@@ -209,7 +209,7 @@
    "official": true,
    "author": "윤상구",
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "채용 공고문.pdf",
@@ -376,7 +376,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-31",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 56,
    "tier": "high",
    "tags": [
@@ -412,7 +412,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 56,
    "tier": "high",
    "tags": [
@@ -492,7 +492,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "detailAt": "2026-12-11",
    "detailOk": true,
@@ -673,7 +673,7 @@
    "official": true,
    "author": "조혜연",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 50,
    "tier": "high",
    "tags": [
@@ -751,7 +751,7 @@
    "official": true,
    "author": "배현녀",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "국립문화유산연구원 행정운영과 공무직근로자 채용 재공고.hwp",
@@ -806,7 +806,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-02",
-   "startAt": "2026-12-02",
+   "startAt": "2026-12-07",
    "deadline": "2026-12-10",
    "deadlineText": "",
    "summary": "채용직급: 시설물관리원 다급 1명\n근무지역: 대전광역시 유성구\n국립문화유산연구원 공고 제2026-109호 국립문화유산연구원 행정운영과에서 공무직 근로자(시설물관리원 다급)를 다음과 같이 채용하오니 많은 지원 바랍니다. 2026년 12월 2일 국립문화유산연구원장 1. 채용분야 및 인원 : 공무직 근로자(시설물관리원 다급) 1명 2. 채용방법 ㅇ 1차 : 서류전형 ㅇ 2차 : 면접전형(서류전형 합격자에 한함) 3. 채용일정 ㅇ 채용공고 : 2026. 12. 2.(수) ~ 12. 10.(목) …",
@@ -815,7 +815,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "국립문화유산연구원 행정운영과 공무직근로자 채용 재공고.hwp",
@@ -830,7 +830,7 @@
      "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401051"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 48,
    "tier": "high",
@@ -981,7 +981,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "공무직 근로자 채용 공고문 및 응시원서.hwpx",
@@ -1171,7 +1171,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95957",
    "attachments": [
     {
@@ -1223,7 +1223,7 @@
    "official": true,
    "author": "윤상구",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 44,
    "tier": "high",
    "tags": [
@@ -1260,7 +1260,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 44,
    "tier": "high",
    "tags": [
@@ -1302,7 +1302,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 44,
    "tier": "high",
    "tags": [
@@ -1422,7 +1422,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "detailAt": "2026-12-09",
    "detailOk": true,
@@ -1462,7 +1462,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 43,
    "tier": "high",
    "tags": [
@@ -1497,7 +1497,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 43,
    "tier": "high",
    "tags": [
@@ -1576,7 +1576,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-12",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "261211 2026년 제2회 해양수산부 연구직공무원(기록·학예연구사) 경력경쟁채용시험 공고.pdf",
@@ -1625,7 +1625,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "1-1. 충청북도역사문화연구원 문화유산돌봄센터 기간제(행정) 채용 공고.hwp",
@@ -1670,7 +1670,7 @@
    "official": true,
    "author": "이창화",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 41,
    "tier": "high",
    "tags": [
@@ -1744,7 +1744,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 41,
    "tier": "high",
    "tags": [
@@ -1780,7 +1780,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026 수성문화재단 미술관 전문 학예인력 채용 공고.pdf",
@@ -1839,7 +1839,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 40,
    "tier": "high",
    "tags": [
@@ -1924,7 +1924,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 38,
    "tier": "high",
    "tags": [
@@ -1958,7 +1958,7 @@
    "official": true,
    "author": "김민범",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 38,
    "tier": "high",
    "tags": [
@@ -2041,7 +2041,7 @@
    "official": true,
    "author": "김민범",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 38,
    "tier": "high",
    "tags": [
@@ -2086,7 +2086,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "",
    "detailAt": "2026-12-10",
@@ -2125,8 +2125,8 @@
    "official": false,
    "foundBy": "박물관 학예",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
-   "detailAt": "2026-12-08",
+   "lastSeen": "2026-12-14",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 37,
    "tier": "high",
@@ -2166,7 +2166,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 37,
    "tier": "high",
    "tags": [
@@ -2248,7 +2248,7 @@
    "official": true,
    "author": "조미정",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "한국전통문화대학교 전통건축학과 연구교수 채용 계획 공고문.hwpx",
@@ -2259,7 +2259,7 @@
      "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVMk56az0=&bbzId=newexam"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 36,
    "tier": "high",
@@ -2296,7 +2296,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "261204 학예연구사(한시임기제6호) 경력경쟁채용 공고문.pdf",
@@ -2438,7 +2438,7 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 36,
    "tier": "high",
    "tags": [
@@ -2448,54 +2448,6 @@
     "문화재연구원",
     "조사연구원",
     "문화재"
-   ]
-  },
-  {
-   "id": "gojobs:307068",
-   "source": "gojobs",
-   "sourceName": "나라일터",
-   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307068",
-   "title": "2026년 제3회 예산군 지방임기제공무원 임용시험 변경 시행계획 공고(보건관리자, 환경오염 지도단속, 학예연구사, 치매안심센터 운영 인력, 한시임기제)",
-   "company": "충청남도 예산군",
-   "region": "충청남도 예산군",
-   "experience": "",
-   "education": "",
-   "employmentType": "임기제",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-10-29",
-   "startAt": "2026-10-29",
-   "deadline": "2026-11-13",
-   "deadlineText": "",
-   "summary": "채용직급: 지방시간선택제임기제 라급 3명 지방시간선택제임기제 마급 1명 한시임기제 9호 1명\n근무지역: 충청남도 예산군\n○ 모집분야 : 보건관리자, 환경오염 지도단속, 학예연구사, 치매안심센터 운영 인력, 한시임기제(9호) ○ 선발직급 : 시간임기제 라급(3명), 시간임기제 마급(1명), 한시임기제 9호(1명) ○ 고용형태 : 시간선택제 임기제 ○ 자격요건 : 공고문 및 예산군청 홈페이지 채용 공고 참조 ○ 접수기간 : 2026. 11. 10.(화) ~ 2026. 11. 13.(금) ○ 접수처 : 예산군청 5층 자치행정과 행정팀(충청남도 예산군…",
-   "qualifications": "○ 자격요건 : 공고문 및 예산군청 홈페이지 채용 공고 참조\n○ 접수기간 : 2026. 11. 10.(화) ~ 2026. 11. 13.(금)\n○ 접수처 : 예산군청 5층 자치행정과 행정팀(충청남도 예산군 예산읍 군청로 22, 예산군청 자치행정과 행정팀)\n○ 응시방법 : 방문 또는 우편접수(우편은 원서접수 마감일 우편 소인에 한해 유효, 익일특급 이용)",
-   "kind": "job",
-   "official": true,
-   "foundBy": "학예",
-   "firstSeen": "2026-10-30",
-   "lastSeen": "2026-11-19",
-   "attachments": [
-    {
-     "name": "(공고문)2026년 제3회 예산군 지방임기제공무원 임용시험 변경 시행계획.pdf",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307068"
-    },
-    {
-     "name": "(응시원서)2026년 제3회 예산군 지방임기제공무원 임용시험.hwpx",
-     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=307068"
-    }
-   ],
-   "detailAt": "2026-11-17",
-   "detailOk": true,
-   "score": 36,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "research"
-   ],
-   "matched": [
-    "학예",
-    "학예연구",
-    "연구사"
    ]
   },
   {
@@ -2560,7 +2512,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 35,
    "tier": "high",
    "tags": [
@@ -2596,7 +2548,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "(공고문) 국가유산청 공무원 경력경쟁채용시험 공고.hwp",
@@ -2656,7 +2608,7 @@
    "official": true,
    "author": "이창화",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 35,
    "tier": "high",
    "tags": [
@@ -2694,7 +2646,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 34,
    "tier": "high",
    "tags": [
@@ -2731,7 +2683,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 34,
    "tier": "high",
    "tags": [
@@ -2766,7 +2718,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "★2026년 국립중앙박물관 전문경력관 나군(전시 디자인) 경력경쟁채용 공고.pdf",
@@ -2811,7 +2763,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95909",
    "attachments": [
     {
@@ -3196,7 +3148,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 32,
    "tier": "high",
    "tags": [
@@ -3231,7 +3183,7 @@
    "official": true,
    "author": "문철훈",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 32,
    "tier": "high",
    "tags": [
@@ -3265,7 +3217,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 32,
    "tier": "high",
    "tags": [
@@ -3303,7 +3255,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 32,
    "tier": "high",
    "tags": [
@@ -3342,7 +3294,7 @@
    "official": false,
    "foundBy": "박물관 학예",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-12",
    "detailOk": true,
    "score": 32,
@@ -3385,7 +3337,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 31,
    "tier": "high",
    "tags": [
@@ -3461,7 +3413,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-11",
    "detailOk": true,
    "score": 30,
@@ -3500,7 +3452,7 @@
    "sector": "박물관, 학예사, 공공기관",
    "postedAt": "2026-12-01",
    "startAt": "2026-12-01",
-   "deadline": "2026-12-15",
+   "deadline": null,
    "deadlineText": "",
    "summary": "경남 김해시 · 기간제·계약직 · 경력1년↑ · 대졸↑ · 263 만원",
    "qualifications": "경력: 경력1년↑\n학력: 대졸↑",
@@ -3508,7 +3460,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 30,
    "tier": "high",
    "tags": [
@@ -3584,7 +3536,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 30,
    "tier": "high",
    "tags": [
@@ -3665,7 +3617,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 30,
    "tier": "high",
    "tags": [
@@ -3711,7 +3663,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-10-22",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "https://kha.careerlink.kr/",
    "detailAt": "2026-12-09",
@@ -3748,7 +3700,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "https://kha.careerlink.kr/",
    "detailAt": "2026-12-10",
@@ -3821,7 +3773,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95931",
    "attachments": [],
    "detailAt": "2026-12-09",
@@ -3863,7 +3815,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "대한민국역사박물관 청원경찰 채용공고.pdf",
@@ -3957,7 +3909,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -3992,7 +3944,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -4026,7 +3978,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -4064,7 +4016,7 @@
    "official": true,
    "author": "박승주",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 제7차 궁능유적본부(창경궁관리소) 공무직 등 근로자 채용 공고.hwpx",
@@ -4114,7 +4066,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -4148,7 +4100,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -4187,7 +4139,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -4521,7 +4473,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -4557,7 +4509,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 28,
    "tier": "high",
    "tags": [
@@ -4591,7 +4543,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 27,
    "tier": "high",
    "tags": [
@@ -4710,7 +4662,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 27,
    "tier": "high",
    "tags": [
@@ -4763,42 +4715,6 @@
    ]
   },
   {
-   "id": "jobkorea:50275699",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50275699",
-   "title": "재단법인 산들문화유산연구원 채용공고",
-   "company": "재단법인 산들문화유산연구원",
-   "region": "경기 오산시",
-   "experience": "오늘 마감! 놓치지 마세요!",
-   "education": "대졸이상",
-   "employmentType": "정규직",
-   "salary": "연봉 2,800만원~",
-   "sector": "협회·단체, R&D·연구원",
-   "postedAt": "2026-10-30",
-   "startAt": "2026-10-30",
-   "deadline": "2026-11-13",
-   "deadlineText": "",
-   "summary": "경기 오산시 · 오늘 마감! 놓치지 마세요! · 협회·단체, R&D·연구원 · 연봉 2,800만원~",
-   "qualifications": "경력: 오늘 마감! 놓치지 마세요!",
-   "kind": "job",
-   "official": false,
-   "foundBy": "국가유산",
-   "firstSeen": "2026-10-31",
-   "lastSeen": "2026-11-13",
-   "detailAt": "2026-11-12",
-   "detailOk": true,
-   "score": 27,
-   "tier": "high",
-   "tags": [
-    "excavation"
-   ],
-   "matched": [
-    "문화유산연구원",
-    "문화유산"
-   ]
-  },
-  {
    "id": "momo365:28969",
    "source": "momo365",
    "sourceName": "모모365",
@@ -4820,7 +4736,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-10-20",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95766",
    "attachments": [
     {
@@ -4913,7 +4829,7 @@
    "official": true,
    "author": "민홍기",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 26,
    "tier": "high",
    "tags": [
@@ -4948,7 +4864,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "국립한글박물관 기간제 근로자 채용 공고(교육 프로그램).hwpx",
@@ -4996,7 +4912,7 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-12",
    "detailOk": true,
    "score": 26,
@@ -5036,7 +4952,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 26,
    "tier": "high",
    "tags": [
@@ -5072,7 +4988,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 26,
    "tier": "high",
    "tags": [
@@ -5215,23 +5131,23 @@
    "title": "뮤지엄호두 미술관 학예책임자 구인공고",
    "company": "뮤지엄호두 주식회사",
    "region": "충남 천안시",
-   "experience": "경력",
+   "experience": "학력",
    "education": "대졸이상",
    "employmentType": "정규직",
-   "salary": "월급 270만원~",
+   "salary": "월급 270 만원",
    "sector": "월급 270만원~",
    "postedAt": "2026-11-04",
    "startAt": "2026-11-04",
    "deadline": "2027-01-03",
    "deadlineText": "",
-   "summary": "충남 천안시 · 경력 · 월급 270만원~ · 월급 270만원~",
-   "qualifications": "경력: 경력",
+   "summary": "고용형태: 정규직\n급여: 월급 270 만원\n근무지: 충남 천안시 동남구",
+   "qualifications": "경력: 학력\n학력: 대졸이상",
    "kind": "job",
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-13",
-   "detailAt": "2026-12-08",
+   "lastSeen": "2026-12-14",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 26,
    "tier": "high",
@@ -5273,7 +5189,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-11",
    "detailOk": true,
    "score": 26,
@@ -5310,7 +5226,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 26,
    "tier": "high",
    "tags": [
@@ -5392,7 +5308,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 26,
    "tier": "high",
    "tags": [
@@ -5426,7 +5342,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 26,
    "tier": "high",
    "tags": [
@@ -5459,7 +5375,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 26,
    "tier": "high",
    "tags": [
@@ -5493,7 +5409,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-10",
    "detailOk": true,
    "score": 25,
@@ -5532,7 +5448,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "채용공고문.pdf",
@@ -5581,7 +5497,7 @@
    "official": true,
    "author": "장준용",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 24,
    "tier": "high",
    "tags": [
@@ -5617,7 +5533,7 @@
    "official": true,
    "author": "전성신",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 제11차 조선왕릉중부지구관리소 공무직 등 근로자 채용 공고(안).hwp",
@@ -5628,7 +5544,7 @@
      "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVMk9EUT0=&bbzId=newexam"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 24,
    "tier": "high",
@@ -5667,7 +5583,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-13",
    "detailOk": true,
    "score": 24,
@@ -5704,7 +5620,7 @@
    "official": true,
    "author": "김병주",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "한국전통문화대학교 총무과 시설계(공무직) 채용공고.hwpx",
@@ -5838,7 +5754,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 24,
    "tier": "high",
    "tags": [
@@ -5958,7 +5874,7 @@
    "official": true,
    "author": "주영선",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 22,
    "tier": "high",
    "tags": [
@@ -5992,7 +5908,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 22,
    "tier": "high",
    "tags": [
@@ -6281,7 +6197,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 22,
    "tier": "high",
    "tags": [
@@ -6482,37 +6398,38 @@
    ]
   },
   {
-   "id": "saramin:55663845",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55663845",
-   "title": "2026년도 공무직(학예사) 채용공고",
-   "company": "재단법인 세미원",
-   "region": "경기 양평군",
-   "experience": "경력무관",
-   "education": "학력무관",
+   "id": "jobkorea:50402468",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402468",
+   "title": "문화재 실측도면·편집",
+   "company": "(합자회사)한빛",
+   "region": "경기 수원시",
+   "experience": "경력무관 학력",
+   "education": "초대졸이상",
    "employmentType": "정규직",
-   "salary": "2,683 만원",
-   "sector": "문화재, 잡화매장",
-   "postedAt": "2026-11-24",
-   "startAt": "2026-11-24",
-   "deadline": null,
+   "salary": "연봉 2,700~3,500만원 (면접 후 결정)",
+   "sector": "디자인·CAD, 건축가",
+   "postedAt": "2026-11-20",
+   "startAt": "2026-11-20",
+   "deadline": "2026-12-20",
    "deadlineText": "",
-   "summary": "경기 양평군 · 정규직 · 경력무관 · 학력무관 · 2,683 만원",
-   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "summary": "모집분야: 실측도면작성, 포토샵,일러스트\n고용형태: 정규직\n급여: 연봉 2,700~3,500만원 (면접 후 결정)\n근무지: 경기 수원시 권선구 세지로140번길 15 (권선동) 한빛\n근무시간: 주5일(월~금)",
+   "qualifications": "경력: 경력무관 학력\n학력: 초대졸이상",
    "kind": "job",
    "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-06",
+   "foundBy": "문화재",
+   "firstSeen": "2026-11-20",
+   "lastSeen": "2026-12-14",
+   "detailAt": "2026-12-14",
+   "detailOk": true,
    "score": 20,
    "tier": "high",
    "tags": [
-    "curation"
+    "conservation"
    ],
    "matched": [
-    "학예",
-    "학예사",
+    "실측",
     "문화재"
    ]
   },
@@ -6650,53 +6567,6 @@
    ]
   },
   {
-   "id": "khs:34636",
-   "source": "khs",
-   "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10038&no=34636&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
-   "title": "2026년 제10차 궁능유적본부 조선왕릉중부지구관리소 공무직 등 근로자 공개채용 공고",
-   "company": "국가유산청",
-   "region": "",
-   "experience": "",
-   "education": "",
-   "employmentType": "공무직",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-11-10",
-   "startAt": "2026-11-10",
-   "deadline": "2026-11-13",
-   "deadlineText": "",
-   "summary": "궁능유적본부 조선왕릉중부지구관리소에서 근무할 공무직 등 근로자를 다음과 같이 공개경쟁 채용하오니 많은 지원 바랍니다. 1. 채용분야 및 인원 (* 세부사항은 공고문 참조) ㅇ 시설물관리원 다급 3명(공무직)- 정릉,의릉,선릉 시설물관리원 다급 1명(기간제)- 정릉 ㅇ 안전관리원(야간) 1명(공무직)- 정릉 ㅇ 안전관리원(야간) 1명(촉탁직)- 선릉 2. 선발방법 ㅇ 1차: 서류심사 ㅇ 2차: 면접시험(서류심사 합격자에 한함) 3. 채용일정 ㅇ 응시원서 접수: 2026. 11. 13.(금) ~ 11. 17.(화) * 등기우편접수(마감전 소인분까지 인정) * 세부일정은 …",
-   "qualifications": "",
-   "kind": "job",
-   "official": true,
-   "author": "전성신",
-   "firstSeen": "2026-11-10",
-   "lastSeen": "2026-11-24",
-   "attachments": [
-    {
-     "name": "2026년 제10차 조선왕릉중부지구관리소 공무직 등 근로자 채용 공고.hwp",
-     "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVME9UZz0=&bbzId=newexam"
-    },
-    {
-     "name": "2026년 제10차 조선왕릉중부지구관리소 공무직 등 근로자 채용 공고.pdf",
-     "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVME9Uaz0=&bbzId=newexam"
-    }
-   ],
-   "detailAt": "2026-11-22",
-   "detailOk": true,
-   "score": 20,
-   "tier": "high",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "궁능유적본부",
-    "국가유산청",
-    "국가유산"
-   ]
-  },
-  {
    "id": "gojobs:307978",
    "source": "gojobs",
    "sourceName": "나라일터",
@@ -6765,7 +6635,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-10",
    "detailOk": true,
    "score": 20,
@@ -6802,7 +6672,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 19,
    "tier": "high",
    "tags": [
@@ -6834,7 +6704,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95933",
    "attachments": [],
    "detailAt": "2026-12-09",
@@ -6876,7 +6746,7 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-13",
    "detailOk": true,
    "score": 19,
@@ -7127,7 +6997,7 @@
    "official": true,
    "author": "유종호",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 경복궁관리소 공무직 등 근로자 채용(7차) 공고.hwp",
@@ -7178,7 +7048,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 18,
    "tier": "high",
    "tags": [
@@ -7212,7 +7082,7 @@
    "official": true,
    "author": "홍준기",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "공고문.hwpx",
@@ -7259,7 +7129,7 @@
    "official": true,
    "author": "전성신",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 18,
    "tier": "high",
    "tags": [
@@ -7294,7 +7164,7 @@
    "official": true,
    "author": "심미숙",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 18,
    "tier": "high",
    "tags": [
@@ -7716,7 +7586,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "",
    "detailAt": "2026-12-13",
@@ -7754,7 +7624,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95738",
    "attachments": [],
    "detailAt": "2026-12-11",
@@ -7868,44 +7738,6 @@
    ]
   },
   {
-   "id": "jobkorea:5716510",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5716510/Ext?siteCode=WN",
-   "title": "문화유산돌봄사업 모니터링팀 기간제 근로자 채용 공...",
-   "company": "사단법인 역사문화연구원마루",
-   "region": "전남광주 순천시",
-   "experience": "오늘 마감! 놓치지 마세요!",
-   "education": "학력무관",
-   "employmentType": "계약직",
-   "salary": "월급 220만원~",
-   "sector": "월급 220만원~",
-   "postedAt": "2026-11-03",
-   "startAt": "2026-11-03",
-   "deadline": "2026-11-13",
-   "deadlineText": "",
-   "summary": "전남광주 순천시 · 오늘 마감! 놓치지 마세요! · 월급 220만원~ · 월급 220만원~",
-   "qualifications": "경력: 오늘 마감! 놓치지 마세요!",
-   "kind": "job",
-   "official": false,
-   "foundBy": "문화유산",
-   "firstSeen": "2026-11-04",
-   "lastSeen": "2026-11-13",
-   "detailAt": "2026-11-10",
-   "detailOk": true,
-   "score": 18,
-   "tier": "high",
-   "tags": [
-    "institution",
-    "research"
-   ],
-   "matched": [
-    "문화유산돌봄",
-    "역사",
-    "문화유산"
-   ]
-  },
-  {
    "id": "jobkorea:5689633",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -7928,7 +7760,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-10-20",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-09",
    "detailOk": true,
    "score": 18,
@@ -7972,7 +7804,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 18,
    "tier": "high",
    "tags": [
@@ -8044,7 +7876,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "[공고문] 2026년 제5차 파주문화재단 직원채용 공고.hwp",
@@ -8062,42 +7894,6 @@
    "matched": [
     "전시",
     "문화재단"
-   ]
-  },
-  {
-   "id": "jobkorea:50402468",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402468",
-   "title": "문화재 실측도면·편집",
-   "company": "(합자회사)한빛",
-   "region": "경기 수원시",
-   "experience": "경력무관",
-   "education": "초대졸이상",
-   "employmentType": "정규직",
-   "salary": "연봉 2,700~3,500만원",
-   "sector": "디자인·CAD, 건축가",
-   "postedAt": "2026-11-20",
-   "startAt": "2026-11-20",
-   "deadline": "2026-12-20",
-   "deadlineText": "",
-   "summary": "경기 수원시 · 경력무관 · 디자인·CAD, 건축가 · 연봉 2,700~3,500만원",
-   "qualifications": "경력: 경력무관",
-   "kind": "job",
-   "official": false,
-   "foundBy": "문화재",
-   "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-13",
-   "detailAt": "2026-12-08",
-   "detailOk": true,
-   "score": 17,
-   "tier": "high",
-   "tags": [
-    "conservation"
-   ],
-   "matched": [
-    "실측",
-    "문화재"
    ]
   },
   {
@@ -8166,7 +7962,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "[공고문]2026년 제6차 파주문화재단 직원(기간제)채용 공고문.hwp",
@@ -8209,7 +8005,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "공고.pdf",
@@ -8254,7 +8050,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "(변경 공고문) 2026년 (재)충북문화재단 제6차 직원(기간제근로자) 공개채용 공고.pdf",
@@ -8299,7 +8095,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "공고문.pdf",
@@ -8347,7 +8143,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "",
    "detailAt": "2026-12-13",
@@ -8385,7 +8181,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 제5회 (재)광명문화재단 직원 공개채용 공고문.pdf",
@@ -8448,29 +8244,31 @@
    ]
   },
   {
-   "id": "saramin:55608814",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608814",
+   "id": "jobkorea:50355157",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50355157",
    "title": "[국립새만금간척박물관] 2026년 제2차 직원 채용 공고(휴직대체)",
-   "company": "(주)커리어넷",
+   "company": "커리어넷",
    "region": "전북 부안군",
-   "experience": "경력무관",
-   "education": "학력무관",
+   "experience": "경력무관 학력",
+   "education": "대졸이상",
    "employmentType": "계약직",
-   "salary": "3,200 만원",
-   "sector": "박물관, 자료조사, 정책연구, 학술연구, 자료조사",
-   "postedAt": "2026-12-02",
-   "startAt": "2026-12-02",
+   "salary": "회사 내규에 따름",
+   "sector": "포털·컨텐츠·커뮤니티, R&D·연구원",
+   "postedAt": "2026-11-12",
+   "startAt": "2026-11-12",
    "deadline": "2026-12-15",
    "deadlineText": "",
-   "summary": "전북 부안군 · 계약직 · 경력무관 · 학력무관 · 3,200 만원",
-   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "summary": "모집분야: 대체직\n고용형태: 계약직\n급여: 회사 내규에 따름\n근무지: 전북 부안군 변산면 새만금로 29-7 (대항리, 국립새만금간척박물관)\n근무시간: 주5일(월~금)",
+   "qualifications": "경력: 경력무관 학력\n학력: 대졸이상",
    "kind": "job",
    "official": false,
-   "foundBy": "학예",
+   "foundBy": "박물관 학예",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
+   "detailAt": "2026-12-14",
+   "detailOk": true,
    "score": 16,
    "tier": "high",
    "tags": [
@@ -8478,15 +8276,13 @@
     "research"
    ],
    "matched": [
-    "박물관",
-    "학술연구",
-    "학술"
+    "박물관"
    ],
    "alsoOn": [
     {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50355157"
+     "source": "saramin",
+     "sourceName": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55608814"
     }
    ]
   },
@@ -8513,7 +8309,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 16,
    "tier": "high",
    "tags": [
@@ -8551,7 +8347,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "공고문(유네스코 국제기록유산센터 정규직 직원 채용)(게시용).pdf",
@@ -8596,7 +8392,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "공고문(유네스코 국제기록유산센터 전략기획실장(계약직) 경력경쟁채용)(게시용).pdf",
@@ -8641,7 +8437,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "(붙임1) 채용 공고문.pdf",
@@ -8689,7 +8485,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "",
    "detailAt": "2026-12-12",
@@ -8726,7 +8522,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "",
    "detailAt": "2026-12-11",
@@ -8764,7 +8560,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 제8차 김포문화재단 직원 채용 공고(6급).pdf",
@@ -8813,7 +8609,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "10회 채용 재공고문.pdf",
@@ -9081,7 +8877,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 15,
    "tier": "high",
    "tags": [
@@ -9089,43 +8885,6 @@
    ],
    "matched": [
     "보존"
-   ]
-  },
-  {
-   "id": "jobkorea:50454085",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50454085",
-   "title": "그룹 문화재단에서 미술관 운영팀장 모십니다",
-   "company": "중견기업(300명이상)",
-   "region": "서울 성북구",
-   "experience": "오늘 마감! 놓치지 마세요!",
-   "education": "",
-   "employmentType": "· 정규직",
-   "salary": "",
-   "sector": "문화·공연·예술, 경영지원",
-   "postedAt": null,
-   "startAt": null,
-   "deadline": null,
-   "deadlineText": "",
-   "summary": "서울 성북구 · 오늘 마감! 놓치지 마세요! · 문화·공연·예술, 경영지원",
-   "qualifications": "경력: 오늘 마감! 놓치지 마세요!",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-06",
-   "detailAt": "2026-12-06",
-   "detailOk": true,
-   "score": 15,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "institution"
-   ],
-   "matched": [
-    "미술관",
-    "문화재단"
    ]
   },
   {
@@ -9193,7 +8952,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 15,
    "tier": "high",
    "tags": [
@@ -9214,23 +8973,23 @@
    "title": "[유니원커뮤니케이션즈]2026년 수소안전뮤지엄 도슨트 모집",
    "company": "㈜유니원커뮤니케이션즈",
    "region": "충북 음성군",
-   "experience": "상여금/인센티브 지급",
+   "experience": "경력무관 학력",
    "education": "학력무관",
    "employmentType": "계약직",
-   "salary": "월급 ~300만원",
+   "salary": "월급 300만원",
    "sector": "광고·홍보·전시, 스태프",
    "postedAt": "2026-11-26",
    "startAt": "2026-11-26",
    "deadline": "2027-01-25",
    "deadlineText": "",
-   "summary": "충북 음성군 · 상여금/인센티브 지급 · 광고·홍보·전시, 스태프 · 월급 ~300만원",
-   "qualifications": "경력: 상여금/인센티브 지급",
+   "summary": "모집분야: [유니원커뮤니케이션즈]2026년 수소안전뮤지\n고용형태: 계약직\n급여: 월급 300만원\n근무지: 충북 음성군 맹동면 연미로 360-33 (두성리) 수소안전뮤지엄\n근무시간: 주5일(화~토)",
+   "qualifications": "경력: 경력무관 학력\n학력: 학력무관",
    "kind": "job",
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
-   "detailAt": "2026-12-08",
+   "lastSeen": "2026-12-14",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 15,
    "tier": "high",
@@ -9315,7 +9074,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-09",
    "detailOk": true,
    "score": 14,
@@ -9351,7 +9110,7 @@
    "official": true,
    "author": "최숙정",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 제9차 공무직 등 근로자 공개경쟁채용 공고문.hwp",
@@ -9366,7 +9125,7 @@
      "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVMk5qZz0=&bbzId=newexam"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 14,
    "tier": "mid",
@@ -9402,7 +9161,7 @@
    "official": true,
    "foundBy": "문화재",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "[변경]2026년 제6회 직원 제한경쟁(보훈) 채용 공고문.pdf",
@@ -9480,7 +9239,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-08",
+   "lastSeen": "2026-12-14",
    "score": 14,
    "tier": "mid",
    "tags": [
@@ -9582,7 +9341,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 14,
    "tier": "mid",
    "tags": [
@@ -9702,7 +9461,7 @@
    "official": true,
    "foundBy": "학예",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 13,
    "tier": "mid",
    "tags": [
@@ -9720,7 +9479,7 @@
    "title": "간송미술문화재단 직원 채용공고 제2026-14호",
    "company": "간송미술문화재단",
    "region": "서울 성북구",
-   "experience": "경력2년↑",
+   "experience": "오늘 마감! 놓치지 마세요!",
    "education": "",
    "employmentType": "",
    "salary": "연봉 2,900~3,300만원",
@@ -9729,13 +9488,13 @@
    "startAt": "2026-12-01",
    "deadline": "2026-12-14",
    "deadlineText": "",
-   "summary": "서울 성북구 · 경력2년↑ · 문화·공연·예술, 큐레이터 · 연봉 2,900~3,300만원",
-   "qualifications": "경력: 경력2년↑",
+   "summary": "서울 성북구 · 오늘 마감! 놓치지 마세요! · 문화·공연·예술, 큐레이터 · 연봉 2,900~3,300만원",
+   "qualifications": "경력: 오늘 마감! 놓치지 마세요!",
    "kind": "job",
    "official": false,
    "foundBy": "박물관 학예",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-13",
    "detailOk": true,
    "score": 13,
@@ -9771,7 +9530,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96058",
    "attachments": [
     {
@@ -9820,7 +9579,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96009",
    "attachments": [
     {
@@ -9869,7 +9628,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96006",
    "attachments": [
     {
@@ -9922,7 +9681,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "http://www.ancf.or.kr/p/6b174f28a6fee9c699699b5e",
    "attachments": [
     {
@@ -9963,16 +9722,16 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-08",
-   "startAt": "2026-12-08",
+   "startAt": "2026-12-14",
    "deadline": "2026-12-16",
    "deadlineText": "",
-   "summary": "창덕궁관리소에서 근무할 공무직 등 근로자를 다음과 같이 채용하오니 많은 지원 바랍니다. 1. 채용분야 및 인원 (* 세부사항은 공고문 참조) ㅇ 조리원 1명(공무직) ㅇ 시설물관리원 다급 1명(공무직) - 공무직: 만 18세 이상 ~ 만 60세 미만 2. 선발방법 ㅇ 1차: 서류전형 ㅇ 2차: 면접시험(서류전형 합격자에 한함) 3. 채용일정 ㅇ 응시원서 접수: 2026. 12. 8.(화) ~ 26. 12. 16.(수) ㅇ 서류전형 합격자 발표: 2026. 12. 22.(화) ㅇ 면접시험(예정): 2026. 12. 24.(목) ㅇ 최종합격자 발표: 2026. 12. 2…",
+   "summary": "창덕궁관리소에서 근무할 공무직 등 근로자를 다음과 같이 채용하오니 많은 지원 바랍니다. 1. 채용분야 및 인원 (* 세부사항은 공고문 참조) ㅇ 조리원 1명(공무직) ㅇ 시설물관리원 다급 1명(공무직) - 공무직: 만 18세 이상 ~ 만 60세 미만 2. 선발방법 ㅇ 1차: 서류전형 ㅇ 2차: 면접시험(서류전형 합격자에 한함) 3. 채용일정 ㅇ 응시원서 접수: 2026. 12. 14.(월) ~ 26. 12. 16.(수) ㅇ 서류전형 합격자 발표: 2026. 12. 22.(화) ㅇ 면접시험(예정): 2026. 12. 24.(목) ㅇ 최종합격자 발표: 2026. 12. …",
    "qualifications": "",
    "kind": "job",
    "official": true,
    "author": "김은주",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 제12차 공무직 등 근로자 공개경쟁채용 공고.hwp",
@@ -9987,7 +9746,7 @@
      "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVMk9EST0=&bbzId=newexam"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 12,
    "tier": "mid",
@@ -10021,7 +9780,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95955",
    "attachments": [
     {
@@ -10066,7 +9825,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95932",
    "attachments": [],
    "detailAt": "2026-12-09",
@@ -10102,7 +9861,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95934",
    "attachments": [
     {
@@ -10144,7 +9903,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "국립해양유산연구소 전문임기제공무원 라급(고선박연구) 경력경쟁채용 공고.hwp",
@@ -10193,7 +9952,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "http://www.ancf.or.kr/p/6b0cc57fa6fee9c69968b168",
    "attachments": [],
    "detailAt": "2026-12-13",
@@ -10230,7 +9989,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 12,
    "tier": "mid",
    "tags": [
@@ -10296,7 +10055,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://nyjcf.careerlink.kr/jobs/RC20261124039729",
    "attachments": [],
    "detailAt": "2026-12-09",
@@ -10332,7 +10091,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://nyjcf.careerlink.kr/jobs/RC20261124039737",
    "attachments": [
     {
@@ -10475,7 +10234,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "http://www.ancf.or.kr/p/6b04d008a6fee9c699680c70",
    "attachments": [
     {
@@ -10520,7 +10279,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "http://www.ancf.or.kr/p/6b0384a1a6fee9c69967eb70",
    "attachments": [
     {
@@ -10565,7 +10324,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://www.guroartsvalley.or.kr/user/board/boardDefaultView.do?page=1&pageST=&pageSV=&itemCd1=&itemCd2=&menuCode=mn011801&boardId=13069&index=0",
    "attachments": [
     {
@@ -10606,7 +10365,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95816",
    "attachments": [
     {
@@ -10681,7 +10440,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95782",
    "attachments": [
     {
@@ -10726,7 +10485,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95784",
    "attachments": [
     {
@@ -10771,7 +10530,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95779",
    "attachments": [
     {
@@ -10812,7 +10571,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95769",
    "attachments": [
     {
@@ -10858,7 +10617,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "국립해양유산연구소 기획운영과 공무직근로자 채용 공고.pdf",
@@ -10873,7 +10632,7 @@
      "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401049"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 12,
    "tier": "mid",
@@ -10907,7 +10666,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95764",
    "attachments": [
     {
@@ -10956,7 +10715,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-12",
    "detailOk": true,
    "score": 12,
@@ -10988,7 +10747,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://yongsanculture.or.kr/site/main/archive/post/2026%EB%85%84-%EC%A0%9C4%EC%B0%A8-%EC%9A%A9%EC%82%B0%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0?cp=1&sortDirection=DESC&listType=list&catId=2",
    "attachments": [
     {
@@ -11029,7 +10788,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95727",
    "attachments": [
     {
@@ -11082,7 +10841,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "http://www.ancf.or.kr/p/6afb97c10e8ee669fc9dafb8",
    "attachments": [
     {
@@ -11123,7 +10882,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95735",
    "attachments": [
     {
@@ -11180,7 +10939,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "http://www.ancf.or.kr/p/6af51d55c40655cda12c4f50",
    "attachments": [
     {
@@ -11221,7 +10980,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "http://www.ancf.or.kr/p/6af50f3bc40655cda12c4d70",
    "attachments": [
     {
@@ -11363,42 +11122,6 @@
    ]
   },
   {
-   "id": "momo365:28830",
-   "source": "momo365",
-   "sourceName": "모모365",
-   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28830",
-   "title": "PKM 갤러리 l 정영도 개인전 주말 전시관리요원 모집",
-   "company": "(주)피케이엠갤러리",
-   "region": "서울",
-   "experience": "",
-   "education": "",
-   "employmentType": "일용직∙아르바이트",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-11-05",
-   "startAt": "2026-11-05",
-   "deadline": "2026-11-13",
-   "deadlineText": "",
-   "summary": "(주)피케이엠갤러리 · 서울 · 일용직∙아르바이트",
-   "qualifications": "● 자격요건\n- 미술 문화에 관심 있는 분\n- 서비스 마인드를 갖춘 분\n- 전시 종료일까지 결근 없이 근무 가능한 분\n- 기본적인 영어 회화 가능한 분\n- 관련 업무 경력자 우대\n● 지원방법\n- 접수기간: 2026년 10월 30일 (금) ~ 채용 시 마감",
-   "kind": "job",
-   "official": false,
-   "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-07",
-   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95605",
-   "attachments": [],
-   "detailAt": "2026-12-03",
-   "detailOk": true,
-   "score": 12,
-   "tier": "mid",
-   "tags": [
-    "curation"
-   ],
-   "matched": [
-    "전시"
-   ]
-  },
-  {
    "id": "khs:34629",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -11471,7 +11194,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 12,
    "tier": "mid",
    "tags": [],
@@ -11538,7 +11261,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-09",
    "detailOk": true,
    "score": 12,
@@ -11571,7 +11294,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-09",
    "detailOk": true,
    "score": 12,
@@ -11666,7 +11389,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-10-29",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 12,
    "tier": "mid",
    "tags": [
@@ -11744,7 +11467,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 12,
    "tier": "mid",
    "tags": [
@@ -11777,7 +11500,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 12,
    "tier": "mid",
    "tags": [
@@ -11847,7 +11570,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 11,
    "tier": "mid",
    "tags": [
@@ -11882,7 +11605,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 11,
    "tier": "mid",
    "tags": [
@@ -11953,7 +11676,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 11,
    "tier": "mid",
    "tags": [
@@ -12107,6 +11830,72 @@
    ]
   },
   {
+   "id": "saramin:55827051",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55827051",
+   "title": "공동주택 프로젝트 인허가 및 신규사업 발굴",
+   "company": "(주)스카우트플랜",
+   "region": "서울 강남구",
+   "experience": "경력 12~20년",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "사업기획, 사업개발, 전략기획, 타당성검토, 설계엔지니어",
+   "postedAt": "2026-12-13",
+   "startAt": "2026-12-13",
+   "deadline": "2027-01-01",
+   "deadlineText": "",
+   "summary": "서울 강남구 · 정규직 · 경력 12~20년 · 대졸↑",
+   "qualifications": "경력: 경력 12~20년\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-14",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "excavation"
+   ],
+   "matched": [
+    "발굴"
+   ]
+  },
+  {
+   "id": "saramin:55826991",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55826991",
+   "title": "외국인환자 유치 (에이전시 경력) 인센티브·스톡옵션",
+   "company": "(주)엑스프리베",
+   "region": "서울 성동구",
+   "experience": "경력3년↑",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "SNS, 병원마케팅, SNS마케팅, 전자상거래",
+   "postedAt": "2026-12-13",
+   "startAt": "2026-12-13",
+   "deadline": null,
+   "deadlineText": "상시채용",
+   "summary": "서울 성동구 · 정규직 · 경력3년↑ · 대졸↑",
+   "qualifications": "경력: 경력3년↑\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-14",
+   "lastSeen": "2026-12-14",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시"
+   ]
+  },
+  {
    "id": "saramin:55826361",
    "source": "saramin",
    "sourceName": "사람인",
@@ -12129,7 +11918,7 @@
    "official": false,
    "foundBy": "발굴",
    "firstSeen": "2026-12-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 9,
    "tier": "mid",
    "tags": [
@@ -12228,7 +12017,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-11",
    "detailOk": true,
    "score": 9,
@@ -12396,7 +12185,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95979",
    "attachments": [
     {
@@ -12571,7 +12360,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "applyUrl": "https://www.islandbiennale.or.kr/kor/article/ATCLf9e4f4488/355?mno=&pageIndex=1&searchCategory=&searchCondition=&searchKeyword=&_csrf=4625ad94-8c50-4da7-aaae-e39b8865c103",
    "attachments": [
     {
@@ -12613,7 +12402,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 9,
    "tier": "mid",
    "tags": [
@@ -12646,7 +12435,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 9,
    "tier": "mid",
    "tags": [
@@ -12679,8 +12468,8 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
-   "detailAt": "2026-12-08",
+   "lastSeen": "2026-12-14",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 9,
    "tier": "mid",
@@ -12747,7 +12536,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 9,
    "tier": "mid",
    "tags": [
@@ -12815,7 +12604,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 9,
    "tier": "mid",
    "tags": [
@@ -12925,7 +12714,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 9,
    "tier": "mid",
    "tags": [
@@ -12958,7 +12747,7 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 8,
    "tier": "mid",
    "tags": [],
@@ -13025,8 +12814,8 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
-   "detailAt": "2026-12-08",
+   "lastSeen": "2026-12-14",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 8,
    "tier": "mid",
@@ -13058,7 +12847,7 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 8,
    "tier": "mid",
    "tags": [
@@ -13093,7 +12882,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 8,
    "tier": "mid",
    "tags": [],
@@ -13130,7 +12919,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "detailAt": "2026-12-13",
    "detailOk": true,
@@ -13345,7 +13134,7 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 8,
    "tier": "mid",
    "tags": [
@@ -13475,7 +13264,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13508,7 +13297,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13541,7 +13330,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13574,7 +13363,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13606,7 +13395,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13671,7 +13460,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13738,7 +13527,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13772,7 +13561,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13805,7 +13594,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13838,7 +13627,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13871,7 +13660,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13904,7 +13693,7 @@
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13943,7 +13732,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13975,7 +13764,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14007,7 +13796,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14039,7 +13828,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14071,7 +13860,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14103,7 +13892,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14135,7 +13924,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14167,7 +13956,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14206,7 +13995,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14239,7 +14028,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-11-16",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14271,7 +14060,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14370,7 +14159,7 @@
    "official": false,
    "foundBy": "문화유산",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14403,7 +14192,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14437,7 +14226,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-10-22",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14471,7 +14260,7 @@
    "official": false,
    "foundBy": "국가유산",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14504,7 +14293,7 @@
    "official": true,
    "author": "이종필",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "국립문화유산연구원 한시임기제공무원(산업보건) 경력경쟁채용 공고문.hwp",
@@ -14638,7 +14427,7 @@
    "official": false,
    "foundBy": "문화재",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 5,
    "tier": "low",
    "tags": [
@@ -14891,7 +14680,7 @@
    "official": true,
    "author": "이광수",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "국립해양유산연구소 기획운영과 공무직근로자 채용 공고.pdf",
@@ -14906,7 +14695,7 @@
      "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVMk5ERT0=&bbzId=newexam"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 4,
    "tier": "low",
@@ -15011,7 +14800,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-11-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 3,
    "tier": "low",
    "tags": [
@@ -15145,7 +14934,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-02",
-   "startAt": "2026-12-02",
+   "startAt": "2026-12-04",
    "deadline": "2026-12-09",
    "deadlineText": "",
    "summary": "채용직급: 공무직 근로자 2명\n근무지역: 서울특별시 종로구\n대한민국역사박물관 기획운영과에서 다음과 같이 공무직 근로자를 공개모집하오니, 많은 지원바랍니다. 2026년 12월 2일 대한민국역사박물관장 ○ 모집분야 : 미화원(2명) ○ 선발직급 : 공무직 근로자 ○ 접수기간 : 2026년12월04일 ~ 2026년12월09일 ○ 응시방법 : 우편접수 및 이메일(kbs0114@korea.kr), 방문접수 ○ 문의처 : 02-3703-9232",
@@ -15154,7 +14943,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-11-05",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "대한민국역사박물관 공무직(미화원)채용 공고.hwpx",
@@ -15165,7 +14954,7 @@
      "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=401073"
     }
    ],
-   "detailAt": "2026-12-08",
+   "detailAt": "2026-12-14",
    "detailOk": true,
    "score": 2,
    "tier": "low",
@@ -15236,7 +15025,7 @@
    "kind": "job",
    "official": true,
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [],
    "applyUrl": "",
    "detailAt": "2026-12-10",
@@ -15330,7 +15119,7 @@
    "official": true,
    "author": "이정곤",
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 0,
    "tier": "low",
    "tags": [],
@@ -15359,7 +15148,7 @@
    "official": true,
    "author": "김근화",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 0,
    "tier": "low",
    "tags": [
@@ -15393,7 +15182,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 0,
    "tier": "low",
    "tags": [
@@ -15426,7 +15215,7 @@
    "official": true,
    "author": "강은진",
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "공무직 등 근로자(조리원) 채용 공고.pdf",
@@ -15472,7 +15261,7 @@
    "official": true,
    "author": "이정곤",
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 0,
    "tier": "low",
    "tags": [],
@@ -15501,7 +15290,7 @@
    "official": true,
    "foundBy": "박물관",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "attachments": [
     {
      "name": "2026년 제9차 국립고궁박물관 공무직 등 근로자(조리원, 2교대 안전관리원) 채용 공고.hwp",
@@ -15659,7 +15448,7 @@
    "official": true,
    "foundBy": "유산",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "detailAt": "2026-12-12",
    "detailOk": true,
    "score": 0,
@@ -15865,7 +15654,7 @@
    "kind": "result",
    "official": true,
    "firstSeen": "2026-10-28",
-   "lastSeen": "2026-12-13",
+   "lastSeen": "2026-12-14",
    "score": 0,
    "tier": "low",
    "tags": [
