@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T16:12:58.959Z",
+ "updatedAt": "2026-12-15T23:35:33.604Z",
  "today": "2026-12-16",
  "count": 396,
  "newToday": 4,
@@ -7,50 +7,50 @@
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 414,
-   "ms": 34074
+   "count": 413,
+   "ms": 31470
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 192,
-   "ms": 17813
+   "count": 191,
+   "ms": 17087
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 11681
+   "ms": 9910
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 7445
+   "ms": 5778
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5073
+   "ms": 4316
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 12691
+   "ms": 13402
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 47,
-   "ms": 19185
+   "ms": 18045
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 5087
+   "ms": 2654
   }
  },
  "categories": [
@@ -200,7 +200,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-10",
-   "startAt": "2026-12-17",
+   "startAt": "2026-12-10",
    "deadline": "2026-12-24",
    "deadlineText": "",
    "summary": "국립무형유산원 공고 제2026-95호 국립무형유산원에서 공무직근로자(안내해설사 나급)를 다음과 같이 채용하오니 많은 참여 바랍니다. 2026년 12월 10일 국립무형유산원장 1. 채용예정분야: 공무직근로자(안내해설사 나급) / 1명 2. 근무예정지역: 국립무형유산원(전주시 소재) 3. 담당업무: 상설전시(체험관) 전시해설 및 관람안내 등 4. 채용일정 ㅇ 채용공고: 2026. 12. 10(목) ~ 12.21(월) / * 원서접수: 2026. 12. 17(목) ~ 12.21(월) ㅇ 서류전형 합격자 발표 및 면접일정 공고: 2026. 12. 24(목) ㅇ 면접일정: 2…",
@@ -1148,7 +1148,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-10",
-   "startAt": "2026-12-15",
+   "startAt": "2026-12-10",
    "deadline": "2026-12-18",
    "deadlineText": "",
    "summary": "채용직급: 공무직근로자 2명 공무직근로자 1명\n근무지역: 충청북도 청주시 청원구\n국립현대미술관 작품보존미술은행과에서 다음과 같이 공무직 근로자를 채용하고자 하오니 역량 있는 분들의 많은 지원 바랍니다. 1. 채용분야 및 담당업무 (※ 중복 지원 불가) ㅇ 채용분야/인원 : 조각작품 과학분석(2명), 조각작품 보존처리(1명) ㅇ 채용형태 : 공무직 근로자 ㅇ 담당업무: - 조각작품 과학분석(2명) · 조각작품 분석 및 재료연구 · 신규장비 도입(3D X선 현미경) 및 운영 지원 · 분석장비 운영(XRD, S…",
@@ -2217,7 +2217,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-11-10",
-   "startAt": "2026-11-11",
+   "startAt": "2026-11-10",
    "deadline": "2026-11-24",
    "deadlineText": "",
    "summary": "국가유산진흥원 인천국제공항 전통문화사업 홍보 강화를 위해 온라인 콘텐츠 기획·제작 및 운영·관리 홍보 전문가를 다음과 같이 공모하오니 관심 있는 분들의 많은 참여를 바랍니다. 가. 공고명 : 2027년 국가유산진흥원 인천국제공항 전통문화사업 홍보 전문인력 공개모집 나. 모집분야 : 인천국제공항 전통문화사업 홍보 다. 채용형태 : 위촉(전문)직 라. 위촉내용 1) 위촉기간 : 2027. 1. 1 ~ 12. 31. 2) 위촉료 : 월 2,000,000원(세전) 3) 주요업무 ① 온라인 콘텐츠 기획, 제작, 운영(인스타그램 k.heritage.airport 등) ② 특별 …",
@@ -2905,7 +2905,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-04",
-   "startAt": "2026-12-10",
+   "startAt": "2026-12-04",
    "deadline": "2026-12-14",
    "deadlineText": "",
    "summary": "채용직급: 전문경력관 나군 1명\n근무지역: 서울특별시 용산구\n<국립중앙박물관 공무원 전문경력관 나군(전시 디자인) 채용 공고> 국립중앙박물관에서는 공무원임용시험령 제3조 및 제47조에 따라 우수 인재의 공직 유치를 위한 국가공무원 경력채용시험(전시 디자인 전문경력관 나군)을 다음과 같이 공고하여 시행하오니 많은 응시 바랍니다. ㅇ 임용예정인원 : 전문경력관 나군(전시 디자인) 1명 ㅇ 접수일시 : 2026. 12. 10.(목) 09:00 ~ 12. 14.(월) 18:00 ㅇ 원서접수 및…",
@@ -3481,53 +3481,6 @@
    ]
   },
   {
-   "id": "jobkorea:50471883",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471883",
-   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
-   "company": "태진문화재단",
-   "region": "서울 강남구",
-   "experience": "경력3년↑",
-   "education": "",
-   "employmentType": "임기∙계약직",
-   "salary": "",
-   "sector": "문화·공연·예술, 큐레이터",
-   "postedAt": "2026-12-02",
-   "startAt": "2026-12-02",
-   "deadline": "2027-01-02",
-   "deadlineText": "",
-   "summary": "서울 강남구 · 경력3년↑ · 문화·공연·예술, 큐레이터",
-   "qualifications": "경력: 경력3년↑",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-16",
-   "detailAt": "2026-12-16",
-   "detailOk": true,
-   "score": 32,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "institution",
-    "research"
-   ],
-   "matched": [
-    "학예",
-    "학예사",
-    "큐레이터",
-    "문화재단"
-   ],
-   "alsoOn": [
-    {
-     "source": "momo365",
-     "sourceName": "모모365",
-     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118"
-    }
-   ]
-  },
-  {
    "id": "saramin:55507751",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3683,6 +3636,53 @@
     "학술연구",
     "학술",
     "문화유산"
+   ]
+  },
+  {
+   "id": "jobkorea:50471883",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50471883",
+   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
+   "company": "태진문화재단",
+   "region": "서울 강남구",
+   "experience": "경력3년↑",
+   "education": "",
+   "employmentType": "임기∙계약직",
+   "salary": "",
+   "sector": "문화·공연·예술, 큐레이터",
+   "postedAt": "2026-12-02",
+   "startAt": "2026-12-02",
+   "deadline": "2027-01-02",
+   "deadlineText": "",
+   "summary": "서울 강남구 · 경력3년↑ · 문화·공연·예술, 큐레이터",
+   "qualifications": "경력: 경력3년↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-16",
+   "detailAt": "2026-12-16",
+   "detailOk": true,
+   "score": 30,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution",
+    "research"
+   ],
+   "matched": [
+    "학예",
+    "학예사",
+    "큐레이터",
+    "문화재단"
+   ],
+   "alsoOn": [
+    {
+     "source": "momo365",
+     "sourceName": "모모365",
+     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118"
+    }
    ]
   },
   {
@@ -7020,17 +7020,17 @@
    "title": "문화유산 활용사업 담당자 채용",
    "company": "재단법인 나라문화연구원",
    "region": "전남광주 여수시",
-   "experience": "경력무관 학력",
+   "experience": "경력무관",
    "education": "학력무관",
    "employmentType": "정규직",
-   "salary": "월급 225 ~225 만원",
+   "salary": "월급 ~220만원",
    "sector": "월급 ~220만원",
    "postedAt": "2026-11-03",
    "startAt": "2026-11-03",
    "deadline": "2026-12-31",
    "deadlineText": "",
-   "summary": "고용형태: 정규직\n급여: 월급 225 ~225 만원\n근무지: 전남광주 여수시",
-   "qualifications": "경력: 경력무관 학력\n학력: 학력무관",
+   "summary": "전남광주 여수시 · 경력무관 · 월급 ~220만원 · 월급 ~220만원",
+   "qualifications": "경력: 경력무관",
    "kind": "job",
    "official": false,
    "foundBy": "문화유산",
@@ -8378,7 +8378,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-10",
-   "startAt": "2026-12-11",
+   "startAt": "2026-12-10",
    "deadline": "2026-12-17",
    "deadlineText": "",
    "summary": "채용직급: 기간제 8명\n근무지역: 충청북도 청주시 상당구 , 충청북도 청주시 청원구\n※ 변경내용: 채용예정 인원을 9명에서 8명으로 변경합니다. - 미채용 분야: 라급상당(책임) 문화예술행정(그림책정원1937 운영) * 세부내용 반드시 홈페이지 공고문 확인 ○ 모집분야 : 문화예술행정, 관광행정, 장애인채용, 청년인턴 ○ 선발직급 : 일반기간제(6명), 경력기간제(2명) ○ 고용형태 : 기간제 ○ 자격요건 : 세부 자격요건 충북문화재단 홈페이지 공고문 확인 https://cbfc.fairyhr.com/anno…",
