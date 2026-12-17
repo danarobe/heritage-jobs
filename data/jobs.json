@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-16T19:35:08.497Z",
+ "updatedAt": "2026-12-17T02:44:00.451Z",
  "today": "2026-12-17",
- "count": 405,
- "newToday": 1,
+ "count": 408,
+ "newToday": 4,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
    "count": 431,
-   "ms": 32765
+   "ms": 40701
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
    "count": 195,
-   "ms": 17400
+   "ms": 18737
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 9551
+   "ms": 11745
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 6420
+   "ms": 7916
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4578
+   "ms": 5920
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 12656
+   "ms": 12562
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 47,
-   "ms": 21633
+   "ms": 23200
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 4753
+   "ms": 3613
   }
  },
  "categories": [
@@ -2854,6 +2854,44 @@
    ]
   },
   {
+   "id": "gojobs:402354",
+   "source": "gojobs",
+   "sourceName": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402354",
+   "title": "국립한글박물관 전시운영과 공무직 근로자(전시그래픽 디자인, 전시기획) 채용 공고",
+   "company": "문화체육관광부 국립한글박물관",
+   "region": "서울특별시 용산구",
+   "experience": "",
+   "education": "",
+   "employmentType": "공무직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-21",
+   "deadline": "2026-12-30",
+   "deadlineText": "",
+   "summary": "채용직급: 공무직 2명\n근무지역: 서울특별시 용산구\nㅇ 모집분야: 전시그래픽디자인(1), 전시기획(1) ㅇ 고용형태: 공무직 ㅇ 자격요건: 학위, 관련학과 등 ㅇ 접수기간: 2026.12.21.(월)~12.30.(수) ㅇ 응시방법 : 이메일, 우편접수",
+   "qualifications": "ㅇ 자격요건: 학위, 관련학과 등\nㅇ 접수기간: 2026.12.21.(월)~12.30.(수)\nㅇ 응시방법 : 이메일, 우편접수",
+   "kind": "job",
+   "official": true,
+   "foundBy": "박물관",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "attachments": [],
+   "detailAt": "2026-12-17",
+   "detailOk": true,
+   "score": 34,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시기획",
+    "전시",
+    "박물관"
+   ]
+  },
+  {
    "id": "gojobs:402133",
    "source": "gojobs",
    "sourceName": "나라일터",
@@ -3696,9 +3734,9 @@
    "employmentType": "정규직",
    "salary": "",
    "sector": "연구원, 문화재, 미술관, 현장관리자, 현장기사",
-   "postedAt": "2026-12-05",
-   "startAt": "2026-12-05",
-   "deadline": null,
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2027-01-15",
    "deadlineText": "",
    "summary": "충남 아산시 · 정규직 · 경력 · 학력무관",
    "qualifications": "경력: 경력\n학력: 학력무관",
@@ -3706,7 +3744,7 @@
    "official": false,
    "foundBy": "보존처리",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-16",
+   "lastSeen": "2026-12-17",
    "score": 31,
    "tier": "high",
    "tags": [
@@ -5563,17 +5601,17 @@
    "title": "국가유산수리 기술자_기술종별:보수_ 채용공고_자격...",
    "company": "성림종합건설주식회사",
    "region": "경기 안양시",
-   "experience": "학력",
+   "experience": "경력",
    "education": "학력무관",
    "employmentType": "정규직",
-   "salary": "연봉 7000 ~7500 만원",
+   "salary": "연봉 7,000~7,500만원",
    "sector": "연봉 7,000~7,500만원",
    "postedAt": "2026-11-05",
    "startAt": "2026-11-05",
    "deadline": "2027-01-04",
    "deadlineText": "",
-   "summary": "고용형태: 정규직\n급여: 연봉 7000 ~7500 만원\n근무지: 경기 안양시 만안구",
-   "qualifications": "경력: 학력\n학력: 학력무관",
+   "summary": "경기 안양시 · 경력 · 연봉 7,000~7,500만원 · 연봉 7,000~7,500만원",
+   "qualifications": "경력: 경력",
    "kind": "job",
    "official": false,
    "foundBy": "국가유산",
@@ -6201,43 +6239,6 @@
     "학예사",
     "큐레이터",
     "박물관",
-    "미술관"
-   ]
-  },
-  {
-   "id": "momo365:28940",
-   "source": "momo365",
-   "sourceName": "모모365",
-   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28940",
-   "title": "박서보미술관 전시장 스태프 채용",
-   "company": "박서보재단",
-   "region": "서울",
-   "experience": "",
-   "education": "",
-   "employmentType": "일용직∙아르바이트",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-11-17",
-   "startAt": "2026-11-17",
-   "deadline": "2026-11-20",
-   "deadlineText": "",
-   "summary": "박서보미술관 개관전 전시장 스태프 업무를 담당할 역량 있는 인재를 다음과 같이 모집하오니 많은 관심과 지원 바랍니다. ■ 모집내용 1. 모집부문: 전시장 스태프 0명 2. 담당업무 - 전시장 관리 및 작품 보호, 관람객 응대 - 전시 관련 행사 업무 보조 - 기타 미술관 고객 지원, 미술관 안내 보조 업무 3. 근무지 - 서울시 서대문구 연희로 24길 9-54 박서보미술관 4. 근무날짜 - ~ 2027. 1. 3(일) ※ 근무기간 중 일부 공휴일(12. 25, 1.1) 근무 필수 5. 근무시간 - 수·금·일 (14:10~18:10) 주 3일(총 12시간) 근무 ※ 근…",
-   "qualifications": "8. 지원자격\n- 19세 이상 성인\n- 미술과 문화에 애정을 가지고, 성실하고 책임감이 강한 분\n- 활동 기간 동안 확정된 근무 스케줄을 차질 없이 준수할 수 있는 분",
-   "kind": "job",
-   "official": false,
-   "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-17",
-   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95738",
-   "attachments": [],
-   "detailAt": "2026-12-17",
-   "detailOk": true,
-   "score": 24,
-   "tier": "high",
-   "tags": [
-    "curation"
-   ],
-   "matched": [
-    "전시",
     "미술관"
    ]
   },
@@ -8157,6 +8158,43 @@
     "국가유산진흥원",
     "전통문화",
     "국가유산"
+   ]
+  },
+  {
+   "id": "momo365:28940",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28940",
+   "title": "박서보미술관 전시장 스태프 채용",
+   "company": "박서보재단",
+   "region": "서울",
+   "experience": "",
+   "education": "",
+   "employmentType": "일용직∙아르바이트",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-11-17",
+   "startAt": "2026-11-17",
+   "deadline": "2026-11-20",
+   "deadlineText": "",
+   "summary": "박서보재단 · 서울 · 일용직∙아르바이트",
+   "qualifications": "8. 지원자격\n- 19세 이상 성인\n- 미술과 문화에 애정을 가지고, 성실하고 책임감이 강한 분\n- 활동 기간 동안 확정된 근무 스케줄을 차질 없이 준수할 수 있는 분",
+   "kind": "job",
+   "official": false,
+   "firstSeen": "2026-11-17",
+   "lastSeen": "2026-12-17",
+   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95738",
+   "attachments": [],
+   "detailAt": "2026-12-17",
+   "detailOk": true,
+   "score": 18,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시",
+    "미술관"
    ]
   },
   {
@@ -11019,7 +11057,7 @@
    "startAt": "2026-11-23",
    "deadline": "2026-11-29",
    "deadlineText": "",
-   "summary": "(재)구로문화재단 2026년 구로아트밸리 예술극장 공연장 안내원 2차 모집 공고 1. 모집 개요 1) 고용 형태 : 일용근로 2) 모집 분야 : 공연장 안내원 3) 모집 인원 : 00명 4) 주요 업무 - 입장권 검표 및 객석 안내 - 공연장 질서 및 안전, 청결 유지 관리 - 관객 민원 접수 및 보고, 고객 서비스 제공 - 물품 보관소 운영, 주차 등록, 분실물 접수 2. 자격 요건 1) 구분 : 공연장 안내원 2) 자격 조건 - 만 19세 이상 성인 (성별 및 학력 제한 없음) - 공연 일정에 따른 탄력 근무가 가능한 자 - 문화 예술 및 고객 서비스에 애정과 관…",
+   "summary": "구로문화재단 · 서울 · 일용직∙아르바이트",
    "qualifications": "2. 자격 요건\n1) 구분 : 공연장 안내원\n2) 자격 조건\n- 만 19세 이상 성인 (성별 및 학력 제한 없음)\n- 공연 일정에 따른 탄력 근무가 가능한 자\n- 문화 예술 및 고객 서비스에 애정과 관심이 있는 자\n- 친절하고 용모 단정하며 적극적인 서비스가 가능한 자",
    "kind": "job",
    "official": false,
@@ -11375,7 +11413,7 @@
    "startAt": "2026-11-17",
    "deadline": "2026-11-26",
    "deadlineText": "",
-   "summary": "재단 홈페이지 채용공고문 < (사)전국지역문화재단연합회 의 모든 콘텐츠는 저작권법의 보호를 받습니다.> 페이스북 트위터 인쇄 0",
+   "summary": "용산문화재단 · 서울 · 정규직",
    "qualifications": "",
    "kind": "job",
    "official": false,
@@ -12231,6 +12269,41 @@
    ]
   },
   {
+   "id": "jobkorea:50556279",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50556279",
+   "title": "비상주(재택) 알바 - 일반기계기사,건축설비기사,설비보존기사",
+   "company": "㈜누리 앤 소방.전기.안전",
+   "region": "경기 과천시",
+   "experience": "오늘 뜬 따끈한 공고",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "건축·설비·환경, 기계엔지니어, 설비엔지니어, 시설관리자",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2027-01-03",
+   "deadlineText": "",
+   "summary": "경기 과천시 · 오늘 뜬 따끈한 공고 · 건축·설비·환경, 기계엔지니어, 설비엔지니어, 시설관리자",
+   "qualifications": "경력: 오늘 뜬 따끈한 공고",
+   "kind": "job",
+   "official": false,
+   "foundBy": "보존처리",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "detailAt": "2026-12-17",
+   "detailOk": true,
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "conservation"
+   ],
+   "matched": [
+    "보존"
+   ]
+  },
+  {
    "id": "saramin:55856365",
    "source": "saramin",
    "sourceName": "사람인",
@@ -13067,7 +13140,7 @@
    "education": "대졸↑",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 박물관, 연구원",
+   "sector": "문화재, 도슨트, 미술관, 박물관, 큐레이터",
    "postedAt": "2026-12-14",
    "startAt": "2026-12-14",
    "deadline": "2027-01-13",
@@ -13085,6 +13158,7 @@
     "curation"
    ],
    "matched": [
+    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -13203,7 +13277,7 @@
    "education": "초대졸↑",
    "employmentType": "정규직·해외취업",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 박물관, 교육컨설턴트",
+   "sector": "문화재, 도슨트, 미술관, 박물관, 큐레이터",
    "postedAt": "2026-12-03",
    "startAt": "2026-12-03",
    "deadline": "2026-12-21",
@@ -13221,6 +13295,7 @@
     "curation"
    ],
    "matched": [
+    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -13491,7 +13566,7 @@
    "education": "학력무관",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 박물관, 연구원",
+   "sector": "문화재, 도슨트, 미술관, 박물관, 큐레이터",
    "postedAt": "2026-12-10",
    "startAt": "2026-12-10",
    "deadline": "2026-12-31",
@@ -13509,6 +13584,7 @@
     "curation"
    ],
    "matched": [
+    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -13609,6 +13685,39 @@
     "국가유산청",
     "문화유산",
     "국가유산"
+   ]
+  },
+  {
+   "id": "saramin:55865737",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55865737",
+   "title": "[L&C BIO] 마케팅본부 학술 마케팅 담당자(경력) 채용",
+   "company": "(주)엘앤씨바이오",
+   "region": "서울 서초구",
+   "experience": "경력4년↑",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "시장조사, 마케팅기획, 마케팅기획, 상품기획, 행사기획",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": null,
+   "deadlineText": "채용시",
+   "summary": "서울 서초구 · 정규직 · 경력4년↑ · 대졸↑",
+   "qualifications": "경력: 경력4년↑\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "score": 6,
+   "tier": "low",
+   "tags": [
+    "research"
+   ],
+   "matched": [
+    "학술"
    ]
   },
   {
