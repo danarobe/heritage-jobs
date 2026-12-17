@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-17T02:44:00.451Z",
+ "updatedAt": "2026-12-17T10:17:44.057Z",
  "today": "2026-12-17",
- "count": 408,
- "newToday": 4,
+ "count": 415,
+ "newToday": 11,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 431,
-   "ms": 40701
+   "count": 428,
+   "ms": 35605
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 195,
-   "ms": 18737
+   "count": 198,
+   "ms": 18752
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 11745
+   "ms": 23181
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 7916
+   "ms": 5958
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5920
+   "ms": 4496
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 12562
+   "ms": 12670
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 47,
-   "ms": 23200
+   "ms": 17789
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 3613
+   "ms": 4955
   }
  },
  "categories": [
@@ -2867,7 +2867,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-17",
-   "startAt": "2026-12-21",
+   "startAt": "2026-12-17",
    "deadline": "2026-12-30",
    "deadlineText": "",
    "summary": "채용직급: 공무직 2명\n근무지역: 서울특별시 용산구\nㅇ 모집분야: 전시그래픽디자인(1), 전시기획(1) ㅇ 고용형태: 공무직 ㅇ 자격요건: 학위, 관련학과 등 ㅇ 접수기간: 2026.12.21.(월)~12.30.(수) ㅇ 응시방법 : 이메일, 우편접수",
@@ -5814,6 +5814,49 @@
    ]
   },
   {
+   "id": "saramin:55870221",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870221",
+   "title": "2027 일민미술관 '예비학예인력' 모집 공고",
+   "company": "(재)일민문화재단",
+   "region": "서울 종로구",
+   "experience": "경력무관",
+   "education": "학력무관",
+   "employmentType": "기간제·계약직",
+   "salary": "216 만원",
+   "sector": "미술관, 재단법인",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2026-12-23",
+   "deadlineText": "",
+   "summary": "서울 종로구 · 기간제·계약직 · 경력무관 · 학력무관 · 216 만원",
+   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "score": 25,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution"
+   ],
+   "matched": [
+    "학예",
+    "미술관",
+    "문화재단"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559975"
+    }
+   ]
+  },
+  {
    "id": "jobkorea:50513584",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -6326,6 +6369,44 @@
    ]
   },
   {
+   "id": "jobkorea:5798255",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5798255/Ext?siteCode=WN",
+   "title": "의재미술관 예비학예인력 모집 공고",
+   "company": "（재）의재문화재단",
+   "region": "전남광주 동구",
+   "experience": "경력무관 학력",
+   "education": "초대졸이상",
+   "employmentType": "계약직",
+   "salary": "월급 223 ~226 만원",
+   "sector": "월급 220~220만원",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2026-12-25",
+   "deadlineText": "",
+   "summary": "고용형태: 계약직\n급여: 월급 223 ~226 만원\n근무지: 전남광주 동구",
+   "qualifications": "경력: 경력무관 학력\n학력: 초대졸이상",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "detailAt": "2026-12-17",
+   "detailOk": true,
+   "score": 22,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution"
+   ],
+   "matched": [
+    "학예",
+    "미술관",
+    "문화재단"
+   ]
+  },
+  {
    "id": "khs:34738",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -6800,6 +6881,85 @@
    "matched": [
     "문화유산연구소",
     "문화유산"
+   ]
+  },
+  {
+   "id": "saramin:55869805",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869805",
+   "title": "2027 모산조형미술관 '에듀케이터' 모집 공고",
+   "company": "모산조형미술관",
+   "region": "충남 보령시",
+   "experience": "경력 1~1년",
+   "education": "대졸↑",
+   "employmentType": "계약직",
+   "salary": "228 만원",
+   "sector": "교수설계, 교육운영, 교재개발, 전시기획",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2026-12-29",
+   "deadlineText": "",
+   "summary": "충남 보령시 · 계약직 · 경력 1~1년 · 대졸↑ · 228 만원",
+   "qualifications": "경력: 경력 1~1년\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "score": 21,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "미술관",
+    "전시기획",
+    "전시"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559242"
+    }
+   ]
+  },
+  {
+   "id": "jobkorea:50557587",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50557587",
+   "title": "문아트그라운드 뮤지엄 학예사 2차 채용 공고",
+   "company": "에스에스파운데이션 주식회사",
+   "region": "경기 용인시",
+   "experience": "오늘 뜬 따끈한 공고",
+   "education": "",
+   "employmentType": "",
+   "salary": "월급 2,624,000원 (추후 협의 가능)",
+   "sector": "문화·공연·예술, 큐레이터",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": null,
+   "deadlineText": "상시채용",
+   "summary": "급여: 월급 2,624,000원 (추후 협의 가능)",
+   "qualifications": "경력: 오늘 뜬 따끈한 공고",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "detailAt": "2026-12-17",
+   "detailOk": true,
+   "score": 21,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "학예",
+    "학예사",
+    "큐레이터"
    ]
   },
   {
@@ -9601,10 +9761,10 @@
    ]
   },
   {
-   "id": "saramin:55775296",
+   "id": "saramin:55869943",
    "source": "saramin",
    "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775296",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55869943",
    "title": "학예팀 채용(신입~2년 미만 경력)",
    "company": "(주)오픈갤러리",
    "region": "서울 성동구",
@@ -9612,18 +9772,18 @@
    "education": "대졸↑",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "큐레이터, 도슨트, 공간디자인, 학예사, 전자상거래",
-   "postedAt": "2026-12-09",
-   "startAt": "2026-12-09",
-   "deadline": null,
+   "sector": "도슨트, 큐레이터, 공간디자인, 학예사, 전자상거래",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2026-12-21",
    "deadlineText": "",
    "summary": "서울 성동구 · 정규직 · 신입·경력 · 대졸↑",
    "qualifications": "경력: 신입·경력\n학력: 대졸↑",
    "kind": "job",
    "official": false,
-   "foundBy": "학예",
+   "foundBy": "발굴",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-12-14",
+   "lastSeen": "2026-12-17",
    "score": 15,
    "tier": "high",
    "tags": [
@@ -9634,6 +9794,18 @@
     "학예사",
     "큐레이터",
     "도슨트"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559483"
+    },
+    {
+     "source": "saramin",
+     "sourceName": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55775296"
+    }
    ]
   },
   {
@@ -12161,6 +12333,40 @@
    ]
   },
   {
+   "id": "saramin:55870378",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870378",
+   "title": "[판교 바이오벤처] 비임상개발(연구기획/학술)포지션 채용",
+   "company": "알지노믹스(주)",
+   "region": "경기 성남시 분당구",
+   "experience": "경력 3~5년",
+   "education": "",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "R&D, R&D기획, 동물실험, 유전자, 학술연구",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2027-01-16",
+   "deadlineText": "",
+   "summary": "경기 성남시 분당구 · 정규직 · 경력 3~5년",
+   "qualifications": "경력: 경력 3~5년",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "score": 10,
+   "tier": "mid",
+   "tags": [
+    "research"
+   ],
+   "matched": [
+    "학술",
+    "학술연구"
+   ]
+  },
+  {
    "id": "saramin:55743716",
    "source": "saramin",
    "sourceName": "사람인",
@@ -13855,6 +14061,38 @@
    ]
   },
   {
+   "id": "momo365:29203",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29203",
+   "title": "성남아트센터 공연장 안내원 모집공고(~12/15)",
+   "company": "성남문화재단",
+   "region": "경기",
+   "experience": "",
+   "education": "",
+   "employmentType": "일용직∙아르바이트",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-10",
+   "startAt": "2026-12-10",
+   "deadline": "2026-12-15",
+   "deadlineText": "",
+   "summary": "성남문화재단 · 경기 · 일용직∙아르바이트",
+   "qualifications": "",
+   "kind": "job",
+   "official": false,
+   "firstSeen": "2026-12-10",
+   "lastSeen": "2026-12-17",
+   "score": 6,
+   "tier": "low",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "문화재단"
+   ]
+  },
+  {
    "id": "saramin:55799490",
    "source": "saramin",
    "sourceName": "사람인",
@@ -13886,38 +14124,6 @@
    "matched": [
     "전시기획",
     "전시"
-   ]
-  },
-  {
-   "id": "momo365:29203",
-   "source": "momo365",
-   "sourceName": "모모365",
-   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29203",
-   "title": "성남아트센터 공연장 안내원 모집공고(~12/15)",
-   "company": "성남문화재단",
-   "region": "경기",
-   "experience": "",
-   "education": "",
-   "employmentType": "일용직∙아르바이트",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-12-10",
-   "startAt": "2026-12-10",
-   "deadline": "2026-12-15",
-   "deadlineText": "",
-   "summary": "성남문화재단 · 경기 · 일용직∙아르바이트",
-   "qualifications": "",
-   "kind": "job",
-   "official": false,
-   "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-17",
-   "score": 6,
-   "tier": "low",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "문화재단"
    ]
   },
   {
@@ -14875,6 +15081,41 @@
    ]
   },
   {
+   "id": "saramin:55870082",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870082",
+   "title": "무역 및 해외사업팀 채용",
+   "company": "(주)보보코퍼레이션",
+   "region": "서울 서초구",
+   "experience": "경력무관",
+   "education": "학력무관",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "바이어발굴/관리, 영업직, 해외영업, 무역사무원, 해상무역",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-17",
+   "deadline": "2027-01-16",
+   "deadlineText": "",
+   "summary": "서울 서초구 · 정규직 · 경력무관 · 학력무관",
+   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "score": 5,
+   "tier": "low",
+   "tags": [
+    "excavation",
+    "research"
+   ],
+   "matched": [
+    "발굴",
+    "역사"
+   ]
+  },
+  {
    "id": "khs:34734",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -15643,6 +15884,55 @@
    "matched": [
     "학예",
     "학예사"
+   ]
+  },
+  {
+   "id": "gojobs:402369",
+   "source": "gojobs",
+   "sourceName": "나라일터",
+   "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402369",
+   "title": "(재)마포문화재단 임원(이사) 공개모집 공고",
+   "company": "(재)마포문화재단",
+   "region": "서울특별시 마포구",
+   "experience": "",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-17",
+   "startAt": "2026-12-21",
+   "deadline": "2026-12-31",
+   "deadlineText": "",
+   "summary": "채용직급: 선임직 이사 11명\n근무지역: 서울특별시 마포구\n1. 임용직위 및 임용기간 - 임용직위: 이사(비상임) 11명 - 임용기간: 임명일로부터 2년 - 급여기준: 별도급여 없음(단, 예산의 범위 내에서 이사회 참석수당 지급) 2. 선발방법: 임원추천위원회에서 서류심사 및 면접심사 - 1차 서류심사: 응시자가 제출한 서류를 기준으로 전문성, 경영능력, 리더십, 소양, 윤리관‧인품 등에 대하여 심사 3. 원서제출 - 제출방법: 이메일, 우편, 방문 (※ 접수 후 접수결과 개별 안내)…",
+   "qualifications": "",
+   "kind": "job",
+   "official": true,
+   "foundBy": "문화재",
+   "firstSeen": "2026-12-17",
+   "lastSeen": "2026-12-17",
+   "attachments": [
+    {
+     "name": "1. (재)마포문화재단 임원(이사) 공개모집 공고문.pdf",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402369"
+    },
+    {
+     "name": "2. 임원(이사) 직무수행요건.pdf",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402369"
+    },
+    {
+     "name": "3. 지원자 제출서류(이사).hwp",
+     "url": "https://www.gojobs.go.kr/apmView.do?empmnsn=402369"
+    }
+   ],
+   "detailAt": "2026-12-17",
+   "detailOk": true,
+   "score": 0,
+   "tier": "low",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "문화재단"
    ]
   },
   {
