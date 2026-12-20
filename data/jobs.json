@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T15:08:49.134Z",
+ "updatedAt": "2026-12-20T01:22:21.297Z",
  "today": "2026-12-20",
  "count": 403,
  "newToday": 0,
@@ -7,50 +7,50 @@
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 411,
-   "ms": 32619
+   "count": 410,
+   "ms": 52566
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 205,
-   "ms": 18577
+   "count": 203,
+   "ms": 19327
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 9675
+   "ms": 11162
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 5756
+   "ms": 6935
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4161
+   "ms": 5614
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 5,
-   "ms": 10668
+   "ms": 12599
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 47,
-   "ms": 22187
+   "ms": 24156
   },
   "momo365": {
    "name": "모모365",
-   "ok": false,
-   "error": "HTTP 504 https://www.momo365.net/Recruit?ViewType=list&lstNum=100",
-   "ms": 35374
+   "ok": true,
+   "count": 100,
+   "ms": 5149
   }
  },
  "categories": [
@@ -842,7 +842,7 @@
    "salary": "",
    "sector": "행정운영과",
    "postedAt": "2026-12-02",
-   "startAt": "2026-12-07",
+   "startAt": "2026-12-02",
    "deadline": "2026-12-15",
    "deadlineText": "",
    "summary": "국립문화유산연구원 공고 제2026-109호 국립문화유산연구원 행정운영과에서 공무직 근로자(시설물관리원 다급)를 다음과 같이 채용하오니 많은 지원 바랍니다. 2026년 12월 2일 국립문화유산연구원장 1. 채용분야 및 인원 : 공무직 근로자(시설물관리원 다급) 1명 2. 채용방법 ㅇ 1차 : 서류전형 ㅇ 2차 : 면접전형(서류전형 합격자에 한함) 3. 채용일정 ㅇ 채용공고 : 2026. 12. 2.(수) ~ 12. 10.(목) ㅇ 원서접수 : 2026. 12. 7.(월) ~ 12. 10.(목) ㅇ 서류전형 : 2026. 12. 15.(화) ㅇ 서류전형 합격자 발표 : …",
@@ -1291,7 +1291,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95957",
    "attachments": [
     {
@@ -2619,7 +2619,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-14",
-   "startAt": "2026-12-22",
+   "startAt": "2026-12-14",
    "deadline": "2026-12-24",
    "deadlineText": "",
    "summary": "채용직급: 전문임기제 나급 1명 전문임기제 다급 1명\n근무지역: 대전\n<국가유산청 공고 제2026-0665호> 국가유산청 공무원 경력경쟁채용시험 공고 국가유산청에서는 공무원임용시험령 제3조 및 제47조에 따라 우수 인재의 공직유치를 위한 국가공무원 경력경쟁채용시험을 다음과 같이 공고하여 시행하오니 많은 응시 바랍니다. 2026.12.14. 국가유산청장 1. 임용예정인원 : 2개 직위, 총 2명 ㅇ 전문임기제 나급(고문서·전적) 1명 ㅇ 전문임기제 다급(사적) 1명 2. 임용예정직무 : [붙임] …",
@@ -2933,7 +2933,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95909",
    "attachments": [
     {
@@ -3251,7 +3251,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-14",
-   "startAt": "2026-12-22",
+   "startAt": "2026-12-14",
    "deadline": "2026-12-24",
    "deadlineText": "",
    "summary": "<국가유산청 공고 제2026-0665호> 국가유산청 공무원 경력경쟁채용시험 공고 국가유산청에서는 공무원임용시험령 제3조 및 제47조에 따라 우수 인재의 공직유치를 위한 국가공무원 경력경쟁채용시험을 다음과 같이 공고하여 시행하오니 많은 응시 바랍니다. 2026. 12. 14. 국가유산청장 1. 임용예정인원 : 2개 직위, 총 2명 ㅇ 전문임기제 나급(고문서·전적) 1명 ㅇ 전문임기제 다급(사적) 1명 2. 임용예정직무 : [붙임] 공고문 참고 3. 시험일정 ㅇ 시험공고 : 2026.12.14.(월) ~ 12.24.(목) ㅇ 원서접수 : 2026.12.22.(화) ~ 1…",
@@ -3418,7 +3418,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95928",
    "attachments": [],
    "detailAt": "2026-12-16",
@@ -3528,50 +3528,6 @@
    ]
   },
   {
-   "id": "saramin:55883615",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883615",
-   "title": "영은미술관 '큐레이터' 모집 공고",
-   "company": "(재단법인)대유문화재단(영은미술관)",
-   "region": "경기 광주시",
-   "experience": "신입",
-   "education": "학력무관",
-   "employmentType": "계약직",
-   "salary": "2,683 만원",
-   "sector": "문화재, 공연예술",
-   "postedAt": "2026-12-18",
-   "startAt": "2026-12-18",
-   "deadline": "2026-12-29",
-   "deadlineText": "",
-   "summary": "경기 광주시 · 계약직 · 신입 · 학력무관 · 2,683 만원",
-   "qualifications": "경력: 신입\n학력: 학력무관",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-20",
-   "score": 31,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "institution"
-   ],
-   "matched": [
-    "큐레이터",
-    "미술관",
-    "문화재단",
-    "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564942"
-    }
-   ]
-  },
-  {
    "id": "saramin:55883616",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3612,6 +3568,50 @@
      "source": "jobkorea",
      "sourceName": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564871"
+    }
+   ]
+  },
+  {
+   "id": "saramin:55883615",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883615",
+   "title": "영은미술관 '큐레이터' 모집 공고",
+   "company": "(재단법인)대유문화재단(영은미술관)",
+   "region": "경기 광주시",
+   "experience": "신입",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "2,683 만원",
+   "sector": "문화재, 공연예술",
+   "postedAt": "2026-12-18",
+   "startAt": "2026-12-18",
+   "deadline": "2026-12-29",
+   "deadlineText": "",
+   "summary": "경기 광주시 · 계약직 · 신입 · 학력무관 · 2,683 만원",
+   "qualifications": "경력: 신입\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-20",
+   "score": 31,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution"
+   ],
+   "matched": [
+    "큐레이터",
+    "미술관",
+    "문화재단",
+    "문화재"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564942"
     }
    ]
   },
@@ -4149,7 +4149,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95931",
    "attachments": [],
    "detailAt": "2026-12-15",
@@ -5113,7 +5113,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-10-20",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95766",
    "attachments": [
     {
@@ -5537,17 +5537,17 @@
    "title": "뮤지엄호두 미술관 학예책임자 구인공고",
    "company": "뮤지엄호두 주식회사",
    "region": "충남 천안시",
-   "experience": "학력",
+   "experience": "경력",
    "education": "대졸이상",
    "employmentType": "정규직",
-   "salary": "월급 270 만원",
+   "salary": "월급 270만원~",
    "sector": "월급 270만원~",
    "postedAt": "2026-11-04",
    "startAt": "2026-11-04",
    "deadline": "2027-01-03",
    "deadlineText": "",
-   "summary": "고용형태: 정규직\n급여: 월급 270 만원\n근무지: 충남 천안시 동남구",
-   "qualifications": "경력: 학력\n학력: 대졸이상",
+   "summary": "충남 천안시 · 경력 · 월급 270만원~ · 월급 270만원~",
+   "qualifications": "경력: 경력",
    "kind": "job",
    "official": false,
    "foundBy": "학예",
@@ -6967,42 +6967,6 @@
    ]
   },
   {
-   "id": "jobkorea:50402468",
-   "source": "jobkorea",
-   "sourceName": "잡코리아",
-   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402468",
-   "title": "문화재 실측도면·편집",
-   "company": "(합자회사)한빛",
-   "region": "경기 수원시",
-   "experience": "경력무관 학력",
-   "education": "초대졸이상",
-   "employmentType": "정규직",
-   "salary": "연봉 2,700~3,500만원 (면접 후 결정)",
-   "sector": "디자인·CAD, 건축가",
-   "postedAt": "2026-11-20",
-   "startAt": "2026-11-20",
-   "deadline": "2026-12-20",
-   "deadlineText": "",
-   "summary": "모집분야: 실측도면작성, 포토샵,일러스트\n고용형태: 정규직\n급여: 연봉 2,700~3,500만원 (면접 후 결정)\n근무지: 경기 수원시 권선구 세지로140번길 15 (권선동) 한빛\n근무시간: 주5일(월~금)",
-   "qualifications": "경력: 경력무관 학력\n학력: 초대졸이상",
-   "kind": "job",
-   "official": false,
-   "foundBy": "문화재",
-   "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-20",
-   "detailAt": "2026-12-20",
-   "detailOk": true,
-   "score": 20,
-   "tier": "high",
-   "tags": [
-    "conservation"
-   ],
-   "matched": [
-    "실측",
-    "문화재"
-   ]
-  },
-  {
    "id": "khs:34657",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -7318,7 +7282,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95933",
    "attachments": [],
    "detailAt": "2026-12-15",
@@ -8370,6 +8334,42 @@
    "matched": [
     "전시",
     "문화재단"
+   ]
+  },
+  {
+   "id": "jobkorea:50402468",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402468",
+   "title": "문화재 실측도면·편집",
+   "company": "(합자회사)한빛",
+   "region": "경기 수원시",
+   "experience": "오늘 마감! 놓치지 마세요!",
+   "education": "초대졸이상",
+   "employmentType": "정규직",
+   "salary": "연봉 2,700~3,500만원",
+   "sector": "디자인·CAD, 건축가",
+   "postedAt": "2026-11-20",
+   "startAt": "2026-11-20",
+   "deadline": "2026-12-20",
+   "deadlineText": "",
+   "summary": "경기 수원시 · 오늘 마감! 놓치지 마세요! · 디자인·CAD, 건축가 · 연봉 2,700~3,500만원",
+   "qualifications": "경력: 오늘 마감! 놓치지 마세요!",
+   "kind": "job",
+   "official": false,
+   "foundBy": "문화재",
+   "firstSeen": "2026-11-20",
+   "lastSeen": "2026-12-20",
+   "detailAt": "2026-12-20",
+   "detailOk": true,
+   "score": 17,
+   "tier": "high",
+   "tags": [
+    "conservation"
+   ],
+   "matched": [
+    "실측",
+    "문화재"
    ]
   },
   {
@@ -10058,7 +10058,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-15",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96083",
    "attachments": [
     {
@@ -10099,7 +10099,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96058",
    "attachments": [
     {
@@ -10148,7 +10148,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96009",
    "attachments": [
     {
@@ -10197,7 +10197,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96006",
    "attachments": [
     {
@@ -10250,7 +10250,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "http://www.ancf.or.kr/p/6b174f28a6fee9c699699b5e",
    "attachments": [
     {
@@ -10291,7 +10291,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-08",
-   "startAt": "2026-12-14",
+   "startAt": "2026-12-08",
    "deadline": "2026-12-16",
    "deadlineText": "",
    "summary": "창덕궁관리소에서 근무할 공무직 등 근로자를 다음과 같이 채용하오니 많은 지원 바랍니다. 1. 채용분야 및 인원 (* 세부사항은 공고문 참조) ㅇ 조리원 1명(공무직) ㅇ 시설물관리원 다급 1명(공무직) - 공무직: 만 18세 이상 ~ 만 60세 미만 2. 선발방법 ㅇ 1차: 서류전형 ㅇ 2차: 면접시험(서류전형 합격자에 한함) 3. 채용일정 ㅇ 응시원서 접수: 2026. 12. 14.(월) ~ 26. 12. 16.(수) ㅇ 서류전형 합격자 발표: 2026. 12. 22.(화) ㅇ 면접시험(예정): 2026. 12. 24.(목) ㅇ 최종합격자 발표: 2026. 12. …",
@@ -10349,7 +10349,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95955",
    "attachments": [
     {
@@ -10394,7 +10394,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96078",
    "attachments": [],
    "detailAt": "2026-12-15",
@@ -10437,7 +10437,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95934",
    "attachments": [
     {
@@ -10478,7 +10478,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "http://www.ancf.or.kr/p/6b0cc57fa6fee9c69968b168",
    "attachments": [],
    "detailAt": "2026-12-19",
@@ -10631,7 +10631,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://nyjcf.careerlink.kr/jobs/RC20261124039729",
    "attachments": [],
    "detailAt": "2026-12-15",
@@ -10667,7 +10667,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://nyjcf.careerlink.kr/jobs/RC20261124039737",
    "attachments": [
     {
@@ -10708,7 +10708,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "http://www.ancf.or.kr/p/6b04d008a6fee9c699680c70",
    "attachments": [
     {
@@ -10753,7 +10753,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "http://www.ancf.or.kr/p/6b0384a1a6fee9c69967eb70",
    "attachments": [
     {
@@ -10798,7 +10798,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://www.guroartsvalley.or.kr/user/board/boardDefaultView.do?page=1&pageST=&pageSV=&itemCd1=&itemCd2=&menuCode=mn011801&boardId=13069&index=0",
    "attachments": [
     {
@@ -10839,7 +10839,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95816",
    "attachments": [
     {
@@ -10880,7 +10880,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95782",
    "attachments": [
     {
@@ -10925,7 +10925,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95784",
    "attachments": [
     {
@@ -10970,7 +10970,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95779",
    "attachments": [
     {
@@ -11011,7 +11011,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95769",
    "attachments": [
     {
@@ -11106,7 +11106,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95764",
    "attachments": [
     {
@@ -11187,7 +11187,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://yongsanculture.or.kr/site/main/archive/post/2026%EB%85%84-%EC%A0%9C4%EC%B0%A8-%EC%9A%A9%EC%82%B0%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8-%EC%A7%81%EC%9B%90-%EA%B3%B5%EA%B0%9C%EA%B2%BD%EC%9F%81%EC%B1%84%EC%9A%A9-%EA%B3%B5%EA%B3%A0?cp=1&sortDirection=DESC&listType=list&catId=2",
    "attachments": [
     {
@@ -11281,7 +11281,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "http://www.ancf.or.kr/p/6afb97c10e8ee669fc9dafb8",
    "attachments": [
     {
@@ -11322,7 +11322,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95735",
    "attachments": [
     {
@@ -11379,7 +11379,16 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-13",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
+   "applyUrl": "http://www.ancf.or.kr/p/6af51d55c40655cda12c4f50",
+   "attachments": [
+    {
+     "name": "붙임. 2026년 제3차 동대문문화재단 직원 채용 공고.pdf",
+     "url": "https://www.momo365.net/Recruit?ViewType=view&seq=28899"
+    }
+   ],
+   "detailAt": "2026-12-20",
+   "detailOk": true,
    "score": 12,
    "tier": "mid",
    "tags": [
@@ -11841,37 +11850,45 @@
    ]
   },
   {
-   "id": "saramin:55851266",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55851266",
+   "id": "jobkorea:5801371",
+   "source": "jobkorea",
+   "sourceName": "잡코리아",
+   "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5801371/Ext?siteCode=WN",
    "title": "[청강문화산업대학교] 직원 신규채용공고(학예)",
    "company": "청강문화산업대학교",
    "region": "경기 이천시",
-   "experience": "경력무관",
+   "experience": "경력무관 학력",
    "education": "학력무관",
    "employmentType": "계약직",
-   "salary": "2,620 만원",
-   "sector": "문화재, 부동산운용",
+   "salary": "연봉 2620 ~4000 만원",
+   "sector": "연봉 2,620~4,000만원",
    "postedAt": "2026-12-15",
    "startAt": "2026-12-15",
-   "deadline": null,
+   "deadline": "2026-12-20",
    "deadlineText": "",
-   "summary": "경기 이천시 · 계약직 · 경력무관 · 학력무관 · 2,620 만원",
-   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "summary": "고용형태: 계약직\n급여: 연봉 2620 ~4000 만원\n근무지: 경기 이천시",
+   "qualifications": "경력: 경력무관 학력\n학력: 학력무관",
    "kind": "job",
    "official": false,
    "foundBy": "학예",
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-20",
+   "detailAt": "2026-12-20",
+   "detailOk": true,
    "score": 11,
    "tier": "mid",
    "tags": [
     "curation"
    ],
    "matched": [
-    "학예",
-    "문화재"
+    "학예"
+   ],
+   "alsoOn": [
+    {
+     "source": "saramin",
+     "sourceName": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55851266"
+    }
    ]
   },
   {
@@ -12644,7 +12661,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95979",
    "attachments": [
     {
@@ -12718,7 +12735,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "applyUrl": "https://www.islandbiennale.or.kr/kor/article/ATCLf9e4f4488/355?mno=&pageIndex=1&searchCategory=&searchCondition=&searchKeyword=&_csrf=4625ad94-8c50-4da7-aaae-e39b8865c103",
    "attachments": [
     {
@@ -13129,7 +13146,7 @@
    "education": "대졸↑",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 큐레이터, 박물관",
+   "sector": "문화재, 미술관, 도슨트, 박물관, 연구원",
    "postedAt": "2026-12-14",
    "startAt": "2026-12-14",
    "deadline": "2027-01-13",
@@ -13147,7 +13164,6 @@
     "curation"
    ],
    "matched": [
-    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -13230,7 +13246,7 @@
    "education": "초대졸↑",
    "employmentType": "정규직·해외취업",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 큐레이터, 박물관",
+   "sector": "문화재, 미술관, 도슨트, 박물관, 교육컨설턴트",
    "postedAt": "2026-12-18",
    "startAt": "2026-12-18",
    "deadline": "2027-01-04",
@@ -13248,7 +13264,6 @@
     "curation"
    ],
    "matched": [
-    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -13445,7 +13460,7 @@
    "education": "학력무관",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 큐레이터, 박물관",
+   "sector": "문화재, 미술관, 도슨트, 박물관, 연구원",
    "postedAt": "2026-12-10",
    "startAt": "2026-12-10",
    "deadline": "2026-12-31",
@@ -13463,7 +13478,6 @@
     "curation"
    ],
    "matched": [
-    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -13622,7 +13636,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13789,7 +13803,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-11",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13821,7 +13835,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-10",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13927,7 +13941,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -13959,7 +13973,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14197,7 +14211,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14229,7 +14243,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14261,7 +14275,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14293,7 +14307,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14325,7 +14339,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14357,7 +14371,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14389,7 +14403,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
@@ -14421,7 +14435,7 @@
    "kind": "job",
    "official": false,
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-19",
+   "lastSeen": "2026-12-20",
    "score": 6,
    "tier": "low",
    "tags": [
