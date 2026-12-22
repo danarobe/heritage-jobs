@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-21T19:18:49.101Z",
+ "updatedAt": "2026-12-22T03:30:11.125Z",
  "today": "2026-12-22",
- "count": 397,
- "newToday": 0,
+ "count": 403,
+ "newToday": 6,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 399,
-   "ms": 42389
+   "count": 402,
+   "ms": 36584
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 202,
-   "ms": 18456
+   "count": 204,
+   "ms": 18810
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 9685
+   "ms": 9667
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 5591
+   "ms": 5784
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4349
+   "ms": 4828
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 4,
-   "ms": 9847
+   "ms": 11334
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 46,
-   "ms": 21284
+   "ms": 23380
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 5701
+   "ms": 4818
   }
  },
  "categories": [
@@ -200,7 +200,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-10",
-   "startAt": "2026-12-17",
+   "startAt": "2026-12-10",
    "deadline": "2026-12-24",
    "deadlineText": "",
    "summary": "국립무형유산원 공고 제2026-95호 국립무형유산원에서 공무직근로자(안내해설사 나급)를 다음과 같이 채용하오니 많은 참여 바랍니다. 2026년 12월 10일 국립무형유산원장 1. 채용예정분야: 공무직근로자(안내해설사 나급) / 1명 2. 근무예정지역: 국립무형유산원(전주시 소재) 3. 담당업무: 상설전시(체험관) 전시해설 및 관람안내 등 4. 채용일정 ㅇ 채용공고: 2026. 12. 10(목) ~ 12.21(월) / * 원서접수: 2026. 12. 17(목) ~ 12.21(월) ㅇ 서류전형 합격자 발표 및 면접일정 공고: 2026. 12. 24(목) ㅇ 면접일정: 2…",
@@ -1092,7 +1092,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-10",
-   "startAt": "2026-12-15",
+   "startAt": "2026-12-10",
    "deadline": "2026-12-18",
    "deadlineText": "",
    "summary": "채용직급: 공무직근로자 2명 공무직근로자 1명\n근무지역: 충청북도 청주시 청원구\n국립현대미술관 작품보존미술은행과에서 다음과 같이 공무직 근로자를 채용하고자 하오니 역량 있는 분들의 많은 지원 바랍니다. 1. 채용분야 및 담당업무 (※ 중복 지원 불가) ㅇ 채용분야/인원 : 조각작품 과학분석(2명), 조각작품 보존처리(1명) ㅇ 채용형태 : 공무직 근로자 ㅇ 담당업무: - 조각작품 과학분석(2명) · 조각작품 분석 및 재료연구 · 신규장비 도입(3D X선 현미경) 및 운영 지원 · 분석장비 운영(XRD, S…",
@@ -2246,7 +2246,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-11-10",
-   "startAt": "2026-11-11",
+   "startAt": "2026-11-10",
    "deadline": "2026-11-24",
    "deadlineText": "",
    "summary": "국가유산진흥원 인천국제공항 전통문화사업 홍보 강화를 위해 온라인 콘텐츠 기획·제작 및 운영·관리 홍보 전문가를 다음과 같이 공모하오니 관심 있는 분들의 많은 참여를 바랍니다. 가. 공고명 : 2027년 국가유산진흥원 인천국제공항 전통문화사업 홍보 전문인력 공개모집 나. 모집분야 : 인천국제공항 전통문화사업 홍보 다. 채용형태 : 위촉(전문)직 라. 위촉내용 1) 위촉기간 : 2027. 1. 1 ~ 12. 31. 2) 위촉료 : 월 2,000,000원(세전) 3) 주요업무 ① 온라인 콘텐츠 기획, 제작, 운영(인스타그램 k.heritage.airport 등) ② 특별 …",
@@ -3552,6 +3552,48 @@
    ]
   },
   {
+   "id": "momo365:29118",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118",
+   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
+   "company": "태진문화재단",
+   "region": "서울",
+   "experience": "",
+   "education": "",
+   "employmentType": "임기∙계약직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-03",
+   "startAt": "2026-12-03",
+   "deadline": "2026-12-31",
+   "deadlineText": "",
+   "summary": "태진문화재단 · 서울 · 임기∙계약직",
+   "qualifications": "1. 채용 분야 및 자격 요건\n가. 채용분야 : 학예팀 큐레이터\n나. 계약기간 : 채용일로부터 1년, 근무 평가에 따라 정규직 전환 여부 결정\n다. 채용인원 : 1명\n라. 자격요건 :\n• 관련 전공 학사학위 이상 소지자\n• 필수자격: 준학예사 이상 자격증 소지자\n• 원활한 대내외 커뮤니케이션 역량을 보유한 자\n• 성별 및 연령 제한 없음",
+   "kind": "job",
+   "official": false,
+   "firstSeen": "2026-12-02",
+   "lastSeen": "2026-12-22",
+   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95928",
+   "attachments": [],
+   "detailAt": "2026-12-22",
+   "detailOk": true,
+   "score": 32,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution",
+    "research"
+   ],
+   "matched": [
+    "학예",
+    "학예사",
+    "큐레이터",
+    "문화재단",
+    "사학"
+   ]
+  },
+  {
    "id": "saramin:55507751",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3914,49 +3956,6 @@
      "sourceName": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5798255/Ext?siteCode=WN"
     }
-   ]
-  },
-  {
-   "id": "momo365:29118",
-   "source": "momo365",
-   "sourceName": "모모365",
-   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29118",
-   "title": "[플랫폼엘 아트센터] 학예팀 큐레이터 채용 공고 (학예사 자격증 필수)",
-   "company": "태진문화재단",
-   "region": "서울",
-   "experience": "",
-   "education": "",
-   "employmentType": "임기∙계약직",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-12-03",
-   "startAt": "2026-12-03",
-   "deadline": "2026-12-31",
-   "deadlineText": "",
-   "summary": "플랫폼엘 컨템포러리 아트센터(Platform-L Contemporary Art Center)는 동시대 예술가들의 창의적인 시도를 통해 관객들에게 다양한 예술적 경험을 제공하고, 상상과 영감이 있는 풍요로운 사회에 기여하고자 설립된 아트센터입니다. 2016년 봄 개관한 플랫폼엘은 갤러리와 라이브홀, 열린 중정 공간, 렉처룸 등을 갖추고 있으며, 전시와 퍼포먼스, 영상 등 다양한 장르와 매체를 아우르는 예술 활동을 선보이고 있습니다. 플랫폼엘은 예술을 창작하는 사람과 향유하는 사람 모두에게 열린 학습과 탐구의 공간이자, 국내외 예술가 및 문화예술 기관을 위한 교류와 협력…",
-   "qualifications": "1. 채용 분야 및 자격 요건\n가. 채용분야 : 학예팀 큐레이터\n나. 계약기간 : 채용일로부터 1년, 근무 평가에 따라 정규직 전환 여부 결정\n다. 채용인원 : 1명\n라. 자격요건 :\n• 관련 전공 학사학위 이상 소지자\n• 필수자격: 준학예사 이상 자격증 소지자\n• 원활한 대내외 커뮤니케이션 역량을 보유한 자\n• 성별 및 연령 제한 없음",
-   "kind": "job",
-   "official": false,
-   "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-22",
-   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=95928",
-   "attachments": [],
-   "detailAt": "2026-12-22",
-   "detailOk": true,
-   "score": 30,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "institution",
-    "research"
-   ],
-   "matched": [
-    "학예",
-    "학예사",
-    "큐레이터",
-    "전시",
-    "문화재단",
-    "사학"
    ]
   },
   {
@@ -6234,7 +6233,7 @@
    "id": "khs:34727",
    "source": "khs",
    "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10129&no=34727&bbzId=newexam&pageIndex=2&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10129&no=34727&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
    "title": "한국전통문화대학교 2027학년도 1학기 비전임교원 임용 공고",
    "company": "한국전통문화대학교",
    "region": "",
@@ -6546,7 +6545,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-16",
-   "startAt": "2026-12-21",
+   "startAt": "2026-12-16",
    "deadline": "2027-01-07",
    "deadlineText": "",
    "summary": "전통문화교육원 교육기획과에서 다음과 같이 기간제 근로자(육아휴직 대체, 교육원조교)를 채용하고자 하오니 유능한 인재의 많은 지원 바랍니다. 1. 채용분야 ㅇ 채용예정분야 및 인원 : 기간제 근로자(교육원조교), 1인 2. 근무기간: 2027.2.1.~ 2029.4.30.(27개월) 3. 채용일정 및 선발방법 ㅇ 응시원서 접수: 2026. 12. 21.(월) 9:00 ~ 12. 29.(화) 18:00 (접수 기간 외에 도착하는 원서는 접수하지 않음.) ㅇ 서류전형 합격자 발표 및 면접시험 일정 공고: 2027. 1. 7.(수) ㅇ 면접시험: 2027. 1. 12.(화)…",
@@ -6889,6 +6888,40 @@
    ]
   },
   {
+   "id": "saramin:55903021",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903021",
+   "title": "[세종/국립어린이박물관] 전시운영스텝(현장운영스텝) 채용",
+   "company": "째깍악어(주)",
+   "region": "세종특별자치시",
+   "experience": "경력무관",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "2,990 만원",
+   "sector": "고객응대, 고객안내, 박물관, 안전요원, 행사도우미",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": null,
+   "deadlineText": "상시채용",
+   "summary": "세종특별자치시 · 계약직 · 경력무관 · 학력무관 · 2,990 만원",
+   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "score": 21,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시",
+    "박물관"
+   ]
+  },
+  {
    "id": "saramin:55875495",
    "source": "saramin",
    "sourceName": "사람인",
@@ -6901,8 +6934,8 @@
    "employmentType": "정규직·계약직",
    "salary": "",
    "sector": "박물관, 사무행정, 콘텐츠관리, 접수/예약, 박물관·미술관",
-   "postedAt": "2026-12-21",
-   "startAt": "2026-12-21",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
    "deadline": null,
    "deadlineText": "",
    "summary": "충북 청주시 상당구 · 정규직·계약직 · 경력무관 · 대졸↑",
@@ -7089,7 +7122,7 @@
    "id": "khs:34726",
    "source": "khs",
    "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10128&no=34726&bbzId=newexam&pageIndex=2&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10128&no=34726&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
    "title": "한국전통문화대학교 공무직근로자(연구실안전전문인력) 서류전형 합격자 발표 및 면접전형 공고",
    "company": "한국전통문화대학교",
    "region": "",
@@ -7295,17 +7328,17 @@
    "title": "문화유산 활용사업 담당자 채용",
    "company": "재단법인 나라문화연구원",
    "region": "전남광주 여수시",
-   "experience": "경력무관 학력",
+   "experience": "경력무관",
    "education": "학력무관",
    "employmentType": "정규직",
-   "salary": "월급 225 ~225 만원",
+   "salary": "월급 ~220만원",
    "sector": "월급 ~220만원",
    "postedAt": "2026-11-03",
    "startAt": "2026-11-03",
    "deadline": "2026-12-31",
    "deadlineText": "",
-   "summary": "고용형태: 정규직\n급여: 월급 225 ~225 만원\n근무지: 전남광주 여수시",
-   "qualifications": "경력: 경력무관 학력\n학력: 학력무관",
+   "summary": "전남광주 여수시 · 경력무관 · 월급 ~220만원 · 월급 ~220만원",
+   "qualifications": "경력: 경력무관",
    "kind": "job",
    "official": false,
    "foundBy": "문화유산",
@@ -7629,6 +7662,40 @@
    ]
   },
   {
+   "id": "saramin:55902725",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902725",
+   "title": "[세종/국립어린이박물관] 전시운영 부매니저 채용 (경력 2년 이",
+   "company": "째깍악어(주)",
+   "region": "세종특별자치시",
+   "experience": "경력2년↑",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "3,290 만원",
+   "sector": "고객응대, 고객안내, 매장매니저, 교육운영, 매장관리",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": null,
+   "deadlineText": "상시채용",
+   "summary": "세종특별자치시 · 계약직 · 경력2년↑ · 학력무관 · 3,290 만원",
+   "qualifications": "경력: 경력2년↑\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "score": 18,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "전시",
+    "박물관"
+   ]
+  },
+  {
    "id": "khs:34739",
    "source": "khs",
    "sourceName": "국가유산청",
@@ -7667,7 +7734,7 @@
    "id": "khs:34737",
    "source": "khs",
    "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10139&no=34737&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10139&no=34737&bbzId=newexam&pageIndex=2&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
    "title": "전통문화교육원 교육기획과 공무직(교육원조교) 채용 서류전형 합격자 발표 및 면접전형 공고",
    "company": "국가유산청",
    "region": "",
@@ -8612,7 +8679,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-10",
-   "startAt": "2026-12-11",
+   "startAt": "2026-12-10",
    "deadline": "2026-12-17",
    "deadlineText": "",
    "summary": "채용직급: 기간제 8명\n근무지역: 충청북도 청주시 상당구 , 충청북도 청주시 청원구\n※ 변경내용: 채용예정 인원을 9명에서 8명으로 변경합니다. - 미채용 분야: 라급상당(책임) 문화예술행정(그림책정원1937 운영) * 세부내용 반드시 홈페이지 공고문 확인 ○ 모집분야 : 문화예술행정, 관광행정, 장애인채용, 청년인턴 ○ 선발직급 : 일반기간제(6명), 경력기간제(2명) ○ 고용형태 : 기간제 ○ 자격요건 : 세부 자격요건 충북문화재단 홈페이지 공고문 확인 https://cbfc.fairyhr.com/anno…",
@@ -9384,7 +9451,7 @@
    "education": "대졸↑",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "도슨트, 큐레이터, 공간디자인, 학예사, 전자상거래",
+   "sector": "큐레이터, 도슨트, 공간디자인, 학예사, 전자상거래",
    "postedAt": "2026-12-21",
    "startAt": "2026-12-21",
    "deadline": "2026-12-27",
@@ -9393,7 +9460,7 @@
    "qualifications": "경력: 신입·경력\n학력: 대졸↑",
    "kind": "job",
    "official": false,
-   "foundBy": "발굴",
+   "foundBy": "학예",
    "firstSeen": "2026-10-19",
    "lastSeen": "2026-12-22",
    "score": 15,
@@ -9952,6 +10019,73 @@
    "matched": [
     "큐레이터",
     "문화재단"
+   ]
+  },
+  {
+   "id": "saramin:55902648",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902648",
+   "title": "[성남/B2B영업/평일근무] 고객사 발굴 및 관리 MDYJ",
+   "company": "(주)트랜스코스모스코리아",
+   "region": "경기 성남시 중원구",
+   "experience": "경력무관",
+   "education": "초대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "바이어발굴/관리, 영업관리, 고객관리, 매출관리, 영업직",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": "2027-01-21",
+   "deadlineText": "",
+   "summary": "경기 성남시 중원구 · 정규직 · 경력무관 · 초대졸↑",
+   "qualifications": "경력: 경력무관\n학력: 초대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "score": 12,
+   "tier": "mid",
+   "tags": [
+    "excavation"
+   ],
+   "matched": [
+    "발굴"
+   ]
+  },
+  {
+   "id": "khs:34746",
+   "source": "khs",
+   "sourceName": "국가유산청",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10148&no=34746&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "title": "2026년9차 조선왕릉동부지구관리소 공무직 등 근로자 서류전형합격자 및 면접시험 일정 공고",
+   "company": "국가유산청",
+   "region": "",
+   "experience": "",
+   "education": "",
+   "employmentType": "공무직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": null,
+   "deadlineText": "",
+   "summary": "",
+   "qualifications": "",
+   "kind": "result",
+   "official": true,
+   "author": "최숙정",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "score": 12,
+   "tier": "mid",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "국가유산청",
+    "국가유산"
    ]
   },
   {
@@ -12190,6 +12324,41 @@
    ]
   },
   {
+   "id": "saramin:55902368",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902368",
+   "title": "(주)한솔외식산업개발센터 지역용역사업 공고서칭&운영수행 모집",
+   "company": "(주)한솔외식산업개발센터",
+   "region": "충남 홍성군",
+   "experience": "경력2년↑",
+   "education": "초대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "신사업발굴, 신사업기획, 사업기획, 사업개발, 사업관리",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": "2027-01-21",
+   "deadlineText": "",
+   "summary": "충남 홍성군 · 정규직 · 경력2년↑ · 초대졸↑",
+   "qualifications": "경력: 경력2년↑\n학력: 초대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "excavation",
+    "research"
+   ],
+   "matched": [
+    "발굴",
+    "역사"
+   ]
+  },
+  {
    "id": "saramin:55885329",
    "source": "saramin",
    "sourceName": "사람인",
@@ -13033,7 +13202,7 @@
    "education": "대졸↑",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 박물관, 큐레이터",
+   "sector": "문화재, 미술관, 도슨트, 박물관, 연구원",
    "postedAt": "2026-12-14",
    "startAt": "2026-12-14",
    "deadline": "2027-01-13",
@@ -13051,7 +13220,6 @@
     "curation"
    ],
    "matched": [
-    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -13349,7 +13517,7 @@
    "education": "학력무관",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 박물관, 큐레이터",
+   "sector": "문화재, 미술관, 도슨트, 박물관, 연구원",
    "postedAt": "2026-12-10",
    "startAt": "2026-12-10",
    "deadline": "2026-12-31",
@@ -13367,7 +13535,6 @@
     "curation"
    ],
    "matched": [
-    "큐레이터",
     "박물관",
     "미술관",
     "도슨트",
@@ -14565,6 +14732,41 @@
    ]
   },
   {
+   "id": "saramin:55903838",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903838",
+   "title": "[수입식품유통] 일본 해외 가공식품 브랜드 수입 및 관리자 모집",
+   "company": "(주)영남코프레이션",
+   "region": "서울 강서구",
+   "experience": "신입·경력",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "바이어발굴/관리, 해외영업, 해외영업관리, 국제무역사, 무역경리",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": "2027-01-21",
+   "deadlineText": "",
+   "summary": "서울 강서구 · 정규직 · 신입·경력 · 대졸↑",
+   "qualifications": "경력: 신입·경력\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-22",
+   "score": 5,
+   "tier": "low",
+   "tags": [
+    "excavation",
+    "research"
+   ],
+   "matched": [
+    "발굴",
+    "역사"
+   ]
+  },
+  {
    "id": "saramin:55870082",
    "source": "saramin",
    "sourceName": "사람인",
@@ -14790,7 +14992,7 @@
    "id": "khs:34736",
    "source": "khs",
    "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10138&no=34736&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10138&no=34736&bbzId=newexam&pageIndex=2&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
    "title": "국립해양유산연구소 기획운영과 공무직근로자 채용 서류전형 합격자발표 및 면접시험 일정 공고",
    "company": "국립해양유산연구소",
    "region": "",
