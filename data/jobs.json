@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-24T02:55:15.143Z",
+ "updatedAt": "2026-12-24T10:49:13.091Z",
  "today": "2026-12-24",
- "count": 416,
- "newToday": 11,
+ "count": 418,
+ "newToday": 13,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 418,
-   "ms": 33615
+   "count": 419,
+   "ms": 35292
   },
   "jobkorea": {
    "name": "잡코리아",
-   "ok": true,
-   "count": 210,
-   "ms": 18763
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 35982
   },
   "khs": {
    "name": "국가유산청",
-   "ok": true,
-   "count": 30,
-   "ms": 6761
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 35986
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 5626
+   "ms": 6911
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4227
+   "ms": 4706
   },
   "alio": {
    "name": "잡알리오",
-   "ok": true,
-   "count": 4,
-   "ms": 10590
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 35985
   },
   "gojobs": {
    "name": "나라일터",
-   "ok": true,
-   "count": 41,
-   "ms": 21060
+   "ok": false,
+   "error": "fetch failed",
+   "ms": 35985
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 2627
+   "ms": 3508
   }
  },
  "categories": [
@@ -85,10 +85,10 @@
  ],
  "jobs": [
   {
-   "id": "khs:34749",
-   "source": "khs",
-   "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10151&no=34749&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "id": "nrich:48966",
+   "source": "nrich",
+   "sourceName": "국립문화유산연구원",
+   "url": "https://www.nrich.go.kr/kor/boardView.do?menuIdx=285&bbscd=40&bbs_idx=48966",
    "title": "국립경주문화유산연구소 기간제근로자(연구원 가급_고고_사진영상) 채용 공고",
    "company": "국립경주문화유산연구소",
    "region": "",
@@ -96,29 +96,19 @@
    "education": "",
    "employmentType": "기간제",
    "salary": "",
-   "sector": "",
+   "sector": "국립경주문화유산연구소",
    "postedAt": "2026-12-22",
-   "startAt": "2026-12-22",
+   "startAt": "2026-12-29",
    "deadline": "2027-01-08",
    "deadlineText": "",
    "summary": "국립경주문화유산연구소 공고 제2026-28호 국립경주문화유산연구소에서는 다음과 같이 기간제근로자(연구원 가급)을 채용하고자 하오니 참신하고 유능한 인재들의 많은 지원 바랍니다. 2026년 12월 22일 국립경주문화유산연구소 1. 채용인원 : 연구원 가급 6명(고고, 사진영상) 2. 채용방법 : 1차 서류전형/2차 면접시험(서류전형합격자에 한함) 3. 채용일정 ㅇ 채용공고 : 2026. 12. 22.(화) ~ 12. 31.(목) ㅇ 원서접수 : 2026. 12. 29.(화) ~ 12. 31.(목) ㅇ 서류전형합격자 발표 : 2027. 1. 8.(금) 예정 ㅇ 면접시험 …",
    "qualifications": "",
    "kind": "job",
    "official": true,
-   "author": "지영배",
    "firstSeen": "2026-12-15",
    "lastSeen": "2026-12-24",
-   "attachments": [
-    {
-     "name": "국립경주문화유산연구소 기간제근로자(연구원 가급_고고_사진영상) 채용 공고.hwpx",
-     "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVM05qQT0=&bbzId=newexam"
-    },
-    {
-     "name": "국립경주문화유산연구소 기간제근로자(연구원 가급_고고_사진영상) 채용 공고.pdf",
-     "url": "https://www.khs.go.kr/multiBbz/FileDown.do?id=TVRVM05qRT0=&bbzId=newexam"
-    }
-   ],
-   "detailAt": "2026-12-23",
+   "attachments": [],
+   "detailAt": "2026-12-24",
    "detailOk": true,
    "score": 62,
    "tier": "high",
@@ -134,19 +124,19 @@
    ],
    "alsoOn": [
     {
-     "source": "khs",
-     "sourceName": "국가유산청",
-     "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10131&no=34729&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06"
-    },
-    {
      "source": "nrich",
      "sourceName": "국립문화유산연구원",
      "url": "https://www.nrich.go.kr/kor/boardView.do?menuIdx=285&bbscd=40&bbs_idx=48961"
     },
     {
-     "source": "nrich",
-     "sourceName": "국립문화유산연구원",
-     "url": "https://www.nrich.go.kr/kor/boardView.do?menuIdx=285&bbscd=40&bbs_idx=48966"
+     "source": "khs",
+     "sourceName": "국가유산청",
+     "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10131&no=34729&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06"
+    },
+    {
+     "source": "khs",
+     "sourceName": "국가유산청",
+     "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10151&no=34749&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06"
     }
    ]
   },
@@ -1800,10 +1790,10 @@
    ]
   },
   {
-   "id": "khs:34735",
-   "source": "khs",
-   "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10137&no=34735&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "id": "nrich:48963",
+   "source": "nrich",
+   "sourceName": "국립문화유산연구원",
+   "url": "https://www.nrich.go.kr/kor/boardView.do?menuIdx=285&bbscd=40&bbs_idx=48963",
    "title": "국립문화유산연구원 공무직 근로자(시설물관리원 다급) 서류전형 합격자 및 면접시험 일정 공고",
    "company": "국립문화유산연구원",
    "region": "",
@@ -1811,7 +1801,7 @@
    "education": "",
    "employmentType": "연구원",
    "salary": "",
-   "sector": "",
+   "sector": "행정운영과",
    "postedAt": "2026-12-16",
    "startAt": "2026-12-16",
    "deadline": null,
@@ -1820,7 +1810,6 @@
    "qualifications": "",
    "kind": "result",
    "official": true,
-   "author": "배현녀",
    "firstSeen": "2026-12-16",
    "lastSeen": "2026-12-24",
    "score": 41,
@@ -1836,9 +1825,9 @@
    ],
    "alsoOn": [
     {
-     "source": "nrich",
-     "sourceName": "국립문화유산연구원",
-     "url": "https://www.nrich.go.kr/kor/boardView.do?menuIdx=285&bbscd=40&bbs_idx=48963"
+     "source": "khs",
+     "sourceName": "국가유산청",
+     "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10137&no=34735&bbzId=newexam&pageIndex=3&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06"
     }
    ]
   },
@@ -3293,13 +3282,6 @@
     "박물관",
     "미술관",
     "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5806971/Ext?siteCode=WN"
-    }
    ]
   },
   {
@@ -3311,7 +3293,7 @@
    "company": "가회민화박물관",
    "region": "서울 종로구",
    "experience": "경력5년↑",
-   "education": "대학원(석사)이상",
+   "education": "",
    "employmentType": "계약직",
    "salary": "2,736 만원",
    "sector": "문화재, 박물관·미술관",
@@ -3336,13 +3318,6 @@
     "박물관",
     "미술관",
     "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5806970/Ext?siteCode=WN"
-    }
    ]
   },
   {
@@ -3877,6 +3852,45 @@
    ]
   },
   {
+   "id": "saramin:55586356",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586356",
+   "title": "현장) 국가유산 수리기능자 모집(보존과학공, 세척공, 훈증공)",
+   "company": "(주)그루",
+   "region": "충남 아산시",
+   "experience": "경력",
+   "education": "학력무관",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "연구원, 문화재, 미술관, 현장관리자, 현장기사",
+   "postedAt": "2026-12-24",
+   "startAt": "2026-12-24",
+   "deadline": "2027-01-15",
+   "deadlineText": "",
+   "summary": "충남 아산시 · 정규직 · 경력 · 학력무관",
+   "qualifications": "경력: 경력\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "보존처리",
+   "firstSeen": "2026-10-17",
+   "lastSeen": "2026-12-24",
+   "score": 31,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "conservation"
+   ],
+   "matched": [
+    "미술관",
+    "보존과학",
+    "수리기능자",
+    "보존",
+    "국가유산",
+    "문화재"
+   ]
+  },
+  {
    "id": "saramin:55883616",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3900,7 +3914,7 @@
    "foundBy": "학예",
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-24",
-   "score": 31,
+   "score": 30,
    "tier": "high",
    "tags": [
     "curation",
@@ -3911,13 +3925,6 @@
     "미술관",
     "문화재단",
     "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564871"
-    }
    ]
   },
   {
@@ -3944,7 +3951,7 @@
    "foundBy": "학예",
    "firstSeen": "2026-12-18",
    "lastSeen": "2026-12-24",
-   "score": 31,
+   "score": 30,
    "tier": "high",
    "tags": [
     "curation",
@@ -3954,52 +3961,6 @@
     "큐레이터",
     "미술관",
     "문화재단",
-    "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564942"
-    }
-   ]
-  },
-  {
-   "id": "saramin:55586356",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55586356",
-   "title": "현장) 국가유산 수리기능자 모집(보존과학공, 세척공, 훈증공)",
-   "company": "(주)그루",
-   "region": "충남 아산시",
-   "experience": "경력",
-   "education": "학력무관",
-   "employmentType": "정규직",
-   "salary": "",
-   "sector": "연구원, 문화재, 미술관, 현장관리자, 현장기사",
-   "postedAt": "2026-12-17",
-   "startAt": "2026-12-17",
-   "deadline": "2027-01-15",
-   "deadlineText": "",
-   "summary": "충남 아산시 · 정규직 · 경력 · 학력무관",
-   "qualifications": "경력: 경력\n학력: 학력무관",
-   "kind": "job",
-   "official": false,
-   "foundBy": "보존처리",
-   "firstSeen": "2026-10-17",
-   "lastSeen": "2026-12-24",
-   "score": 31,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "conservation"
-   ],
-   "matched": [
-    "미술관",
-    "보존과학",
-    "수리기능자",
-    "보존",
-    "국가유산",
     "문화재"
    ]
   },
@@ -4244,16 +4205,6 @@
      "source": "saramin",
      "sourceName": "사람인",
      "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55854341"
-    },
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549070"
-    },
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5794405/Ext?siteCode=WN"
     }
    ]
   },
@@ -5566,13 +5517,6 @@
     "박물관",
     "미술관",
     "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50557587"
-    }
    ]
   },
   {
@@ -7131,13 +7075,6 @@
     "미술관",
     "전시기획",
     "전시"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559242"
-    }
    ]
   },
   {
@@ -7782,41 +7719,6 @@
    ]
   },
   {
-   "id": "khs:34757",
-   "source": "khs",
-   "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10159&no=34757&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
-   "title": "2026년 제7차 궁능유적본부(창경궁관리소) 근로자 채용 최종합격자 명단 공고",
-   "company": "국가유산청",
-   "region": "",
-   "experience": "",
-   "education": "",
-   "employmentType": "",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-12-24",
-   "startAt": "2026-12-24",
-   "deadline": null,
-   "deadlineText": "",
-   "summary": "",
-   "qualifications": "",
-   "kind": "result",
-   "official": true,
-   "author": "박승주",
-   "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-24",
-   "score": 18,
-   "tier": "high",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "궁능유적본부",
-    "국가유산청",
-    "국가유산"
-   ]
-  },
-  {
    "id": "momo365:29329",
    "source": "momo365",
    "sourceName": "모모365",
@@ -7856,6 +7758,41 @@
    "matched": [
     "전시기획",
     "전시"
+   ]
+  },
+  {
+   "id": "khs:34757",
+   "source": "khs",
+   "sourceName": "국가유산청",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10159&no=34757&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "title": "2026년 제7차 궁능유적본부(창경궁관리소) 근로자 채용 최종합격자 명단 공고",
+   "company": "국가유산청",
+   "region": "",
+   "experience": "",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-24",
+   "startAt": "2026-12-24",
+   "deadline": null,
+   "deadlineText": "",
+   "summary": "",
+   "qualifications": "",
+   "kind": "result",
+   "official": true,
+   "author": "박승주",
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "score": 18,
+   "tier": "high",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "궁능유적본부",
+    "국가유산청",
+    "국가유산"
    ]
   },
   {
@@ -9630,13 +9567,6 @@
    ],
    "matched": [
     "박물관"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50576853"
-    }
    ]
   },
   {
@@ -9676,11 +9606,6 @@
     "도슨트"
    ],
    "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50590707"
-    },
     {
      "source": "momo365",
      "sourceName": "모모365",
@@ -9870,13 +9795,6 @@
    "matched": [
     "문화유산",
     "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5800186/Ext?siteCode=WN"
-    }
    ]
   },
   {
@@ -10291,13 +10209,43 @@
    ],
    "matched": [
     "보수"
+   ]
+  },
+  {
+   "id": "kha:120245",
+   "source": "kha",
+   "sourceName": "국가유산진흥원",
+   "url": "https://www.kh.or.kr/brd/board/721/L/CATEGORY/719/menu/377?brdType=R&bbIdx=120245",
+   "title": "2027년 인천국제공항 전통예술공연 출연팀 공모 실기전형 심사 결과",
+   "company": "국가유산진흥원",
+   "region": "",
+   "experience": "",
+   "education": "",
+   "employmentType": "",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-24",
+   "startAt": "2026-12-24",
+   "deadline": null,
+   "deadlineText": "",
+   "summary": "2027년 인천국제공항 전통예술공연 출연팀 공모 실기전형 심사 결과, 최종 선정단체를 다음과 같이 안내드립니다. 1. 응시번호 : 4번 2. 선정단체 : 코트뮤(KOTMU) 귀 단체의 최종 선정을 축하드립니다.",
+   "qualifications": "",
+   "kind": "job",
+   "official": true,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "attachments": [],
+   "applyUrl": "",
+   "detailAt": "2026-12-24",
+   "detailOk": true,
+   "score": 12,
+   "tier": "mid",
+   "tags": [
+    "institution"
    ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50593718"
-    }
+   "matched": [
+    "국가유산진흥원",
+    "국가유산"
    ]
   },
   {
@@ -10335,6 +10283,42 @@
     }
    ],
    "detailAt": "2026-12-23",
+   "detailOk": true,
+   "score": 12,
+   "tier": "mid",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "문화재단"
+   ]
+  },
+  {
+   "id": "momo365:29316",
+   "source": "momo365",
+   "sourceName": "모모365",
+   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29316",
+   "title": "재단법인하남문화재단 2027년 제1회 기간제근로자 채용(생활문화센터)",
+   "company": "재단법인 하남문화재단",
+   "region": "경기",
+   "experience": "",
+   "education": "",
+   "employmentType": "임기∙계약직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": "2026-12-31",
+   "deadlineText": "",
+   "summary": "재단법인 하남문화재단 · 경기 · 임기∙계약직",
+   "qualifications": "",
+   "kind": "job",
+   "official": false,
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-24",
+   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96190",
+   "attachments": [],
+   "detailAt": "2026-12-22",
    "detailOk": true,
    "score": 12,
    "tier": "mid",
@@ -10411,42 +10395,6 @@
    "matched": [
     "국가유산청",
     "국가유산"
-   ]
-  },
-  {
-   "id": "momo365:29316",
-   "source": "momo365",
-   "sourceName": "모모365",
-   "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29316",
-   "title": "재단법인하남문화재단 2027년 제1회 기간제근로자 채용(생활문화센터)",
-   "company": "재단법인 하남문화재단",
-   "region": "경기",
-   "experience": "",
-   "education": "",
-   "employmentType": "임기∙계약직",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-12-22",
-   "startAt": "2026-12-22",
-   "deadline": "2026-12-31",
-   "deadlineText": "",
-   "summary": "재단법인 하남문화재단 · 경기 · 임기∙계약직",
-   "qualifications": "",
-   "kind": "job",
-   "official": false,
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-24",
-   "applyUrl": "https://artmore.kr/sub/recruit/search_view.do?rec_idx=96190",
-   "attachments": [],
-   "detailAt": "2026-12-22",
-   "detailOk": true,
-   "score": 12,
-   "tier": "mid",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "문화재단"
    ]
   },
   {
@@ -10616,13 +10564,6 @@
    "matched": [
     "문화기획",
     "역사"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560541"
-    }
    ]
   },
   {
@@ -12327,13 +12268,6 @@
     "역사",
     "학술연구",
     "학술"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50498246"
-    }
    ]
   },
   {
@@ -12713,6 +12647,39 @@
    ],
    "matched": [
     "유네스코"
+   ]
+  },
+  {
+   "id": "saramin:55926322",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55926322",
+   "title": "[스케일업] 아마존 진출 브랜드 발굴 B2B 영업 (경력 1~5년)",
+   "company": "스케일업",
+   "region": "서울 강남구",
+   "experience": "경력 1~5년",
+   "education": "학력무관",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "B2B, 기업영업, 온라인영업, 광고대행사",
+   "postedAt": "2026-12-24",
+   "startAt": "2026-12-24",
+   "deadline": null,
+   "deadlineText": "상시채용",
+   "summary": "서울 강남구 · 정규직 · 경력 1~5년 · 학력무관",
+   "qualifications": "경력: 경력 1~5년\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24",
+   "score": 9,
+   "tier": "mid",
+   "tags": [
+    "excavation"
+   ],
+   "matched": [
+    "발굴"
    ]
   },
   {
@@ -13694,7 +13661,7 @@
    "experience": "경력무관",
    "education": "고졸↑",
    "employmentType": "정규직",
-   "salary": "연봉 ~3,200만원",
+   "salary": "",
    "sector": "경관디자인, 공공디자인, 광고디자인, 시각디자인, 옥외광고",
    "postedAt": "2026-12-14",
    "startAt": "2026-12-14",
@@ -13712,13 +13679,6 @@
    "tags": [],
    "matched": [
     "국가유산"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50536902"
-    }
    ]
   },
   {
@@ -14560,13 +14520,6 @@
    ],
    "matched": [
     "학예"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5758211/Ext?siteCode=WN"
-    }
    ]
   },
   {
@@ -15213,10 +15166,10 @@
    ]
   },
   {
-   "id": "saramin:55870082",
+   "id": "saramin:55925751",
    "source": "saramin",
    "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870082",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55925751",
    "title": "무역 및 해외사업팀 채용",
    "company": "(주)보보코퍼레이션",
    "region": "서울 서초구",
@@ -15225,9 +15178,9 @@
    "employmentType": "정규직",
    "salary": "",
    "sector": "바이어발굴/관리, 영업직, 해외영업, 무역사무원, 해상무역",
-   "postedAt": "2026-12-17",
-   "startAt": "2026-12-17",
-   "deadline": "2027-01-16",
+   "postedAt": "2026-12-24",
+   "startAt": "2026-12-24",
+   "deadline": "2027-01-23",
    "deadlineText": "",
    "summary": "서울 서초구 · 정규직 · 경력무관 · 학력무관",
    "qualifications": "경력: 경력무관\n학력: 학력무관",
@@ -15235,7 +15188,7 @@
    "official": false,
    "foundBy": "발굴",
    "firstSeen": "2026-12-17",
-   "lastSeen": "2026-12-17",
+   "lastSeen": "2026-12-24",
    "score": 5,
    "tier": "low",
    "tags": [
@@ -15245,6 +15198,13 @@
    "matched": [
     "발굴",
     "역사"
+   ],
+   "alsoOn": [
+    {
+     "source": "saramin",
+     "sourceName": "사람인",
+     "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55870082"
+    }
    ]
   },
   {
