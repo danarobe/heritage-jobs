@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-24T16:42:23.827Z",
+ "updatedAt": "2026-12-25T02:45:35.891Z",
  "today": "2026-12-25",
- "count": 406,
- "newToday": 3,
+ "count": 409,
+ "newToday": 6,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 419,
-   "ms": 35154
+   "count": 420,
+   "ms": 33730
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
    "count": 205,
-   "ms": 18834
+   "ms": 18990
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 9669
+   "ms": 9986
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 5978
+   "ms": 6169
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4237
+   "ms": 4490
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 4,
-   "ms": 9048
+   "ms": 10336
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 41,
-   "ms": 15176
+   "ms": 19172
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 4791
+   "ms": 3840
   }
  },
  "categories": [
@@ -98,7 +98,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-22",
-   "startAt": "2026-12-29",
+   "startAt": "2026-12-22",
    "deadline": "2027-01-08",
    "deadlineText": "",
    "summary": "국립경주문화유산연구소 공고 제2026-28호 국립경주문화유산연구소에서는 다음과 같이 기간제근로자(연구원 가급)을 채용하고자 하오니 참신하고 유능한 인재들의 많은 지원 바랍니다. 2026년 12월 22일 국립경주문화유산연구소 1. 채용인원 : 연구원 가급 6명(고고, 사진영상) 2. 채용방법 : 1차 서류전형/2차 면접시험(서류전형합격자에 한함) 3. 채용일정 ㅇ 채용공고 : 2026. 12. 22.(화) ~ 12. 31.(목) ㅇ 원서접수 : 2026. 12. 29.(화) ~ 12. 31.(목) ㅇ 서류전형합격자 발표 : 2027. 1. 8.(금) 예정 ㅇ 면접시험 …",
@@ -1549,6 +1549,41 @@
    ]
   },
   {
+   "id": "nrich:48484",
+   "source": "nrich",
+   "sourceName": "국립문화유산연구원",
+   "url": "https://www.nrich.go.kr/kor/boardView.do?menuIdx=285&bbscd=40&bbs_idx=48484",
+   "title": "국립문화유산연구원 건축문화유산연구실 기간제 근로자 채용 서류전형 합격자 발표 및 면접시험 공고",
+   "company": "국립문화유산연구원",
+   "region": "",
+   "experience": "",
+   "education": "",
+   "employmentType": "연구원",
+   "salary": "",
+   "sector": "건축문화유산연구실",
+   "postedAt": "2026-11-16",
+   "startAt": "2026-11-16",
+   "deadline": null,
+   "deadlineText": "",
+   "summary": "",
+   "qualifications": "",
+   "kind": "result",
+   "official": true,
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "score": 43,
+   "tier": "high",
+   "tags": [
+    "excavation",
+    "institution"
+   ],
+   "matched": [
+    "문화유산연구원",
+    "국립문화유산연구원",
+    "문화유산"
+   ]
+  },
+  {
    "id": "gojobs:402532",
    "source": "gojobs",
    "sourceName": "나라일터",
@@ -2867,7 +2902,7 @@
    "startAt": "2026-12-01",
    "deadline": "2026-12-11",
    "deadlineText": "",
-   "summary": "금호문화재단은 “영재는 기르고, 문화는 가꾸고” 라는 설립 취지에 따라 미술과 클래식 음악 분야를 선도하며 한국 메세나의 대표 재단으로 성장해왔습니다. 1989년 금호문화재단이 설립한 금호미술관은 동시대 미술의 흐름을 진단하고 전망하는 다양한 전시를 기획하며 한국 미술계의 발전에 기여하고자 노력해왔습니다. 금호문화재단이 문화와 예술을 사랑하는 열정과 역량 있는 인재를 찾습니다. 금호문화재단과 함께 비전을 나누고, 한국 현대 미술을 선도해 나갈 분들의 많은 관심과 지원 부탁드립니다. 1) 채용개요 가. 채용분야 : 금호문화재단 금호미술관 전시 코디네이터 나. 채용인원 …",
+   "summary": "금호문화재단 · 서울 · 임기∙계약직",
    "qualifications": "3) 응시자격\n가. 미술, 미술이론 관련학과 학사학위 소지자\n※ 관련학과: 미술사, 미술이론, 미술관/박물관학, 미학, 예술학, 예술경영 등\n나. 미술 관련 분야 및 유관기관 1년 이상 경력자\n※ 경력 인정범위 : 국·공·사립 미술기관 등에서 미술관련 전시 기획, 미술교육 및 홍보, 기타 학예업무 등 미술 분야 경력\n4) 우대요건\n가. 학예사 자격증 소지자\n나. 외국어 가능자\n다. 오피스 및 그래픽 프로그램 활용 우수자",
    "kind": "job",
    "official": false,
@@ -3141,49 +3176,6 @@
    ]
   },
   {
-   "id": "saramin:55908668",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55908668",
-   "title": "가회민화박물관 예비학예인력 채용",
-   "company": "가회민화박물관",
-   "region": "서울 종로구",
-   "experience": "신입",
-   "education": "대졸",
-   "employmentType": "계약직",
-   "salary": "2,683 만원",
-   "sector": "문화재, 박물관·미술관",
-   "postedAt": "2026-12-22",
-   "startAt": "2026-12-22",
-   "deadline": "2026-12-28",
-   "deadlineText": "",
-   "summary": "서울 종로구 · 계약직 · 신입 · 대졸 · 2,683 만원",
-   "qualifications": "경력: 신입\n학력: 대졸",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-12-22",
-   "lastSeen": "2026-12-25",
-   "score": 32,
-   "tier": "high",
-   "tags": [
-    "curation"
-   ],
-   "matched": [
-    "학예",
-    "박물관",
-    "미술관",
-    "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5806971/Ext?siteCode=WN"
-    }
-   ]
-  },
-  {
    "id": "saramin:55908667",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3223,6 +3215,49 @@
      "source": "jobkorea",
      "sourceName": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5806970/Ext?siteCode=WN"
+    }
+   ]
+  },
+  {
+   "id": "saramin:55908668",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55908668",
+   "title": "가회민화박물관 예비학예인력 채용",
+   "company": "가회민화박물관",
+   "region": "서울 종로구",
+   "experience": "신입",
+   "education": "대졸",
+   "employmentType": "계약직",
+   "salary": "2,683 만원",
+   "sector": "문화재, 박물관·미술관",
+   "postedAt": "2026-12-22",
+   "startAt": "2026-12-22",
+   "deadline": "2026-12-28",
+   "deadlineText": "",
+   "summary": "서울 종로구 · 계약직 · 신입 · 대졸 · 2,683 만원",
+   "qualifications": "경력: 신입\n학력: 대졸",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-22",
+   "lastSeen": "2026-12-25",
+   "score": 32,
+   "tier": "high",
+   "tags": [
+    "curation"
+   ],
+   "matched": [
+    "학예",
+    "박물관",
+    "미술관",
+    "문화재"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5806971/Ext?siteCode=WN"
     }
    ]
   },
@@ -3758,50 +3793,6 @@
    ]
   },
   {
-   "id": "saramin:55883616",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883616",
-   "title": "영은미술관 '예비학예인력' 모집 공고",
-   "company": "(재단법인)대유문화재단(영은미술관)",
-   "region": "경기 광주시",
-   "experience": "경력무관",
-   "education": "학력무관",
-   "employmentType": "계약직",
-   "salary": "2,683 만원",
-   "sector": "문화재, 공연예술",
-   "postedAt": "2026-12-21",
-   "startAt": "2026-12-21",
-   "deadline": "2027-01-04",
-   "deadlineText": "",
-   "summary": "경기 광주시 · 계약직 · 경력무관 · 학력무관 · 2,683 만원",
-   "qualifications": "경력: 경력무관\n학력: 학력무관",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2026-12-25",
-   "score": 31,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "institution"
-   ],
-   "matched": [
-    "학예",
-    "미술관",
-    "문화재단",
-    "문화재"
-   ],
-   "alsoOn": [
-    {
-     "source": "jobkorea",
-     "sourceName": "잡코리아",
-     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564871"
-    }
-   ]
-  },
-  {
    "id": "saramin:55883615",
    "source": "saramin",
    "sourceName": "사람인",
@@ -3842,6 +3833,50 @@
      "source": "jobkorea",
      "sourceName": "잡코리아",
      "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564942"
+    }
+   ]
+  },
+  {
+   "id": "saramin:55883616",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883616",
+   "title": "영은미술관 '예비학예인력' 모집 공고",
+   "company": "(재단법인)대유문화재단(영은미술관)",
+   "region": "경기 광주시",
+   "experience": "경력무관",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "2,683 만원",
+   "sector": "문화재, 공연예술",
+   "postedAt": "2026-12-21",
+   "startAt": "2026-12-21",
+   "deadline": "2027-01-04",
+   "deadlineText": "",
+   "summary": "경기 광주시 · 계약직 · 경력무관 · 학력무관 · 2,683 만원",
+   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2026-12-25",
+   "score": 31,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution"
+   ],
+   "matched": [
+    "학예",
+    "미술관",
+    "문화재단",
+    "문화재"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564871"
     }
    ]
   },
@@ -10799,7 +10834,7 @@
    "startAt": "2026-12-04",
    "deadline": "2026-12-14",
    "deadlineText": "",
-   "summary": "문화예술과 일상이 공존하는 (재)광진문화재단에서 공연 진행을 함께할 공연장 안내원을 모집합니다. 문화예술에 대한 관심과 열정을 가진 분들의 많은 관심과 지원 바랍니다. 1. 채용분야 - 채용분야: 광진문화재단 공연장 안내원(나루아트센터, 광진어린이공연장) 2. 채용인원 : 00명(성별무관) 3. 응시자격 - 2027년 기준 만 18세 이상인 자 - 공연 일정에 따른 전일 근무 가능자 - 6개월 이상 근무 가능자 - 유관 경력, 기타 서비스 경력 우대 - 외국어 가능자 우대 4. 근무 내용 - 공연 관객 티켓 검수 및 입장 안내 - 공연장 질서 유지 및 관객 안전관리 …",
+   "summary": "(재)광진문화재단 · 서울 · 일용직∙아르바이트",
    "qualifications": "3. 응시자격\n- 2027년 기준 만 18세 이상인 자\n- 공연 일정에 따른 전일 근무 가능자\n- 6개월 이상 근무 가능자\n- 유관 경력, 기타 서비스 경력 우대\n- 외국어 가능자 우대\n4. 근무 내용\n- 공연 관객 티켓 검수 및 입장 안내\n- 공연장 질서 유지 및 관객 안전관리\n- 공연 진행에 따른 하우스 운영 지원 및 기타 업무 수행",
    "kind": "job",
    "official": false,
@@ -13299,7 +13334,7 @@
    "education": "대졸↑",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 큐레이터, 공연예술",
+   "sector": "문화재, 미술관, 연구원, 큐레이터, 순수미술",
    "postedAt": "2026-12-14",
    "startAt": "2026-12-14",
    "deadline": "2027-01-13",
@@ -13319,7 +13354,6 @@
    "matched": [
     "큐레이터",
     "미술관",
-    "도슨트",
     "문화재"
    ]
   },
@@ -13399,7 +13433,7 @@
    "education": "초대졸↑",
    "employmentType": "정규직·해외취업",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 큐레이터, 공연예술",
+   "sector": "문화재, 미술관, 큐레이터, 순수미술, 행사기획",
    "postedAt": "2026-12-18",
    "startAt": "2026-12-18",
    "deadline": "2027-01-04",
@@ -13419,7 +13453,6 @@
    "matched": [
     "큐레이터",
     "미술관",
-    "도슨트",
     "문화재"
    ]
   },
@@ -13475,7 +13508,7 @@
    "salary": "",
    "sector": "국립서울문화유산연구소",
    "postedAt": "2026-11-19",
-   "startAt": "2026-11-25",
+   "startAt": "2026-11-19",
    "deadline": "2026-11-27",
    "deadlineText": "",
    "summary": "국립서울문화유산연구소에서 다음과 같이 공무직근로자를 제한 및 공개경쟁 채용하고자 하오니 유능한 인재의 많은 지원 바랍니다. 2026년 11월 19일 국립서울문화유산연구소장 1. 채용분야 및 채용인원 가. 채용직종: 공무직근로자 나. 채용분야 및 인원: 연구원 라급(고고학)(1명), 안전관리원(감시단속적근로자)(1명) 2. 응시자격 요건 가. 연구원 라급: 고고학 관련 학과 석사 학위 이상 소지자 나. 안전관리원(감시단속적근로자): 제한없음 3. 시험 일정 가. 원서접수 일정: 2026. 11. 25.(수) 09:00 ~ 2026. 11. 27.(금) 18:00 나. …",
@@ -13613,7 +13646,7 @@
    "education": "학력무관",
    "employmentType": "정규직",
    "salary": "",
-   "sector": "문화재, 미술관, 도슨트, 큐레이터, 공연예술",
+   "sector": "문화재, 미술관, 연구원, 큐레이터, 도슨트",
    "postedAt": "2026-12-23",
    "startAt": "2026-12-23",
    "deadline": "2026-12-31",
@@ -13734,6 +13767,72 @@
    ]
   },
   {
+   "id": "saramin:55931894",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931894",
+   "title": "[재활용사업 그룹사] 운영기획팀 팀장급",
+   "company": "비전서치",
+   "region": "서울 서초구",
+   "experience": "경력10년↑",
+   "education": "대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "경영기획, 프라스틱제조",
+   "postedAt": "2026-12-25",
+   "startAt": "2026-12-25",
+   "deadline": "2026-12-27",
+   "deadlineText": "",
+   "summary": "서울 서초구 · 정규직 · 경력10년↑ · 대졸↑",
+   "qualifications": "경력: 경력10년↑\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "score": 6,
+   "tier": "low",
+   "tags": [
+    "education"
+   ],
+   "matched": [
+    "활용사업"
+   ]
+  },
+  {
+   "id": "saramin:55931890",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931890",
+   "title": "[재활용사업 그룹사] 영업전략팀 팀장급",
+   "company": "비전서치",
+   "region": "서울 서초구",
+   "experience": "경력15년↑",
+   "education": "초대졸↑",
+   "employmentType": "정규직",
+   "salary": "",
+   "sector": "영업, 영업전략, 프라스틱제조",
+   "postedAt": "2026-12-25",
+   "startAt": "2026-12-25",
+   "deadline": "2026-12-27",
+   "deadlineText": "",
+   "summary": "서울 서초구 · 정규직 · 경력15년↑ · 초대졸↑",
+   "qualifications": "경력: 경력15년↑\n학력: 초대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "score": 6,
+   "tier": "low",
+   "tags": [
+    "education"
+   ],
+   "matched": [
+    "활용사업"
+   ]
+  },
+  {
    "id": "jobkorea:50549742",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -13811,7 +13910,7 @@
    "education": "고졸↑",
    "employmentType": "정규직·계약직",
    "salary": "",
-   "sector": "큐레이터, 미술관, 행사기획, 콘텐츠기획, 간호사",
+   "sector": "큐레이터, 미술관, 행사기획, 콘텐츠기획, 콘텐츠마케팅",
    "postedAt": "2026-12-24",
    "startAt": "2026-12-24",
    "deadline": "2027-01-03",
@@ -15277,7 +15376,7 @@
    "salary": "",
    "sector": "",
    "postedAt": "2026-12-19",
-   "startAt": "2026-12-21",
+   "startAt": "2026-12-19",
    "deadline": "2026-12-31",
    "deadlineText": "",
    "summary": "채용직급: 공무직 4명\n근무지역: 서울특별시 종로구\n국립민속박물관에서 공무직(조경기사/방재기사/미화원)을 공개모집 하오니, 참신하고 유능한 인재의 많은 응모를 바랍니다. 모집분야: 조경기사 1명, 방재기사 1명, 미화원 2명",
