@@ -1,56 +1,56 @@
 {
- "updatedAt": "2026-12-25T02:45:35.891Z",
+ "updatedAt": "2026-12-25T10:57:05.827Z",
  "today": "2026-12-25",
- "count": 409,
- "newToday": 6,
+ "count": 410,
+ "newToday": 7,
  "sources": {
   "saramin": {
    "name": "사람인",
    "ok": true,
-   "count": 420,
-   "ms": 33730
+   "count": 421,
+   "ms": 48671
   },
   "jobkorea": {
    "name": "잡코리아",
    "ok": true,
-   "count": 205,
-   "ms": 18990
+   "count": 206,
+   "ms": 19310
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 9986
+   "ms": 11088
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 6169
+   "ms": 6406
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 4490
+   "ms": 5572
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 4,
-   "ms": 10336
+   "ms": 10067
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 41,
-   "ms": 19172
+   "ms": 18041
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 3840
+   "ms": 3322
   }
  },
  "categories": [
@@ -10041,6 +10041,41 @@
    ]
   },
   {
+   "id": "saramin:55932322",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55932322",
+   "title": "미국 중국 유럽 해외 전시 기획 및 글로벌 리서치 프리랜서 모집",
+   "company": "라포르르 크리에이티브",
+   "region": "제주 서귀포시",
+   "experience": "경력5년↑",
+   "education": "대졸↑",
+   "employmentType": "프리랜서",
+   "salary": "",
+   "sector": "마케팅기획, 마케팅전략, 행사기획, 글로벌마케팅, 조사원",
+   "postedAt": "2026-12-25",
+   "startAt": "2026-12-25",
+   "deadline": "2027-02-23",
+   "deadlineText": "",
+   "summary": "제주 서귀포시 · 프리랜서 · 경력5년↑ · 대졸↑",
+   "qualifications": "경력: 경력5년↑\n학력: 대졸↑",
+   "kind": "job",
+   "official": false,
+   "foundBy": "발굴",
+   "firstSeen": "2026-12-25",
+   "lastSeen": "2026-12-25",
+   "score": 12,
+   "tier": "mid",
+   "tags": [
+    "curation",
+    "excavation"
+   ],
+   "matched": [
+    "전시",
+    "조사원"
+   ]
+  },
+  {
    "id": "saramin:55921139",
    "source": "saramin",
    "sourceName": "사람인",
@@ -13163,13 +13198,13 @@
    "experience": "경력무관",
    "education": "고졸↑",
    "employmentType": "정규직",
-   "salary": "2,500 만원",
+   "salary": "2,800 만원",
    "sector": "경리, 공무, 건축",
-   "postedAt": "2026-12-22",
-   "startAt": "2026-12-22",
+   "postedAt": "2026-12-25",
+   "startAt": "2026-12-25",
    "deadline": "2027-01-21",
    "deadlineText": "",
-   "summary": "대전 대덕구 · 정규직 · 경력무관 · 고졸↑ · 2,500 만원",
+   "summary": "대전 대덕구 · 정규직 · 경력무관 · 고졸↑ · 2,800 만원",
    "qualifications": "경력: 경력무관\n학력: 고졸↑",
    "kind": "job",
    "official": false,
