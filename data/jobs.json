@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T03:04:16.574Z",
+ "updatedAt": "2027-01-01T11:36:58.686Z",
  "today": "2027-01-01",
  "count": 384,
  "newToday": 6,
@@ -8,49 +8,49 @@
    "name": "사람인",
    "ok": true,
    "count": 404,
-   "ms": 37196
+   "ms": 37547
   },
   "jobkorea": {
    "name": "잡코리아",
-   "ok": false,
-   "error": "fetch failed",
-   "ms": 35998
+   "ok": true,
+   "count": 192,
+   "ms": 19714
   },
   "khs": {
    "name": "국가유산청",
    "ok": true,
    "count": 30,
-   "ms": 12204
+   "ms": 11972
   },
   "nrich": {
    "name": "국립문화유산연구원",
    "ok": true,
    "count": 20,
-   "ms": 7467
+   "ms": 7019
   },
   "kha": {
    "name": "국가유산진흥원",
    "ok": true,
    "count": 20,
-   "ms": 5441
+   "ms": 5124
   },
   "alio": {
    "name": "잡알리오",
    "ok": true,
    "count": 3,
-   "ms": 9780
+   "ms": 10288
   },
   "gojobs": {
    "name": "나라일터",
    "ok": true,
    "count": 41,
-   "ms": 17228
+   "ms": 22957
   },
   "momo365": {
    "name": "모모365",
    "ok": true,
    "count": 100,
-   "ms": 3294
+   "ms": 5145
   }
  },
  "categories": [
@@ -3341,6 +3341,50 @@
    ]
   },
   {
+   "id": "saramin:55883616",
+   "source": "saramin",
+   "sourceName": "사람인",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883616",
+   "title": "영은미술관 '예비학예인력' 모집 공고",
+   "company": "(재단법인)대유문화재단(영은미술관)",
+   "region": "경기 광주시",
+   "experience": "경력무관",
+   "education": "학력무관",
+   "employmentType": "계약직",
+   "salary": "",
+   "sector": "문화재, 공연예술",
+   "postedAt": "2026-12-30",
+   "startAt": "2026-12-30",
+   "deadline": "2027-01-08",
+   "deadlineText": "",
+   "summary": "경기 광주시 · 계약직 · 경력무관 · 학력무관",
+   "qualifications": "경력: 경력무관\n학력: 학력무관",
+   "kind": "job",
+   "official": false,
+   "foundBy": "학예",
+   "firstSeen": "2026-12-18",
+   "lastSeen": "2027-01-01",
+   "score": 31,
+   "tier": "high",
+   "tags": [
+    "curation",
+    "institution"
+   ],
+   "matched": [
+    "학예",
+    "미술관",
+    "문화재단",
+    "문화재"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50564871"
+    }
+   ]
+  },
+  {
    "id": "jobkorea:50564942",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -3547,43 +3591,6 @@
     "큐레이터",
     "미술관",
     "체험"
-   ]
-  },
-  {
-   "id": "saramin:55883616",
-   "source": "saramin",
-   "sourceName": "사람인",
-   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55883616",
-   "title": "영은미술관 '예비학예인력' 모집 공고",
-   "company": "(재단법인)대유문화재단(영은미술관)",
-   "region": "경기 광주시",
-   "experience": "경력무관",
-   "education": "학력무관",
-   "employmentType": "계약직",
-   "salary": "",
-   "sector": "문화재, 공연예술",
-   "postedAt": "2026-12-30",
-   "startAt": "2026-12-30",
-   "deadline": "2027-01-08",
-   "deadlineText": "",
-   "summary": "경기 광주시 · 계약직 · 경력무관 · 학력무관",
-   "qualifications": "경력: 경력무관\n학력: 학력무관",
-   "kind": "job",
-   "official": false,
-   "foundBy": "학예",
-   "firstSeen": "2026-12-18",
-   "lastSeen": "2027-01-01",
-   "score": 30,
-   "tier": "high",
-   "tags": [
-    "curation",
-    "institution"
-   ],
-   "matched": [
-    "학예",
-    "미술관",
-    "문화재단",
-    "문화재"
    ]
   },
   {
@@ -4914,6 +4921,13 @@
     "박물관",
     "미술관",
     "문화재"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50557587"
+    }
    ]
   },
   {
@@ -5074,17 +5088,17 @@
    "title": "뮤지엄호두 미술관 학예책임자 구인공고",
    "company": "뮤지엄호두 주식회사",
    "region": "충남 천안시",
-   "experience": "학력",
+   "experience": "경력",
    "education": "대졸이상",
    "employmentType": "정규직",
-   "salary": "월급 270 만원",
+   "salary": "월급 270만원~",
    "sector": "월급 270만원~",
    "postedAt": "2026-11-04",
    "startAt": "2026-11-04",
    "deadline": "2027-01-03",
    "deadlineText": "",
-   "summary": "고용형태: 정규직\n급여: 월급 270 만원\n근무지: 충남 천안시 동남구",
-   "qualifications": "경력: 학력\n학력: 대졸이상",
+   "summary": "충남 천안시 · 경력 · 월급 270만원~ · 월급 270만원~",
+   "qualifications": "경력: 경력",
    "kind": "job",
    "official": false,
    "foundBy": "학예",
@@ -6345,6 +6359,13 @@
     "미술관",
     "전시기획",
     "전시"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50624435"
+    }
    ]
   },
   {
@@ -6882,41 +6903,6 @@
    ]
   },
   {
-   "id": "khs:34769",
-   "source": "khs",
-   "sourceName": "국가유산청",
-   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10171&no=34769&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
-   "title": "전통문화교육원 교육기획과 공무직 근로자(교육원조교) 채용 최종합격자 공고",
-   "company": "국가유산청",
-   "region": "",
-   "experience": "",
-   "education": "",
-   "employmentType": "공무직",
-   "salary": "",
-   "sector": "",
-   "postedAt": "2026-12-31",
-   "startAt": "2026-12-31",
-   "deadline": null,
-   "deadlineText": "",
-   "summary": "",
-   "qualifications": "",
-   "kind": "result",
-   "official": true,
-   "author": "신천우",
-   "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01",
-   "score": 18,
-   "tier": "high",
-   "tags": [
-    "institution"
-   ],
-   "matched": [
-    "전통문화",
-    "국가유산청",
-    "국가유산"
-   ]
-  },
-  {
    "id": "jobkorea:50624421",
    "source": "jobkorea",
    "sourceName": "잡코리아",
@@ -6950,6 +6936,41 @@
    "matched": [
     "학예",
     "학예사"
+   ]
+  },
+  {
+   "id": "khs:34769",
+   "source": "khs",
+   "sourceName": "국가유산청",
+   "url": "https://www.khs.go.kr/multiBbz/selectMultiBbzView.do?id=10171&no=34769&bbzId=newexam&pageIndex=1&pageUnit=10&strWhere=&searchWrd=&sdate=&edate=&mn=NS_01_06",
+   "title": "전통문화교육원 교육기획과 공무직 근로자(교육원조교) 채용 최종합격자 공고",
+   "company": "국가유산청",
+   "region": "",
+   "experience": "",
+   "education": "",
+   "employmentType": "공무직",
+   "salary": "",
+   "sector": "",
+   "postedAt": "2026-12-31",
+   "startAt": "2026-12-31",
+   "deadline": null,
+   "deadlineText": "",
+   "summary": "",
+   "qualifications": "",
+   "kind": "result",
+   "official": true,
+   "author": "신천우",
+   "firstSeen": "2026-12-31",
+   "lastSeen": "2027-01-01",
+   "score": 18,
+   "tier": "high",
+   "tags": [
+    "institution"
+   ],
+   "matched": [
+    "전통문화",
+    "국가유산청",
+    "국가유산"
    ]
   },
   {
@@ -7520,7 +7541,7 @@
    "experience": "경력무관",
    "education": "학력무관",
    "employmentType": "계약직",
-   "salary": "",
+   "salary": "월급 223 ~223 만원",
    "sector": "문화재, 미술학원",
    "postedAt": "2026-12-29",
    "startAt": "2026-12-29",
@@ -7542,6 +7563,13 @@
     "학예",
     "미술관",
     "문화재"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5816347/Ext?siteCode=WN"
+    }
    ]
   },
   {
@@ -8631,6 +8659,11 @@
    ],
    "alsoOn": [
     {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50620444"
+    },
+    {
      "source": "momo365",
      "sourceName": "모모365",
      "url": "https://www.momo365.net/Recruit?ViewType=view&seq=29298"
@@ -8710,6 +8743,13 @@
    "matched": [
     "문화유산",
     "문화재"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/5800186/Ext?siteCode=WN"
+    }
    ]
   },
   {
@@ -9019,6 +9059,13 @@
    ],
    "matched": [
     "보수"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50622274"
+    }
    ]
   },
   {
@@ -9234,6 +9281,13 @@
    ],
    "matched": [
     "보수"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50593718"
+    }
    ]
   },
   {
@@ -9523,6 +9577,13 @@
    "matched": [
     "문화기획",
     "역사"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50560541"
+    }
    ]
   },
   {
@@ -11197,6 +11258,13 @@
    ],
    "matched": [
     "보존"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50466779"
+    }
    ]
   },
   {
@@ -12281,7 +12349,7 @@
    "experience": "경력무관",
    "education": "고졸↑",
    "employmentType": "정규직",
-   "salary": "",
+   "salary": "연봉 ~3,200만원",
    "sector": "경관디자인, 공공디자인, 광고디자인, 시각디자인, 옥외광고",
    "postedAt": "2026-12-14",
    "startAt": "2026-12-14",
@@ -12299,6 +12367,13 @@
    "tags": [],
    "matched": [
     "국가유산"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50536902"
+    }
    ]
   },
   {
@@ -12564,6 +12639,13 @@
    ],
    "matched": [
     "체험"
+   ],
+   "alsoOn": [
+    {
+     "source": "jobkorea",
+     "sourceName": "잡코리아",
+     "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50618702"
+    }
    ]
   },
   {
